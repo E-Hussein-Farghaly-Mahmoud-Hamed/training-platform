@@ -233,7 +233,7 @@
         var left = live.length;
         if (!left) { running = 0; paint(); return; }
         live.forEach(function (s) {
-          U.loadJSON("idx/" + s.id + ".idx.json").then(function (rows) {
+          U.loadJSON(s.id + ".idx.json").catch(function () { return U.loadJSON(s.id + ".json").then(function (sec) { var rows = []; sec.models.forEach(function (m) { m.questions.forEach(function (q, i) { rows.push([m.id, i, q.q]); }); }); return rows; }); }).then(function (rows) {
             for (var i = 0; i < rows.length; i++) {
               var r = rows[i];
               if (U.norm(r[2]).indexOf(nq) >= 0) hits.push({ s: s.id, st: s.short || s.title, m: r[0], qi: r[1], t: r[2] });
