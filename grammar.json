@@ -1,0 +1,568 @@
+{
+ "id": "grammar",
+ "title": "قواعد العربية والإنجليزية",
+ "titleEn": "Arabic & English Grammar",
+ "icon": "letters",
+ "models": [
+  {
+   "id": "grammar-1",
+   "title": "قواعد النحو العربي",
+   "questions": [
+    {
+     "q": "ما عمل «كان» وأخواتها في الجملة الاسمية؟",
+     "options": [
+      "تنصب المبتدأ وترفع الخبر",
+      "ترفع المبتدأ ويُسمى اسمها، وتنصب الخبر ويُسمى خبرها",
+      "تجزم الفعل المضارع فقط",
+      "لا تؤثر في إعراب الجملة"
+     ],
+     "answer": 1,
+     "explain": "كان وأخواتها (أصبح، أمسى، ظل، بات، صار، ليس…) أفعال ناقصة تدخل على المبتدأ والخبر فترفع الأول اسمًا لها وتنصب الثاني خبرًا.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما عمل «إنّ» وأخواتها؟",
+     "options": [
+      "تنصب المبتدأ اسمًا لها وترفع الخبر خبرًا لها",
+      "ترفع المبتدأ وتنصب الخبر",
+      "تجزم الفعل المضارع",
+      "تنصب الفاعل فقط"
+     ],
+     "answer": 0,
+     "explain": "إنّ وأخواتها (أنّ، كأنّ، لكنّ، ليت، لعلّ) حروف مشبهة بالفعل تعمل عكس عمل كان: تنصب الاسم وترفع الخبر.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "كيف يُنصب جمع المؤنث السالم؟",
+     "options": [
+      "بالفتحة الظاهرة",
+      "بالياء",
+      "بالألف",
+      "بالكسرة نيابة عن الفتحة"
+     ],
+     "answer": 3,
+     "explain": "جمع المؤنث السالم يُرفع بالضمة ويُنصب بالكسرة نيابة عن الفتحة ويُجر بالكسرة، مثل «رأيتُ الطالباتِ».",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "كيف يُعرب المثنى في حالة النصب؟",
+     "options": [
+      "بالألف",
+      "بالفتحة",
+      "بالياء",
+      "بالكسرة"
+     ],
+     "answer": 2,
+     "explain": "المثنى يُرفع بالألف (الطالبان)، ويُنصب ويُجر بالياء (رأيت الطالبين، سلّمت على الطالبين).",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "كيف تُعرب الأفعال الخمسة في حالة الرفع؟",
+     "options": [
+      "ترفع بالضمة",
+      "ترفع بثبوت النون",
+      "ترفع بالألف",
+      "ترفع بحذف النون"
+     ],
+     "answer": 1,
+     "explain": "الأفعال الخمسة (يفعلون، تفعلون، يفعلان، تفعلان، تفعلين) ترفع بثبوت النون، وتنصب وتجزم بحذفها.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما إعراب كلمة «الطريقَ» في: «سلكتُ الطريقَ الواضحَ»؟",
+     "options": [
+      "مفعول به منصوب بالفتحة",
+      "فاعل مرفوع بالضمة",
+      "خبر مرفوع",
+      "مبتدأ منصوب"
+     ],
+     "answer": 0,
+     "explain": "«الطريقَ» مفعول به منصوب وعلامة نصبه الفتحة، و«الواضحَ» نعت منصوب تابع له.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما نوع كلمة «مسرعًا» في: «عاد الطالبُ مسرعًا»؟",
+     "options": [
+      "مفعول به",
+      "تمييز",
+      "خبر كان",
+      "حال منصوبة"
+     ],
+     "answer": 3,
+     "explain": "الحال (Circumstantial Adverb) اسم منصوب يبين هيئة صاحبه عند وقوع الفعل؛ «مسرعًا» تبين هيئة الطالب عند عودته.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما إعراب «ماءً» في: «فاض النهرُ ماءً»؟",
+     "options": [
+      "حال منصوبة",
+      "مفعول به",
+      "تمييز منصوب",
+      "بدل مرفوع"
+     ],
+     "answer": 2,
+     "explain": "التمييز (Specifying Noun) اسم منصوب يزيل الإبهام عن مقدار أو كمية قبله؛ «ماءً» بيّنت ما فاض به النهر.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما الذي تجزمه «لم» في الفعل المضارع؟",
+     "options": [
+      "ترفعه وتنفي الماضي",
+      "تجزمه وتقلبه إلى معنى الماضي المنفي",
+      "تنصبه وتفيد الاستقبال",
+      "لا تؤثر فيه"
+     ],
+     "answer": 1,
+     "explain": "«لم» حرف جزم ونفي وقلب: تجزم الفعل المضارع بالسكون أو حذف النون، وتنفي حدوثه في الماضي.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما الفرق بين همزة القطع وهمزة الوصل؟",
+     "options": [
+      "همزة القطع تُنطق دائمًا، وهمزة الوصل تسقط في النطق عند الوصل",
+      "همزة الوصل تُنطق دائمًا، والقطع تسقط",
+      "كلتاهما تُكتب على الألف دائمًا",
+      "لا فرق بينهما في الكتابة"
+     ],
+     "answer": 0,
+     "explain": "همزة القطع (أ، إ) تُثبت نطقًا وكتابةً، وهمزة الوصل (ا) تُنطق في الابتداء وتسقط عند الوصل مثل «استقبلَ».",
+     "source": "الجارم، علي ومصطفى أمين — النحو الواضح (دار المعارف)"
+    },
+    {
+     "q": "كيف تُكتب الألف اللينة في الفعل الثلاثي الذي أصلها واو، مثل «دعا»؟",
+     "options": [
+      "ألفًا مقصورة (ى)",
+      "ياءً منقوطة (ي)",
+      "ألفًا مع همزة",
+      "ألفًا قائمة (ا)"
+     ],
+     "answer": 3,
+     "explain": "قاعدة الألف اللينة في الأفعال الثلاثية: تُكتب قائمة إذا كان أصلها واوًا (دعا، عدا)، ومقصورة إذا كان أصلها ياءً (رمى، قضى).",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما الفرق بين التاء المربوطة والتاء المفتوحة؟",
+     "options": [
+      "المربوطة تُنطق تاءً دائمًا، والمفتوحة هاءً",
+      "كلتاهما تُنطق هاءً",
+      "المربوطة تُنطق هاءً عند الوقف، والمفتوحة تُنطق تاءً دائمًا",
+      "لا فرق بينهما في المعنى"
+     ],
+     "answer": 2,
+     "explain": "التاء المربوطة (ة) تدل على التأنيث وتُلفظ هاءً في الوقف مثل «مدرسة»، والمفتوحة (ت) تُلفظ تاءً مثل «بيت».",
+     "source": "الجارم، علي ومصطفى أمين — النحو الواضح (دار المعارف)"
+    },
+    {
+     "q": "ما نوع «محمّد» في: «نجح محمّدٌ»؟",
+     "options": [
+      "مبتدأ مرفوع",
+      "فاعل مرفوع بالضمة",
+      "مفعول به منصوب",
+      "خبر مقدم"
+     ],
+     "answer": 1,
+     "explain": "الفاعل (Subject) اسم مرفوع يدل على من قام بالفعل؛ «محمّدٌ» فاعل مرفوع وعلامة رفعه الضمة.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "كيف يُعرب الاسم الممنوع من الصرف في حالة الجر؟",
+     "options": [
+      "بالفتحة نيابة عن الكسرة",
+      "بالكسرة الظاهرة",
+      "بالياء",
+      "بالسكون"
+     ],
+     "answer": 0,
+     "explain": "الممنوع من الصرف (غير المنون) يُجر بالفتحة إذا لم يُضف ولم يعرَّف بأل، مثل «صلّيتُ في مساجدَ كثيرة».",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما نوع «قراءةً» في: «أحببتُ قراءةً»؟",
+     "options": [
+      "مفعول به",
+      "حال",
+      "تمييز",
+      "مفعول مطلق منصوب"
+     ],
+     "answer": 3,
+     "explain": "المفعول المطلق مصدر منصوب يؤكد الفعل أو يبين نوعه أو عدده؛ و«قراءةً» مصدر منصوب يؤكد معنى الفعل.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-2",
+   "title": "قواعد اللغة الإنجليزية",
+   "questions": [
+    {
+     "q": "Choose the correct sentence about a situation that began in the past and continues now:",
+     "options": [
+      "She lives in Cairo since 2019.",
+      "She has lived in Cairo since 2019.",
+      "She is living in Cairo since 2019.",
+      "She lived in Cairo since 2019."
+     ],
+     "answer": 1,
+     "explain": "المضارع التام (Present Perfect) يُستخدم مع نقطة بداية في الماضي «since 2019» للدلالة على استمرار الحالة إلى الآن.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Choose the correct form: He has worked here ___ five years.",
+     "options": [
+      "for",
+      "since",
+      "from",
+      "during"
+     ],
+     "answer": 0,
+     "explain": "«for» تُستخدم مع مدة زمنية (five years)، و«since» مع نقطة بداية محددة (since 2019).",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    {
+     "q": "Which sentence uses the article correctly?",
+     "options": [
+      "She is a honest person.",
+      "She is an hour late yesterday.",
+      "She is the honest person I know as a friend.",
+      "She is an honest person."
+     ],
+     "answer": 3,
+     "explain": "نستخدم «an» قبل الكلمة التي تبدأ بصوت متحرك لا بحرف متحرك؛ «honest» تُنطق بلا صوت /h/ فتبدأ بصوت متحرك.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Choose the correct sentence about subject–verb agreement with «the number of»:",
+     "options": [
+      "The number of students are increasing.",
+      "A number of students is increasing.",
+      "The number of students is increasing.",
+      "The numbers of student is increasing."
+     ],
+     "answer": 2,
+     "explain": "«The number of» فاعل مفرد فيأخذ فعلًا مفردًا (is)، أما «A number of» فتعني «عدد من» وتأخذ فعلًا جمعًا (are).",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    {
+     "q": "Choose the correct comparative: This exam is ___ than the last one.",
+     "options": [
+      "more easy",
+      "easier",
+      "easiest",
+      "easy more"
+     ],
+     "answer": 1,
+     "explain": "الصفات القصيرة تأخذ -er في المقارنة (easy → easier)، ولا نجمع بين more و-er في الوقت نفسه.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Which word correctly completes: There are ___ cars in the street than yesterday.",
+     "options": [
+      "fewer",
+      "less",
+      "little",
+      "much"
+     ],
+     "answer": 0,
+     "explain": "«fewer» تُستخدم مع الأسماء المعدودة (cars)، و«less» مع غير المعدود (traffic, water).",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    {
+     "q": "Choose the correct passive form: The report ___ yesterday.",
+     "options": [
+      "was wrote",
+      "is wrote",
+      "has wrote",
+      "was written"
+     ],
+     "answer": 3,
+     "explain": "المبني للمجهول (Passive) يُكوَّن من فعل be + التصريف الثالث؛ الماضي المجهول: was + written.",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    {
+     "q": "Choose the correct conditional: If I ___ you, I would apologize.",
+     "options": [
+      "am",
+      "was",
+      "were",
+      "be"
+     ],
+     "answer": 2,
+     "explain": "في الشرط الثاني (Second Conditional) نستخدم were مع جميع الضمائر في الجملة الشرطية، للتعبير عن حالة غير واقعية في الحاضر.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Choose the correct relative pronoun: The engineer ___ designed the bridge is here.",
+     "options": [
+      "which",
+      "who",
+      "whose",
+      "whom"
+     ],
+     "answer": 1,
+     "explain": "«who» تُستخدم للعاقل في محل الفاعل؛ «which» لغير العاقل، و«whose» للملكية، و«whom» للمفعول به العاقل.",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    {
+     "q": "Which preposition is correct: She is good ___ mathematics.",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "التعبير الثابت هو «good at» للمهارة؛ ولكل صفة حرف جر ملازم لها مثل interested in وafraid of وdepend on.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Choose the correct sentence about the preposition «to» followed by a verb:",
+     "options": [
+      "I look forward to hear from you.",
+      "I look forward hearing from you.",
+      "I look forward for hearing from you.",
+      "I look forward to hearing from you."
+     ],
+     "answer": 3,
+     "explain": "بعد حرف الجر «to» في تعبير look forward to يأتي اسم أو فعل بصيغة -ing (Gerund)، لا مصدرًا مجردًا.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "Its raining, and the dog lost it's collar.",
+      "It's raining, and the dog lost it's collar.",
+      "It's raining, and the dog lost its collar.",
+      "Its raining, and the dog lost its collar."
+     ],
+     "answer": 2,
+     "explain": "«It's» اختصار It is أو It has، و«its» ضمير ملكية بلا فاصلة عليا؛ الخلط بينهما من أشهر أخطاء الكتابة الإنجليزية.",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    {
+     "q": "Choose the correct form: Neither the manager nor the employees ___ available.",
+     "options": [
+      "was",
+      "were",
+      "is",
+      "has been"
+     ],
+     "answer": 1,
+     "explain": "مع «neither… nor» يتبع الفعل الاسمَ الأقرب إليه؛ «employees» جمع فيأتي الفعل جمعًا (were).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Which sentence is punctuated correctly?",
+     "options": [
+      "We finished the report; then we sent it to the client.",
+      "We finished the report, then we sent it to the client.",
+      "We finished the report then, we sent it to the client.",
+      "We finished the report; then, sent it to the client."
+     ],
+     "answer": 0,
+     "explain": "الفصل بين جملتين مستقلتين يحتاج نقطة أو فاصلة منقوطة أو رابطًا؛ الفاصلة وحدها تنتج خطأ الفاصلة المزدوجة (Comma Splice).",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    {
+     "q": "Choose the correct possessive form: the books of the students.",
+     "options": [
+      "the student's books",
+      "the students books",
+      "the students's books",
+      "the students' books"
+     ],
+     "answer": 3,
+     "explain": "الجمع المنتهي بـ-s يأخذ فاصلة عليا بعد الـ-s (students')، والمفرد يأخذها قبلها (student's).",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    }
+   ]
+  },
+  {
+   "id": "grammar-3",
+   "title": "الإملاء والترقيم والأخطاء الشائعة",
+   "questions": [
+    {
+     "q": "أي الجمل التالية صحيحة إملائيًا؟",
+     "options": [
+      "إنشاء الله سأحضر غدًا.",
+      "إن شاء الله سأحضر غدًا.",
+      "إن شاء الله سأحضر غدا.",
+      "ان شاء الله سأحضر غدًا."
+     ],
+     "answer": 1,
+     "explain": "«إن شاء الله» تُكتب بهمزة قطع في «إن» وهمزة قطع في «شاء»، و«غدًا» بألف منصوبة؛ أما «إنشاء» فمصدر بمعنى الإيجاد.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أي الجمل صحيحة في استعمال علامة الترقيم؟",
+     "options": [
+      "قال لي: «سأبدأ العمل غدًا».",
+      "قال لي «سأبدأ العمل غدًا».",
+      "قال لي: سأبدأ العمل غدًا.",
+      "قال لي، «سأبدأ العمل غدًا»"
+     ],
+     "answer": 0,
+     "explain": "بعد القول يُستخدم النقطتان ثم علامات التنصيص للنص المنقول، وتوضع النقطة النهائية بعد إغلاق التنصيص.",
+     "source": "دليل علامات الترقيم — مجمع اللغة العربية (القاهرة)"
+    },
+    {
+     "q": "ما الخطأ في: «ذهب أحمد إلى المدرسة هو وزميله»؟",
+     "options": [
+      "استخدام «إلى» بدل «في»",
+      "كتابة «المدرسة» بتاء مربوطة",
+      "لا خطأ في الجملة",
+      "تكرار الضمير «هو» بلا حاجة بعد الفاعل الظاهر"
+     ],
+     "answer": 3,
+     "explain": "الأصل: «ذهب أحمد وزميله إلى المدرسة»؛ ذكر الضمير المنفصل بعد الفاعل الظاهر يربك التركيب ويُعد حشوًا.",
+     "source": "الجارم، علي ومصطفى أمين — النحو الواضح (دار المعارف)"
+    },
+    {
+     "q": "أي مما يلي علامة ترقيم تُستخدم للفصل بين جملتين مستقلتين بينهما رابط معنوي قوي؟",
+     "options": [
+      "النقطة (.)",
+      "علامة الاستفهام (؟)",
+      "الفاصلة المنقوطة (؛)",
+      "الشرطة (-)"
+     ],
+     "answer": 2,
+     "explain": "الفاصلة المنقوطة (Semicolon) تفصل بين جملتين مستقلتين مرتبطتين في المعنى دون رابط صريح، وتُستخدم أيضًا بين عناصر قائمة فيها فواصل.",
+     "source": "دليل علامات الترقيم — مجمع اللغة العربية (القاهرة)"
+    },
+    {
+     "q": "أي الجمل صحيحة نحويًا؟",
+     "options": [
+      "لم يذهبَ أحدًا إلى العمل.",
+      "لم يذهبْ أحدٌ إلى العمل.",
+      "لم يذهبُ أحدٌ إلى العمل.",
+      "لم يذهبْ أحدًا إلى العمل."
+     ],
+     "answer": 1,
+     "explain": "«لم» تجزم الفعل المضارع بالسكون، و«أحدٌ» فاعل مرفوع؛ نصب «أحدًا» خطأ لأن الفاعل لا يُنصب.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما الخطأ الشائع في كتابة «إن شاء الله» بصيغة «إنشاء الله»؟",
+     "options": [
+      "تحويل الفعل «شاء» إلى مصدر «إنشاء» فيتغير المعنى",
+      "زيادة ألف في أول الكلمة",
+      "حذف همزة القطع",
+      "استخدام تاء مربوطة في آخرها"
+     ],
+     "answer": 0,
+     "explain": "«إنشاء» مصدر بمعنى البناء أو الإيجاد، فكتابتها بدل «إن شاء» تغيّر المعنى تمامًا؛ والصواب فصل الكلمتين بهمزتي قطع.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أي مما يلي استخدام صحيح لعلامة الاستفهام؟",
+     "options": [
+      "متى يبدأ الاجتماع.",
+      "متى يبدأ الاجتماع!",
+      "متى يبدأ الاجتماع،",
+      "متى يبدأ الاجتماع؟"
+     ],
+     "answer": 3,
+     "explain": "علامة الاستفهام (؟) تُوضع في نهاية الجملة الاستفهامية بدلًا من النقطة، ولا تُجمع مع النقطة.",
+     "source": "دليل علامات الترقيم — مجمع اللغة العربية (القاهرة)"
+    },
+    {
+     "q": "Choose the correctly spelled word:",
+     "options": [
+      "accomodation",
+      "acommodation",
+      "accommodation",
+      "accommodetion"
+     ],
+     "answer": 2,
+     "explain": "«accommodation» تُكتب بحرفي c وحرفي m؛ الأخطاء الشائعة في الكلمات المزدوجة الحروف تُصحح بالرجوع إلى القاموس لا بالذاكرة.",
+     "source": "Oxford English Dictionary — spelling · oed.com"
+    },
+    {
+     "q": "Which sentence uses «affect/effect» correctly?",
+     "options": [
+      "The delay will effect the schedule, and the affect will be visible next week.",
+      "The delay will affect the schedule, and the effect will be visible next week.",
+      "The delay will affect the schedule, and the affect will be visible next week.",
+      "The delay will effect the schedule, and the effect will be visible next week."
+     ],
+     "answer": 1,
+     "explain": "«affect» فعل بمعنى يؤثر، و«effect» اسم بمعنى الأثر؛ الخلط بينهما من أشهر أخطاء الكلمات المتشابهة (Confusables).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أي الجمل صحيحة في استعمال «لكن»؟",
+     "options": [
+      "الجو بارد لكنْ سنخرج.",
+      "الجو بارد لكنًا سنخرج.",
+      "الجو بارد لكنَّ سنخرج.",
+      "الجو بارد لكنْ سوف لن نخرج."
+     ],
+     "answer": 0,
+     "explain": "«لكنْ» المخففة تُسكَّن، و«لكنَّ» المشددة تنصب الاسم بعدها؛ الجمع بين الاثنين أو إلحاق التنوين بها خطأ.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "Which sentence avoids a dangling modifier?",
+     "options": [
+      "Walking to the office, the new sign was noticed by me.",
+      "Walking to the office, the sign was new.",
+      "Walking to the office, it was noticed.",
+      "Walking to the office, I noticed the new sign."
+     ],
+     "answer": 3,
+     "explain": "الوصف المعلق (Dangling Modifier) يحدث حين لا يعود الوصف على الفاعل الصحيح؛ «I» هو من كان يمشي، فيجب أن يكون فاعل الجملة الرئيسية.",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    {
+     "q": "أي الجمل صحيحة في مطابقة الفعل للفاعل؟",
+     "options": [
+      "اجتمع المديرين في القاعة.",
+      "اجتمعوا المديرون في القاعة.",
+      "اجتمع المديرون في القاعة.",
+      "اجتمعت المديرون في القاعة."
+     ],
+     "answer": 2,
+     "explain": "الفاعل مرفوع دائمًا: «المديرون» فاعل مرفوع بالواو لأنه جمع مذكر سالم، والفعل يطابقه في الإفراد والجمع.",
+     "source": "الجارم، علي ومصطفى أمين — النحو الواضح (دار المعارف)"
+    },
+    {
+     "q": "Choose the correct word: The team ___ divided in its opinion.",
+     "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "answer": 1,
+     "explain": "الأسماء الجماعية (Collective Nouns) مثل team وcommittee تأخذ فعلًا مفردًا عند النظر إليها كوحدة، وجمعًا عند الإشارة لأفرادها.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أي الجمل صحيحة في كتابة الهمزة المتوسطة؟",
+     "options": [
+      "سُئِل الطالب عن رأيه.",
+      "سُأِل الطالب عن رأيه.",
+      "سُؤِل الطالب عن رأيه.",
+      "سُءِل الطالب عن رأيه."
+     ],
+     "answer": 0,
+     "explain": "الهمزة المتوسطة تُكتب على نبرة إذا كانت مكسورة أو سبقها كسر؛ في «سُئِل» الكسرة أقوى من الضم فكُتبت على نبرة.",
+     "source": "الغلاييني، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "Which sentence is the most concise and correct?",
+     "options": [
+      "The manager, after he reviewed the plan, he approved it.",
+      "The manager approved the plan after he had been reviewing it for review.",
+      "The manager approved the plan, and he approved it after review of the plan.",
+      "The manager approved the plan after reviewing it."
+     ],
+     "answer": 3,
+     "explain": "الإيجاز (Concision) يحذف التكرار والضمائر الزائدة؛ الجملة الأولى تنقل المعنى نفسه بأقل كلمات وبلا حشو.",
+     "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
+    }
+   ]
+  }
+ ],
+ "desc": "قواعد عملية للعربية والإنجليزية بأمثلة وتصحيح الأخطاء الشائعة.",
+ "short": "القواعد"
+}
