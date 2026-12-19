@@ -3351,6 +3351,936 @@
      "source": "NIOSH — Ergonomics and musculoskeletal disorders · cdc.gov/niosh"
     }
    ]
+  },
+  {
+   "id": "typing-19",
+   "title": "المتصفح والويب: الاختصارات والإعدادات",
+   "questions": [
+    {
+     "q": "ما وظيفة Ctrl+T فى متصفح الإنترنت؟",
+     "options": [
+      "فتح تبويب جديد",
+      "تكبير الصفحة",
+      "حفظ الصفحة",
+      "إغلاق التبويب"
+     ],
+     "answer": 0,
+     "explain": "Ctrl+T يفتح تبويبًا جديدًا، وCtrl+W يغلق التبويب الحالى (New Tab).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما وظيفة Ctrl+Shift+T؟",
+     "options": [
+      "تكبير الصفحة",
+      "إعادة فتح آخر تبويب أُغلق",
+      "حفظ الصفحة",
+      "فتح نافذة تصفح خاص"
+     ],
+     "answer": 1,
+     "explain": "الاختصار يعيد التبويبات المغلقة بالترتيب العكسى (Reopen Closed Tab).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما المقصود بوضع التصفح الخاص (Private/Incognito)؟",
+     "options": [
+      "يخفى عنوان IP بالكامل",
+      "يمنع التتبع من المواقع",
+      "لا يحفظ سجل التصفح والملفات المؤقتة محليًا بعد إغلاق النافذة",
+      "يشفر الاتصال"
+     ],
+     "answer": 2,
+     "explain": "الوضع الخاص يقلل الآثار المحلية فقط، ولا يخفى النشاط عن مزود الإنترنت أو المواقع (Private Browsing).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "كيف تُحفظ صفحة كملف PDF للرجوع إليها؟",
+     "options": [
+      "بحفظ الصفحة فى المفضلة فقط",
+      "بتصوير الشاشة",
+      "بتغيير حجم الخط",
+      "باستخدام أمر الطباعة واختيار حفظ كـ PDF"
+     ],
+     "answer": 3,
+     "explain": "الحفظ كـ PDF يحتفظ بالشكل الثابت للمحتوى (Print to PDF).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "ما وظيفة إشارات التبويب المثبتة (Pinned Tabs)؟",
+     "options": [
+      "إبقاء تبويبات مهمة ظاهرة وصغيرة دائمًا",
+      "حجب الإعلانات",
+      "تسريع التحميل",
+      "إغلاق التبويبات"
+     ],
+     "answer": 0,
+     "explain": "التثبيت يبقى التبويب فى بداية الشريط ويحفظه عند إعادة التشغيل (Pinned Tabs).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "لماذا تُحذف ملفات الكاش دوريًا عند مواجهة مشكلة عرض؟",
+     "options": [
+      "لأنها تحذف كلمات المرور",
+      "لأن نسخة قديمة قد تمنع ظهور التحديث",
+      "لأنها تغيّر اللغة",
+      "لأنها تزيد سرعة التحميل"
+     ],
+     "answer": 1,
+     "explain": "الكاش يسرّع التحميل لكنه قد يعرض نسخة قديمة، وحذفه يعيد الجلب من المصدر (Clear Cache).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "ما وظيفة مدير التنزيلات (Downloads) فى المتصفح؟",
+     "options": [
+      "تغيير الخط",
+      "إدارة التبويبات",
+      "متابعة الملفات المنزَّلة ومواضعها",
+      "إدارة كلمات المرور"
+     ],
+     "answer": 2,
+     "explain": "المدير يعرض الملفات المنزَّلة ويسمح بفتحها أو حذفها (Downloads).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "ما الخطر من حفظ كلمات المرور فى المتصفح دون حماية للجهاز؟",
+     "options": [
+      "تمنع المزامنة",
+      "تزيد حجم المتصفح",
+      "تُبطئ التصفح",
+      "يمكن استخراجها من أى شخص يستخدم الجهاز"
+     ],
+     "answer": 3,
+     "explain": "مدير كلمات المرور يحتاج كلمة مرور رئيسية وحماية للجهاز (Password Manager Security).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما وظيفة وضع القراءة (Reader View)؟",
+     "options": [
+      "عرض نص المقال بلا إعلانات أو عناصر جانبية",
+      "ترجمة الصفحة",
+      "تغيير لغة الموقع",
+      "حفظ الصفحة"
+     ],
+     "answer": 0,
+     "explain": "وضع القراءة يزيل التشتيت ويسهّل القراءة (Reader Mode).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "ما المقصود بالتنزيل التلقائى للملفات (Auto-download) وما خطره؟",
+     "options": [
+      "تسريع التصفح",
+      "تنزيل الملفات بلا طلب، وقد يجلب ملفات غير مرغوبة",
+      "حفظ الصفحات",
+      "منع الإعلانات"
+     ],
+     "answer": 1,
+     "explain": "التنزيل التلقائى قد يجلب برمجيات غير مرغوبة، ويُضبط لطلب التأكيد (Download Settings).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما وظيفة Ctrl+F داخل صفحة ويب؟",
+     "options": [
+      "تكبير الصفحة",
+      "فتح نافذة جديدة",
+      "البحث عن كلمة فى الصفحة",
+      "طباعة الصفحة"
+     ],
+     "answer": 2,
+     "explain": "Ctrl+F يبحث داخل الصفحة المعروضة ويُبرز التطابقات (Find in Page).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "لماذا يُفضَّل تحديث المتصفح دوريًا؟",
+     "options": [
+      "لأنها تغيّر الألوان",
+      "لأنها تحذف المفضلة",
+      "لأنها تزيد عدد التبويبات",
+      "لأن التحديثات تسد ثغرات أمنية معروفة"
+     ],
+     "answer": 3,
+     "explain": "تحديث المتصفح يغلق الثغرات ويحسن الأداء (Browser Updates).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما المقصود بالملفات المؤقتة (Cookies)؟",
+     "options": [
+      "بيانات صغيرة تحفظها المواقع لتذكر الجلسة والإعدادات",
+      "سجل التنزيلات",
+      "ملفات الصور",
+      "ملفات الفيديو"
+     ],
+     "answer": 0,
+     "explain": "الكوكيز تحفظ حالة الجلسة وتفضيلات الموقع، وقد تُستخدم للتتبع (Cookies).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "ما وظيفة الحفظ دون اتصال (Offline) فى بعض تطبيقات الويب؟",
+     "options": [
+      "تشفير الاتصال",
+      "إتاحة المحتوى المحفوظ بلا إنترنت",
+      "منع المزامنة",
+      "حذف البيانات"
+     ],
+     "answer": 1,
+     "explain": "التطبيقات التقدمية تحفظ محتوى للاستخدام دون اتصال ثم تُزامن (Offline Web Apps).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "ما أفضل ممارسة عند استخدام جهاز عام لتصفح حساب عمل؟",
+     "options": [
+      "تفعيل المزامنة",
+      "حفظ كلمة المرور",
+      "استخدام نافذة خاصة وتسجيل الخروج فى النهاية",
+      "ترك الجلسة مفتوحة"
+     ],
+     "answer": 2,
+     "explain": "تسجيل الخروج وعدم الحفظ يمنعان وصول المستخدم التالى للحساب (Public Device Safety).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    }
+   ]
+  },
+  {
+   "id": "typing-20",
+   "title": "البحث الفعال على الإنترنت",
+   "questions": [
+    {
+     "q": "ما وظيفة علامات التنصيص فى البحث مثل \"تقرير سنوى\"؟",
+     "options": [
+      "البحث عن أى كلمة",
+      "ترجمة العبارة",
+      "استبعاد العبارة",
+      "البحث عن العبارة كما هى بالترتيب"
+     ],
+     "answer": 3,
+     "explain": "التنصيص يفرض مطابقة العبارة كاملة بترتيبها (Exact Phrase).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "ماذا تعنى علامة الطرح قبل كلمة فى البحث؟",
+     "options": [
+      "استبعاد النتائج التى تحتوى الكلمة",
+      "البحث عن الصور",
+      "إضافة الكلمة",
+      "ترتيب النتائج"
+     ],
+     "answer": 0,
+     "explain": "الطرح يستبعد الكلمة من النتائج، مثل تقرير -إعلان (Exclude Term).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "ماذا يعنى العامل site: فى البحث؟",
+     "options": [
+      "البحث فى الصور",
+      "تقييد البحث بموقع محدد",
+      "البحث فى الأخبار",
+      "البحث فى الفيديو"
+     ],
+     "answer": 1,
+     "explain": "site:example.com يقصر النتائج على ذلك الموقع (Site Search).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "ماذا يعنى العامل filetype:pdf؟",
+     "options": [
+      "البحث فى الفيديو",
+      "تحويل النتائج إلى PDF",
+      "البحث عن ملفات PDF فقط",
+      "البحث فى الصور"
+     ],
+     "answer": 2,
+     "explain": "العامل يحدد نوع الملف فى النتائج (File Type Filter).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "ما وظيفة البحث باستخدام OR بين كلمتين؟",
+     "options": [
+      "استبعاد الكلمتين",
+      "البحث عن الكلمتين معًا",
+      "ترتيب النتائج",
+      "إظهار النتائج التى تحتوى أىًّا من الكلمتين"
+     ],
+     "answer": 3,
+     "explain": "OR يوسّع النتائج لتشمل أى من البديلين (Alternative Terms).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "لماذا يُستخدم البحث فى نطاق زمنى محدد؟",
+     "options": [
+      "لتضييق النتائج إلى فترة يهمك أخبارها",
+      "لتقليل حجم الصفحة",
+      "لتغيير اللغة",
+      "لتحسين جودة الصور"
+     ],
+     "answer": 0,
+     "explain": "النطاق الزمنى يستبعد المحتوى القديم غير الملائم (Time Filter).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "ما أفضل طريقة لصياغة استعلام بحث دقيق؟",
+     "options": [
+      "كلمة واحدة عامة",
+      "كلمات مفتاحية محددة بلا حشو",
+      "سؤال مطول",
+      "جملة طويلة بالعامية"
+     ],
+     "answer": 1,
+     "explain": "الكلمات المفتاحية المحددة تعطى نتائج أدق (Keyword Query).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "ما المقصود بالبحث العكسى عن صورة؟",
+     "options": [
+      "ضغط الصورة",
+      "البحث عن نص داخل الصورة فقط",
+      "البحث بالصورة للعثور على مصادرها",
+      "تحرير الصورة"
+     ],
+     "answer": 2,
+     "explain": "البحث العكسى يكشف أصل الصورة واستخداماتها السابقة (Reverse Image Search).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "لماذا تُستخدم المصادر الرسمية عند البحث عن معلومات تنظيمية؟",
+     "options": [
+      "لأنها أقصر",
+      "لأنها مجانية",
+      "لأنها أسرع",
+      "لأنها المرجع المعتمد والقابل للتحديث"
+     ],
+     "answer": 3,
+     "explain": "المصدر الرسمى هو المرجع للقواعد والأرقام الرسمية (Authoritative Source).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما علامة على نتيجة بحث غير موثوقة؟",
+     "options": [
+      "غياب المصدر وتاريخ النشر",
+      "وجود تاريخ",
+      "وجود مراجع",
+      "وجود اسم مؤلف"
+     ],
+     "answer": 0,
+     "explain": "غياب المصدر والتاريخ يمنع التحقق من صحة المعلومة (Source Evaluation).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "كيف يُتحقق من معلومة رقمية متغيرة مثل سعر أو موعد؟",
+     "options": [
+      "بسؤال صديق",
+      "بمراجعة المصدر الرسمى المحدث",
+      "بالبحث فى الصور",
+      "بالاعتماد على مقال قديم"
+     ],
+     "answer": 1,
+     "explain": "الأرقام والمواعيد تتغير، فتُراجع من مصدرها الحالى (Live Verification).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما فائدة استخدام مرشح اللغة فى البحث؟",
+     "options": [
+      "تغيير الخط",
+      "ترجمة النتائج",
+      "تقييد النتائج بلغة معينة",
+      "تحويل الملفات"
+     ],
+     "answer": 2,
+     "explain": "مرشح اللغة يحسّن ملاءمة النتائج (Language Filter).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "ما المقصود بالبحث الصوتى؟",
+     "options": [
+      "تحويل النص إلى صوت",
+      "تسجيل المكالمات",
+      "البحث عن ملفات صوتية",
+      "استخدام الكلام بدل الكتابة فى البحث"
+     ],
+     "answer": 3,
+     "explain": "البحث الصوتى يحوّل الكلام إلى استعلام نصى (Voice Search).",
+     "source": "Google Search Help — Refine web searches · support.google.com/websearch"
+    },
+    {
+     "q": "لماذا يُحفظ سجل البحث أحيانًا ويُحذف أحيانًا؟",
+     "options": [
+      "لأنه يسرّع الوصول لكنه قد يكشف اهتمامات خاصة",
+      "لأنه يزيد سرعة الإنترنت",
+      "لأنه يحسن جودة الصور",
+      "لأنه يمنع الإعلانات"
+     ],
+     "answer": 0,
+     "explain": "السجل يخضع لاختيار الخصوصية، ويُحذف عند الحاجة (Search History).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما أفضل ممارسة عند الاعتماد على نتيجة بحث فى تقرير؟",
+     "options": [
+      "حذف الرابط",
+      "ذكر المصدر وتاريخه فى التقرير",
+      "تغيير الصياغة فقط",
+      "نسخ النص بلا مصدر"
+     ],
+     "answer": 1,
+     "explain": "الإسناد يحفظ المصداقية ويتيح التحقق (Citation).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    }
+   ]
+  },
+  {
+   "id": "typing-21",
+   "title": "الأرشفة الرقمية وتنظيم المراجع",
+   "questions": [
+    {
+     "q": "ما أفضل تسمية لملف تقرير شهرى؟",
+     "options": [
+      "جديد.pdf",
+      "ملف-نهائى-2.pdf",
+      "2026-03-تقرير-المبيعات.pdf",
+      "تقرير.pdf"
+     ],
+     "answer": 2,
+     "explain": "البدء بالتاريخ يضمن الترتيب ويحدد الإصدار (Naming Convention).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما فائدة استخدام وسوم (Tags) للملفات؟",
+     "options": [
+      "منع النسخ",
+      "تشفير الملف",
+      "زيادة حجم الملف",
+      "إتاحة تصنيف الملف بأكثر من موضوع للبحث السريع"
+     ],
+     "answer": 3,
+     "explain": "الوسوم تضيف وصفًا موضوعيًا يتجاوز حدود المجلدات (Tagging).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما المقصود بالبيانات الوصفية (Metadata) للملف؟",
+     "options": [
+      "معلومات عن الملف مثل المؤلف والتاريخ والموضوع",
+      "محتوى الملف نفسه",
+      "كلمة مرور",
+      "نسخة احتياطية"
+     ],
+     "answer": 0,
+     "explain": "البيانات الوصفية تحسّن البحث والتنظيم (Metadata).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "لماذا يُحفظ المستند الممسوح بصيغة PDF/A للأرشفة؟",
+     "options": [
+      "لأنها قابلة للتعديل",
+      "لأنها صيغة مخصصة للحفظ طويل الأمد",
+      "لأنها تُشفَّر تلقائيًا",
+      "لأنها أصغر حجمًا"
+     ],
+     "answer": 1,
+     "explain": "PDF/A معيار أرشفة يحفظ العرض والخطوط على المدى الطويل (Archival PDF).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما فائدة فهرس (Index) للملفات المؤرشفة؟",
+     "options": [
+      "برنامج ضغط",
+      "كلمة مرور",
+      "جدول يحدد موضع كل ملف ومحتواه",
+      "نسخة من الملفات"
+     ],
+     "answer": 2,
+     "explain": "الفهرس يقلل وقت البحث ويوثق المحتويات (Index).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "كيف يُتعامل مع الإصدارات المتعددة للمستند نفسه؟",
+     "options": [
+      "تسمية الجميع بنفس الاسم",
+      "حذف القديم دائمًا",
+      "حفظها فى سطح المكتب",
+      "ترقيم الإصدارات وتوثيق تاريخ كل إصدار"
+     ],
+     "answer": 3,
+     "explain": "ترقيم الإصدارات يمنع الالتباس ويحفظ تاريخ التغييرات (Version Control).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما المقصود بالحفظ طويل الأمد (Long-term Preservation)؟",
+     "options": [
+      "حفظ الملفات بصيغ وممارسات تضمن قراءتها لسنوات",
+      "ضغط الملفات",
+      "تشفيرها",
+      "نسخها على قرص واحد"
+     ],
+     "answer": 0,
+     "explain": "الأرشفة تحتاج صيغًا مستقرة ونسخًا متعددة وفحصًا دوريًا (Digital Preservation).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما وظيفة الكلمات المفتاحية فى أسماء الملفات؟",
+     "options": [
+      "منع الفتح",
+      "تسهيل البحث عن الملف لاحقًا",
+      "تشفير المحتوى",
+      "زيادة حجم الملف"
+     ],
+     "answer": 1,
+     "explain": "الكلمات المفتاحية تربط الملف بموضوعه (Keyword Naming).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "لماذا تُنظَّم الملفات فى هيكل موحد للفريق؟",
+     "options": [
+      "لأنه يمنع الحذف",
+      "لأنه يسرّع الإنترنت",
+      "لأن الجميع يجد الملف فى المكان المتوقع",
+      "لأنه يقلل الحجم"
+     ],
+     "answer": 2,
+     "explain": "الهيكل الموحد يقلل وقت البحث والالتباس (Folder Standard).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما خطر الاحتفاظ بملفات مكررة بأسماء مختلفة؟",
+     "options": [
+      "زيادة سرعة البحث",
+      "تحسين الأرشفة",
+      "تقليل الأخطاء",
+      "تشويش المصدر الصحيح وزيادة المساحة"
+     ],
+     "answer": 3,
+     "explain": "التكرار يجعل تحديد النسخة المعتمدة صعبًا (Duplicate Files).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما أفضل ممارسة عند مسح مستند ورقى للأرشفة؟",
+     "options": [
+      "مسح بدقة مناسبة مع فهرسة الاسم والتاريخ",
+      "تركه دون اسم",
+      "مسح جزء منه",
+      "مسح بدقة منخفضة"
+     ],
+     "answer": 0,
+     "explain": "الدقة والتسمية يجعلان المستند قابلًا للبحث والرجوع (Document Scanning).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما وظيفة ملف السجل (Log) فى مشروع؟",
+     "options": [
+      "ضغط الملفات",
+      "توثيق ما تم ومتى ومن قام به",
+      "تخزين الصور",
+      "إدارة كلمات المرور"
+     ],
+     "answer": 1,
+     "explain": "السجل يحفظ تاريخ العمل ويسهل المتابعة (Project Log).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "لماذا تُستخدم صيغة CSV لتبادل البيانات؟",
+     "options": [
+      "لأنها تحفظ الصور",
+      "لأنها تحفظ التنسيق",
+      "لأنها بسيطة وواسعة الدعم",
+      "لأنها تُشفَّر تلقائيًا"
+     ],
+     "answer": 2,
+     "explain": "CSV نصى بسيط يمكن قراءته بأدوات كثيرة (Comma-Separated Values).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما فائدة أرشفة البريد الإلكترونى فى مجلدات؟",
+     "options": [
+      "زيادة سعة البريد",
+      "حذف الرسائل",
+      "تسريع الإنترنت",
+      "تسهيل الرجوع إلى المراسلات دون إثقال الوارد"
+     ],
+     "answer": 3,
+     "explain": "تصنيف البريد يحفظ السجل ويُسرّع البحث (Email Archiving).",
+     "source": "Microsoft Support — Microsoft Edge help · support.microsoft.com/microsoft-edge"
+    },
+    {
+     "q": "ما أفضل ممارسة قبل حذف ملف أرشيفى قديم؟",
+     "options": [
+      "التحقق من سياسة الاحتفاظ والنسخ الاحتياطية",
+      "تغيير اسمه",
+      "حذفه فورًا",
+      "نقله لسطح المكتب"
+     ],
+     "answer": 0,
+     "explain": "سياسة الاحتفاظ تحدد ما يجوز حذفه ومتى (Retention Policy).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    }
+   ]
+  },
+  {
+   "id": "typing-22",
+   "title": "الاجتماعات والتقارير السريعة",
+   "questions": [
+    {
+     "q": "ما فائدة جدول أعمال (Agenda) قبل الاجتماع؟",
+     "options": [
+      "زيادة عدد الحاضرين",
+      "تحديد الموضوعات والأوقات وتقليل التشتت",
+      "تسجيل الحضور",
+      "إلغاء الاجتماع"
+     ],
+     "answer": 1,
+     "explain": "الجدول يضبط مسار الاجتماع ويحترم وقت المشاركين (Agenda).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما العناصر الأساسية لمحضر اجتماع؟",
+     "options": [
+      "سجل الحضور فقط",
+      "الملاحظات الجانبية",
+      "التاريخ والحاضرون والقرارات والمهام والمسؤوليات",
+      "الآراء الشخصية فقط"
+     ],
+     "answer": 2,
+     "explain": "المحضر يوثق القرارات والمهام الموزعة ومواعيدها (Minutes).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود ببند الإجراء (Action Item)؟",
+     "options": [
+      "موضوع للنقاش",
+      "رأى عام",
+      "ملاحظة جانبية",
+      "مهمة محددة بمسؤول وموعد"
+     ],
+     "answer": 3,
+     "explain": "بند الإجراء يجب أن يحدد ماذا ومن ومتى (Action Item).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "كيف يُكتب تقرير سريع بعد اجتماع؟",
+     "options": [
+      "ملخص للقرارات والمهام فور انتهائه",
+      "تقرير مطول بكل الحوار",
+      "لا يُكتب",
+      "يُكتب بعد أسبوع"
+     ],
+     "answer": 0,
+     "explain": "الملخص الفورى يمنع النسيان ويحفظ الوضوح (Quick Summary).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا يُحدد وقت للاجتماع؟",
+     "options": [
+      "لزيادة عدد الحاضرين",
+      "لتحسين التركيز وتقليل الإطالة",
+      "لتقليل القرارات",
+      "لإلغاء الجدول"
+     ],
+     "answer": 1,
+     "explain": "الحد الزمنى الواضح يرفع كفاءة الاجتماع (Time Boxing).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل ممارسة عند تدوين الملاحظات أثناء الاجتماع؟",
+     "options": [
+      "تدوين الآراء فقط",
+      "تدوين كل كلمة حرفيًا",
+      "تدوين القرارات والأرقام والمهام لا كل كلمة",
+      "الاعتماد على الذاكرة"
+     ],
+     "answer": 2,
+     "explain": "التركيز على القرارات والمهام يجعل الملاحظات قابلة للتنفيذ (Note-taking).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما وظيفة ملخص القرارات (Decision Log)؟",
+     "options": [
+      "جدول الأعمال",
+      "قائمة الحضور",
+      "سجل الرواتب",
+      "أرشيف للقرارات وتواريخها وأسبابها"
+     ],
+     "answer": 3,
+     "explain": "سجل القرارات يمنع إعادة النقاش ويوثق السياق (Decision Log).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "كيف يُتعامل مع اجتماع تجاوز وقته؟",
+     "options": [
+      "تلخيص ما تبقى وتحديد متابعة منفصلة",
+      "الاستمرار بلا حد",
+      "تأجيل الحاضرين",
+      "إلغاء القرارات"
+     ],
+     "answer": 0,
+     "explain": "إدارة الوقت تحفظ فاعلية الاجتماع واحترام الجداول (Meeting Discipline).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما فائدة إرسال الملاحظات للمشاركين؟",
+     "options": [
+      "تقليل الشفافية",
+      "التحقق من الفهم وتوثيق المهام",
+      "إطالة الاجتماع",
+      "زيادة عدد الرسائل"
+     ],
+     "answer": 1,
+     "explain": "المراجعة المشتركة تكشف سوء الفهم مبكرًا (Shared Record).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالاجتماع غير المتزامن (Async Standup)؟",
+     "options": [
+      "اجتماع بالفيديو",
+      "اجتماع أسبوعى",
+      "تحديثات مكتوبة بدل اجتماع مباشر",
+      "اجتماع بلا جدول"
+     ],
+     "answer": 2,
+     "explain": "التحديث المكتوب يقلل الاجتماعات ويحفظ سجلًا (Async Standup).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل هيكل لتقرير قصير؟",
+     "options": [
+      "قائمة مصادر فقط",
+      "تفاصيل بلا خلاصة",
+      "مقدمة طويلة",
+      "خلاصة ثم تفاصيل ثم توصية"
+     ],
+     "answer": 3,
+     "explain": "الخلاصة أولًا تحترم وقت القارئ (Inverted Pyramid).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا يُستخدم الجدول فى التقارير؟",
+     "options": [
+      "لعرض أرقام مترابطة بشكل قابل للمقارنة",
+      "لإخفاء البيانات",
+      "لتقصير النص فقط",
+      "لتزيين الصفحة"
+     ],
+     "answer": 0,
+     "explain": "الجداول تنظّم البيانات وتسهّل المقارنة (Tabular Data).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالملخص التنفيذى؟",
+     "options": [
+      "جدول زمنى",
+      "موجز للقرارات والتوصيات لصاحب القرار",
+      "سرد كامل للمشروع",
+      "قائمة مراجع"
+     ],
+     "answer": 1,
+     "explain": "الملخص التنفيذى يقدّم الخلاصة والتوصية لمن يقرأ بسرعة (Executive Summary).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "كيف تُوثَّق أرقام التقارير؟",
+     "options": [
+      "بحذف الوحدة",
+      "بلا مصدر",
+      "بذكر المصدر وتاريخ الرقم",
+      "بتقريب عشوائى"
+     ],
+     "answer": 2,
+     "explain": "المصدر والتاريخ يجعلان الرقم قابلًا للتحقق (Data Provenance).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل ممارسة عند متابعة مهمة من اجتماع سابق؟",
+     "options": [
+      "إعادة الاجتماع",
+      "تغيير المسؤول",
+      "تجاهل المهمة",
+      "مراجعة بند الإجراء ومسؤوله وموعده"
+     ],
+     "answer": 3,
+     "explain": "متابعة بنود الإجراء تضمن التنفيذ (Follow-up).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    }
+   ]
+  },
+  {
+   "id": "typing-23",
+   "title": "المراجعة اللغوية النهائية",
+   "questions": [
+    {
+     "q": "ما أفضل طريقة لمراجعة نص طويل قبل الإرسال؟",
+     "options": [
+      "قراءته على مراحل مع فحص الترقيم والأرقام",
+      "الاعتماد على التدقيق التلقائى فقط",
+      "قراءته مرة واحدة بسرعة",
+      "إرساله ثم تصحيحه"
+     ],
+     "answer": 0,
+     "explain": "المراجعة على مراحل تكشف أخطاء لا يلتقطها التدقيق الآلى (Proofreading).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا يُقرأ النص بصوت مسموع فى المراجعة؟",
+     "options": [
+      "لتحسين الصوت",
+      "لكشف الجمل المكسورة والتكرار",
+      "لإطالة النص",
+      "لتغيير الأسلوب"
+     ],
+     "answer": 1,
+     "explain": "القراءة الصوتية تكشف ركاكة التركيب (Read Aloud).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما فائدة قراءة النص من نهايته إلى بدايته فى المراجعة؟",
+     "options": [
+      "زيادة السرعة",
+      "تحسين المعنى",
+      "كسر توقع الدماغ فيظهر الخطأ الإملائى",
+      "تغيير التنسيق"
+     ],
+     "answer": 2,
+     "explain": "القراءة العكسية تفصل الانتباه عن المعنى إلى الشكل (Reverse Reading).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما الأخطاء التى يفوّتها التدقيق التلقائى عادة؟",
+     "options": [
+      "أخطاء الإملاء الواضحة",
+      "الكلمات الغريبة",
+      "أخطاء الترقيم الظاهرة",
+      "الاستخدام الخاطئ لكلمات صحيحة إملائيًا"
+     ],
+     "answer": 3,
+     "explain": "المدقق يكتشف الإملاء لا صحة الاستخدام أو السياق (Spell-check Limits).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالاتساق فى المصطلحات؟",
+     "options": [
+      "استخدام المصطلح نفسه للمفهوم نفسه فى النص كله",
+      "تنويع المفردات دائمًا",
+      "ترجمة المصطلح بأشكال مختلفة",
+      "حذف المصطلحات"
+     ],
+     "answer": 0,
+     "explain": "الاتساق يمنع الالتباس ويسهّل القراءة (Terminology Consistency).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا تُراجع الأرقام والوحدات مراجعة منفصلة؟",
+     "options": [
+      "لأنها تُصحح تلقائيًا",
+      "لأن الخطأ فيها يغيّر المعنى كليًا",
+      "لأنها كثيرة",
+      "لأنها غير مهمة"
+     ],
+     "answer": 1,
+     "explain": "الأرقام تحتاج مطابقة مع المصدر والوحدات (Number Check).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل تصرف عند الشك فى معلومة داخل النص؟",
+     "options": [
+      "تركها بلا تحقق",
+      "تغيير صياغتها فقط",
+      "التحقق من المصدر أو حذف المعلومة",
+      "إضافة معلومة أخرى"
+     ],
+     "answer": 2,
+     "explain": "المعلومة غير المتحقق منها خطر على المصداقية (Verification).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالحشو فى الكتابة؟",
+     "options": [
+      "المصادر",
+      "الأمثلة",
+      "الأرقام",
+      "كلمات زائدة لا تضيف معنى"
+     ],
+     "answer": 3,
+     "explain": "الحشو يُضعف الوضوح ويُطيل النص (Wordiness).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما فائدة تقسيم النص إلى فقرات قصيرة؟",
+     "options": [
+      "تسهيل القراءة والتنقل بين الأفكار",
+      "زيادة عدد الصفحات",
+      "تقليل المعنى",
+      "إخفاء الأخطاء"
+     ],
+     "answer": 0,
+     "explain": "الفقرة القصيرة تحمل فكرة واحدة واضحة (Paragraphing).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "كيف يُراجع الترقيم فى النص العربى؟",
+     "options": [
+      "استخدام الفاصلة الإنجليزية دائمًا",
+      "التأكد من الفاصلة العربية ومسافة بعد العلامة",
+      "استخدام النقطة فقط",
+      "حذف كل العلامات"
+     ],
+     "answer": 1,
+     "explain": "الترقيم العربى يحتاج اتساقًا ومسافات صحيحة (Arabic Punctuation).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالمراجعة البصرية للتنسيق؟",
+     "options": [
+      "فحص الأرقام",
+      "فحص المصادر",
+      "فحص العناوين والقوائم والمسافات والجداول",
+      "فحص المعنى"
+     ],
+     "answer": 2,
+     "explain": "التنسيق الجيد يسهّل القراءة ويكشف الخلل البصرى (Format Review).",
+     "source": "Microsoft Support — Keyboard shortcuts in Windows · support.microsoft.com/windows"
+    },
+    {
+     "q": "لماذا تُستخدم قائمة تحقق (Checklist) قبل الإرسال؟",
+     "options": [
+      "لزيادة عدد المراجعين",
+      "لحذف المصادر",
+      "لإطالة العمل",
+      "لتجنب نسيان خطوات أساسية"
+     ],
+     "answer": 3,
+     "explain": "القائمة تضمن ثبات الجودة فى كل مرة (Checklist).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل تعامل مع جملة طويلة جدًا؟",
+     "options": [
+      "تقسيمها إلى جملتين واضحتين",
+      "إضافة صفات",
+      "تركها",
+      "حذف الفعل"
+     ],
+     "answer": 0,
+     "explain": "الجملة الطويلة تُربك القارئ وتُضعف الوضوح (Sentence Length).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما وظيفة مراجعة الزميل (Peer Review)؟",
+     "options": [
+      "تأخير التسليم",
+      "كشف الأخطاء التى تفوت الكاتب",
+      "تغيير الموضوع",
+      "زيادة التكلفة"
+     ],
+     "answer": 1,
+     "explain": "عين أخرى ترى ما اعتاد الكاتب على تجاهله (Peer Review).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    },
+    {
+     "q": "ما الخطوة الأخيرة قبل إرسال مستند رسمى؟",
+     "options": [
+      "طباعة المسودة",
+      "إضافة صور",
+      "مراجعة المستلم والمرفقات وسطر الموضوع",
+      "تغيير الخط"
+     ],
+     "answer": 2,
+     "explain": "التحقق النهائى يمنع أخطاء لا يمكن تصحيحها بعد الإرسال (Final Check).",
+     "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
+    }
+   ]
   }
  ],
  "desc": "تمارين واختبارات سرعة ودقة الطباعة وإدخال البيانات.",

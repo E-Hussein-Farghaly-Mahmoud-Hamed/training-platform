@@ -2421,6 +2421,936 @@
      "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
     }
    ]
+  },
+  {
+   "id": "aviation-19",
+   "title": "الطائرات العمودية (المروحيات)",
+   "questions": [
+    {
+     "q": "ما وظيفة الدوار الرئيسى فى المروحية؟",
+     "options": [
+      "توليد الرفع والدفع معًا",
+      "توليد الكهرباء",
+      "تثبيت الذيل",
+      "تبريد المحرك"
+     ],
+     "answer": 0,
+     "explain": "الدوار الرئيسى يولّد الرفع وعند إمالته يولّد مركبة دفع أفقية (Main Rotor).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما وظيفة دوار الذيل (Tail Rotor)؟",
+     "options": [
+      "زيادة الوزن",
+      "مقاومة عزم الدوران الناتج عن الدوار الرئيسى",
+      "تبريد المحرك",
+      "توليد الرفع"
+     ],
+     "answer": 1,
+     "explain": "دوار الذيل يمنع جسم المروحية من الدوران عكس اتجاه الدوار الرئيسى (Anti-torque).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالطيران الانتقالى (Translational Lift)؟",
+     "options": [
+      "دوران المروحية حول نفسها",
+      "فقدان الرفع عند الهبوط",
+      "زيادة كفاءة الدوار عند التحرك للأمام",
+      "إيقاف المحرك"
+     ],
+     "answer": 2,
+     "explain": "مع زيادة السرعة الأمامية يتحسن تدفق الهواء عبر الدوار فتزيد كفاءته (Translational Lift).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالطيران الآلى للدوار (Autorotation)؟",
+     "options": [
+      "الطيران بدون طيار",
+      "التحكم عن بعد",
+      "دوران المروحية على الأرض",
+      "دوران الدوار بقوة تدفق الهواء الصاعد عند فقد المحرك"
+     ],
+     "answer": 3,
+     "explain": "فى Autorotation يهبط الطيار مستخدمًا تدفق الهواء لإدارة الدوار والهبوط بأمان (Autorotation).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما الخطر من حالة الحلقة الدوامية (Vortex Ring State)؟",
+     "options": [
+      "فقدان الرفع نتيجة إعادة تدوير الهواء حول الدوار",
+      "تلف المروحة",
+      "انقطاع الاتصال",
+      "زيادة سرعة المحرك"
+     ],
+     "answer": 0,
+     "explain": "الهبوط السريع مع سرعة أمامية منخفضة قد يعيد الهواء للدوار فيفقد الرفع (Settling with Power).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالتحويم (Hover)؟",
+     "options": [
+      "الهبوط العمودى",
+      "البقاء فى الجو فى موضع ثابت",
+      "الدوران الكامل",
+      "الطيران السريع"
+     ],
+     "answer": 1,
+     "explain": "التحويم يعنى توازن الرفع مع الوزن بلا حركة أفقية (Hover).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "لماذا يحتاج الطيار إلى تصحيح الدفة عند تغيّر قوة المحرك فى المروحية؟",
+     "options": [
+      "لأن الدفة تتحكم فى الوقود",
+      "لأنها تخفض الحرارة",
+      "لأن تغيّر عزم الدوران يغيّر اتجاه الجسم",
+      "لأنها تزيد الرفع"
+     ],
+     "answer": 2,
+     "explain": "تغيّر العزم يستدعى تصحيحًا بدوار الذيل للحفاظ على الاتجاه (Torque Effect).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالوزن والتوازن فى المروحية؟",
+     "options": [
+      "تغيير لون الطائرة",
+      "زيادة عدد الركاب",
+      "قياس الوقود",
+      "توزيع الحمل بما يحفظ مركز الثقل داخل حدوده"
+     ],
+     "answer": 3,
+     "explain": "مركز الثقل يؤثر فى التحكم والاستقرار وأداء المروحية (Weight and Balance).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما أثر الريح على التحويم؟",
+     "options": [
+      "يستدعى تصحيحًا مستمرًا للحفاظ على الموقع",
+      "توقف الدوار",
+      "تزيد الرفع دائمًا",
+      "لا تؤثر"
+     ],
+     "answer": 0,
+     "explain": "الريح تدفع المروحية، فيصحح الطيار الموقع بالتحكم المستمر (Hover in Wind).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالهبوط الذاتى الآمن عند فقد المحرك؟",
+     "options": [
+      "القفز من الطائرة",
+      "إجراء الطيران الآلى والهبوط المنضبط",
+      "الاستمرار فى الطيران",
+      "الهبوط بالمظلة"
+     ],
+     "answer": 1,
+     "explain": "التدريب على Autorotation شرط للسلامة عند فقد المحرك (Engine Failure in Hover/Autorotation).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما وظيفة نظام التحكم فى الدوار؟",
+     "options": [
+      "قياس السرعة",
+      "توليد الكهرباء",
+      "تغيير زاوية شفرات الدوار للتحكم فى الرفع والاتجاه",
+      "تبريد الزيت"
+     ],
+     "answer": 2,
+     "explain": "تغيّر الزوايا دوريًا وجماعيًا يحدد الرفع والاتجاه (Cyclic and Collective).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالعصا الدورية (Cyclic)؟",
+     "options": [
+      "التحكم فى الاتصالات",
+      "التحكم فى الوقود",
+      "التحكم فى سرعة المحرك",
+      "التحكم فى ميل مستوى الدوار فيتحرك المروحية أفقيًا"
+     ],
+     "answer": 3,
+     "explain": "Cyclic يميل مستوى الدوار فينتج حركة أفقية (Cyclic Control).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما وظيفة الرافعة الجماعية (Collective)؟",
+     "options": [
+      "تغيير زاوية الشفرات كلها معًا لزيادة أو تقليل الرفع",
+      "تغيير اتجاه المروحية",
+      "إيقاف المحرك",
+      "التحكم فى دوار الذيل"
+     ],
+     "answer": 0,
+     "explain": "Collective يغيّر زاوية الشفرات جماعيًا فتزيد الرفع أو تقل (Collective Pitch).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالاهتزاز المفرط فى المروحية؟",
+     "options": [
+      "علامة على زيادة السرعة",
+      "مؤشر على خلل ميكانيكى أو خلل فى التوازن",
+      "أمر طبيعى دائمًا",
+      "دليل على نقص الوقود"
+     ],
+     "answer": 1,
+     "explain": "الاهتزاز غير الطبيعى يستدعى فحصًا فوريًا وإيقاف التشغيل عند الشك (Vibration).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    },
+    {
+     "q": "لماذا تُستخدم المروحيات فى عمليات الإنقاذ؟",
+     "options": [
+      "لسرعتها العالية",
+      "لانخفاض تكلفتها",
+      "لقدرتها على الهبوط والتحويم فى مساحات ضيقة",
+      "لقدرتها على الطيران بلا وقود"
+     ],
+     "answer": 2,
+     "explain": "القدرة على التحويم والهبوط العمودى تجعلها مناسبة للإنقاذ (SAR Helicopters).",
+     "source": "FAA — Helicopter Flying Handbook (FAA-H-8083-21B) · faa.gov"
+    }
+   ]
+  },
+  {
+   "id": "aviation-20",
+   "title": "إجراءات الإقلاع والهبوط",
+   "questions": [
+    {
+     "q": "ما المقصود بالإقلاع من مدرج قصير (Short Field Takeoff)؟",
+     "options": [
+      "الإقلاع من ممر",
+      "الإقلاع بسرعة عالية فقط",
+      "الإقلاع بدون قلابات",
+      "استخدام تقنيات لتحقيق أقصى أداء فى مسافة محدودة"
+     ],
+     "answer": 3,
+     "explain": "الإقلاع القصير يعتمد على استخدام القلابات المناسبة والسرعة المحددة وأقصى أداء (Short Field Technique).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الإجراء المناسب للهبوط على مدرج قصير؟",
+     "options": [
+      "الاقتراب بسرعة محددة والهبوط قرب العتبة والكبح الأقصى",
+      "الاقتراب بسرعة عالية",
+      "الهبوط دون قلابات",
+      "الهبوط فى منتصف المدرج"
+     ],
+     "answer": 0,
+     "explain": "الهبوط القصير يبدأ عند العتبة بسرعة الاقتراب المناسبة مع كبح فعال (Short Field Landing).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الفرق فى الهبوط على أرض رخوة (Soft Field)؟",
+     "options": [
+      "الاقتراب بسرعة عالية",
+      "الحفاظ على العجلات فوق السطح وتقليل الضغط على العتاد",
+      "استخدام الكبح الأقصى",
+      "الهبوط بقوة"
+     ],
+     "answer": 1,
+     "explain": "الأرض الرخوة تحتاج هبوطًا لطيفًا والحفاظ على الرفع لتقليل مقاومة العجلات (Soft Field Technique).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالهبوط والانطلاق (Touch and Go)؟",
+     "options": [
+      "الهبوط النهائى",
+      "الطيران المنخفض",
+      "ملامسة المدرج ثم الإقلاع مباشرة دون توقف كامل",
+      "إلغاء الرحلة"
+     ],
+     "answer": 2,
+     "explain": "يُستخدم فى التدريب لتوفير الوقت مع تكرار تدريب الهبوط والإقلاع (Touch and Go).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بإعادة التحليق (Go-around)؟",
+     "options": [
+      "تغيير المدرج",
+      "الهبوط على الماء",
+      "الهبوط الاضطرارى",
+      "إلغاء الهبوط والاستمرار فى الطيران بحسب إجراء محدد"
+     ],
+     "answer": 3,
+     "explain": "إعادة التحليق إجراء سلامة يُنفذ عند اقتراب غير مستقر أو عائق على المدرج (Go-around).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "متى يكون الاقتراب غير مستقر (Unstabilised Approach)؟",
+     "options": [
+      "عند الخروج عن حدود السرعة أو المسار أو معدل الهبوط المحدد",
+      "عندما يكون المدرج طويلًا",
+      "عندما تكون الريح هادئة",
+      "عندما يكون الطقس صافيًا"
+     ],
+     "answer": 0,
+     "explain": "الاقتراب غير المستقر يستدعى إعادة التحليق لتجنب هبوط غير آمن (Stabilised Approach Criteria).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما أثر الريح الأمامية على مسافة الهبوط؟",
+     "options": [
+      "لا تؤثر",
+      "تقللها",
+      "تلغيها",
+      "تزيدها"
+     ],
+     "answer": 1,
+     "explain": "الريح الأمامية تقلل السرعة الأرضية عند اللمس فتقصر مسافة التوقف (Headwind Landing).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما أفضل تقنية للهبوط مع ريح جانبية؟",
+     "options": [
+      "تغيير المدرج دائمًا",
+      "الهبوط بلا تصحيح",
+      "تصحيح الاتجاه أو الانزلاق للحفاظ على محور المدرج حتى اللمس",
+      "زيادة السرعة فقط"
+     ],
+     "answer": 2,
+     "explain": "التصحيح بالانزلاق أو بالاتجاه يحافظ على المسار ويقلل خطر الخروج عن المدرج (Crosswind Technique).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "لماذا تُستخدم القلابات عند الإقلاع؟",
+     "options": [
+      "لزيادة السرعة القصوى",
+      "لتبريد المحرك",
+      "لتقليل السحب",
+      "لزيادة الرفع وتقصير مسافة الإقلاع"
+     ],
+     "answer": 3,
+     "explain": "القلابات تزيد الرفع فى السرعات المنخفضة فتقل مسافة الإقلاع مع مراعاة حدود الأداء (Takeoff Flaps).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالمسافة المتاحة للإقلاع (TODA)؟",
+     "options": [
+      "طول المسافة المتاحة لإكمال الإقلاع",
+      "عرض المدرج",
+      "ارتفاع المطار",
+      "طول الممر"
+     ],
+     "answer": 0,
+     "explain": "TODA تشمل المدرج مع خلوص الإقلاع المحدد (Take-off Distance Available).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما وظيفة علامات منطقة اللمس فى تحديد نقطة الهبوط؟",
+     "options": [
+      "تحديد اتجاه الريح",
+      "مساعدة الطيار على تقدير نقطة اللمس المناسبة",
+      "تحديد مواقف الطائرات",
+      "تحديد سرعة الطائرة"
+     ],
+     "answer": 1,
+     "explain": "علامات منطقة اللمس تمنح مرجعًا بصريًا لنقطة اللمس (Touchdown Point Markings).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "لماذا يُمنع الهبوط قبل العتبة؟",
+     "options": [
+      "لأنه يقلل الوقود",
+      "لأنه يمنع الكبح",
+      "لأن الجزء قبل العتبة قد لا يكون صالحًا أو آمنًا",
+      "لأنه أسرع"
+     ],
+     "answer": 2,
+     "explain": "الهبوط قبل العتبة خطر بسبب العوائق وقلة المسافة المتاحة (Undershoot).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالكبح الأقصى (Maximum Braking)؟",
+     "options": [
+      "الكبح بلطف",
+      "إيقاف المحرك",
+      "استخدام القلابات فقط",
+      "استخدام الفرامل بأقصى فعالية مع الحفاظ على التحكم"
+     ],
+     "answer": 3,
+     "explain": "الكبح الأقصى يقلل مسافة التوقف لكنه يحتاج تحكمًا فى الاتجاه وحالة مدرج مناسبة (Maximum Braking).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما أثر المدرج المبلل على مسافة الهبوط؟",
+     "options": [
+      "يزيدها",
+      "لا يؤثر",
+      "يلغيها",
+      "يقللها"
+     ],
+     "answer": 0,
+     "explain": "قلة التماسك تزيد مسافة التوقف، وقد تتطلب سرعة اقتراب وإجراءات خاصة (Wet Runway).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الإجراء عند فقد الاتجاه على المدرج بعد اللمس؟",
+     "options": [
+      "الفرملة الكاملة فورًا",
+      "الحفاظ على محور المدرج وتصحيح لطيف دون فرملة مفاجئة",
+      "الانحراف عن المدرج",
+      "زيادة السرعة"
+     ],
+     "answer": 1,
+     "explain": "التصحيح اللطيف يمنع الانحراف والخروج عن المدرج (Directional Control).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    }
+   ]
+  },
+  {
+   "id": "aviation-21",
+   "title": "الملاحة التقليدية وقراءة الأجهزة",
+   "questions": [
+    {
+     "q": "ما المقصود بالملاحة بالحساب الميت (Dead Reckoning)؟",
+     "options": [
+      "الملاحة بالرادار",
+      "الاعتماد على الأقمار فقط",
+      "حساب الموقع من السرعة والاتجاه والزمن",
+      "الملاحة بالنجوم"
+     ],
+     "answer": 2,
+     "explain": "الحساب الميت يحسب الموقع من معطيات معروفة دون رؤية معالم أرضية (Dead Reckoning).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالملاحة بالمعالم (Pilotage)؟",
+     "options": [
+      "الملاحة بالأقمار",
+      "الملاحة بالرادار",
+      "الطيران بالأجهزة فقط",
+      "الاهتمام بالمعالم الأرضية للملاحة"
+     ],
+     "answer": 3,
+     "explain": "Pilotage يعتمد على مطابقة الخريطة بالمعالم المرئية (Pilotage).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة نظام NDB/ADF؟",
+     "options": [
+      "تحديد اتجاه الطائرة بالنسبة لمحطة راديوية أرضية",
+      "تحديد سرعة الريح",
+      "تحديد المسافة",
+      "تحديد الارتفاع"
+     ],
+     "answer": 0,
+     "explain": "ADF يشير إلى محطة NDB فيمنح خط اتجاه للملاحة (Non-Directional Beacon).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بخط الاتجاه (Radial) من محطة VOR؟",
+     "options": [
+      "سرعة الطائرة",
+      "خط اتجاه مغناطيسى من المحطة إلى الخارج",
+      "المسافة من المحطة",
+      "الارتفاع فوق المحطة"
+     ],
+     "answer": 1,
+     "explain": "الـ Radial خط اتجاه من المحطة، ويُستخدم لتحديد المسار (VOR Radial).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "كيف يُعرف الطيار أنه فوق محطة VOR؟",
+     "options": [
+      "عندما تتوقف الإبرة",
+      "عندما يزيد الارتفاع",
+      "عندما تبدأ الإبرة فى الدوران بلا اتجاه ثابت (Cone of Confusion)",
+      "عندما تنخفض السرعة"
+     ],
+     "answer": 2,
+     "explain": "قرب المحطة يضطرب مؤشر الاتجاه فيما يُعرف بمخروط الالتباس (Station Passage).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما وظيفة مؤشر DME؟",
+     "options": [
+      "قياس السرعة الأرضية",
+      "قياس اتجاه الريح",
+      "قياس الارتفاع",
+      "قياس المسافة المائلة إلى المحطة"
+     ],
+     "answer": 3,
+     "explain": "DME يحسب المسافة من زمن تأخر الإشارة (Distance Measuring Equipment).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بسرعة الطائرة بالنسبة للأرض (Groundspeed)؟",
+     "options": [
+      "السرعة الفعلية بالنسبة لسطح الأرض بعد تأثير الريح",
+      "سرعة الريح",
+      "السرعة المشار إليها",
+      "السرعة الحقيقية بالنسبة للهواء"
+     ],
+     "answer": 0,
+     "explain": "Groundspeed = True Airspeed معدلة بتأثير الريح (Groundspeed).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "كيف تؤثر الريح الجانبية على المسار المطلوب؟",
+     "options": [
+      "تقلل الارتفاع",
+      "تستدعى تصحيح زاوية الاتجاه للحفاظ على المسار",
+      "لا تؤثر",
+      "تزيد السرعة دائمًا"
+     ],
+     "answer": 1,
+     "explain": "زاوية التصحيح (Wind Correction Angle) تعوّض الانحراف عن المسار (Wind Correction).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالمسار المغناطيسى (Magnetic Track)؟",
+     "options": [
+      "اتجاه المسار بالنسبة للشمال الحقيقى",
+      "الارتفاع المغناطيسى",
+      "اتجاه المسار بالنسبة للشمال المغناطيسى",
+      "سرعة الريح"
+     ],
+     "answer": 2,
+     "explain": "المغناطيسى يشير إلى الشمال المغناطيسى، ويختلف عن الحقيقى بمقدار الانحراف المغناطيسى (Magnetic Track).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الفرق بين الشمال الحقيقى والمغناطيسى؟",
+     "options": [
+      "لا فرق بينهما",
+      "المغناطيسى أدق دائمًا",
+      "الحقيقى يتغير كل ساعة",
+      "الفرق هو الانحراف المغناطيسى فى الموقع"
+     ],
+     "answer": 3,
+     "explain": "الانحراف المغناطيسى (Variation) يختلف بحسب الموقع والزمن (Magnetic Variation).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة خريطة الطيران (Sectional Chart)؟",
+     "options": [
+      "عرض المعلومات الملاحية والمطارات والمساحات الجوية",
+      "عرض الطقس الحالى",
+      "عرض جدول الرحلات",
+      "عرض أسعار الوقود"
+     ],
+     "answer": 0,
+     "explain": "الخرائط الملاحية تُظهر المطارات والمساعدات والمساحات الجوية (Aeronautical Chart).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بنقطة الطريق (Waypoint)؟",
+     "options": [
+      "برج المراقبة",
+      "موقع محدد على المسار يُستخدم للملاحة",
+      "مطار بديل",
+      "منطقة وقوف"
+     ],
+     "answer": 1,
+     "explain": "نقاط الطريق تحدد المسار بين نقطة وأخرى (Waypoint).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما وظيفة البوصلة المغناطيسية فى الطائرة؟",
+     "options": [
+      "قياس الوقود",
+      "قياس الارتفاع",
+      "إظهار الاتجاه بالنسبة للشمال المغناطيسى",
+      "قياس السرعة"
+     ],
+     "answer": 2,
+     "explain": "البوصلة تعطى اتجاهًا مغناطيسيًا مع أخطاء دوران معروفة (Magnetic Compass).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالانحراف الدورانى (Turning Error) فى البوصلة؟",
+     "options": [
+      "خطأ فى الارتفاع",
+      "خطأ فى السرعة",
+      "خطأ فى الوقود",
+      "خطأ يظهر أثناء الدوران فى خطوط العرض العالية"
+     ],
+     "answer": 3,
+     "explain": "البوصلة تتأثر بالتسارع والدوران، فيُستخدم الجيروسكوب كبديل (Compass Errors).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "لماذا يُخطط للوقود والبديل فى الملاحة اليدوية؟",
+     "options": [
+      "لأن التقدير قد يختلف عن الواقع بسبب الريح والانحراف",
+      "لأن الخرائط قديمة",
+      "لأن الوقود رخيص",
+      "لأن الرادار لا يعمل"
+     ],
+     "answer": 0,
+     "explain": "الاحتياطى يغطى فروق الريح والمسار والوقت (Fuel and Alternate Planning).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    }
+   ]
+  },
+  {
+   "id": "aviation-22",
+   "title": "تنظيم الطيران الدولى",
+   "questions": [
+    {
+     "q": "ما المنظمة التى تضع معايير الطيران المدنى الدولى؟",
+     "options": [
+      "EASA",
+      "ICAO",
+      "IATA",
+      "FAA"
+     ],
+     "answer": 1,
+     "explain": "ICAO وكالة الأمم المتحدة التى تضع المعايير والتوصيات للطيران المدنى (ICAO).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما المقصود بـ SARPs فى ICAO؟",
+     "options": [
+      "إجراءات الصيانة",
+      "قواعد شركات الطيران",
+      "المعايير والممارسات الموصى بها",
+      "أسعار التذاكر"
+     ],
+     "answer": 2,
+     "explain": "SARPs هى المعايير والممارسات الموصى بها فى ملاحق اتفاقية شيكاغو (Standards and Recommended Practices).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما الفرق بين ICAO وIATA؟",
+     "options": [
+      "IATA حكومية",
+      "ICAO تجارية",
+      "لا فرق بينهما",
+      "ICAO منظمة حكومية لوضع المعايير، وIATA اتحاد لشركات الطيران"
+     ],
+     "answer": 3,
+     "explain": "ICAO تنظيمية دولية، وIATA منظمة صناعية لشركات الطيران (ICAO vs IATA).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما المقصود بحرية العبور (First Freedom of the Air)؟",
+     "options": [
+      "حق الطيران فوق دولة دون الهبوط فيها",
+      "حق النقل بين دولتين أجنبيتين",
+      "حق الهبوط التقنى",
+      "حق النقل التجارى الكامل"
+     ],
+     "answer": 0,
+     "explain": "الحريات الجوية تحدد حقوق التشغيل التجارى بين الدول (Freedoms of the Air).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما المقصود بالاتفاقية الثنائية للطيران؟",
+     "options": [
+      "اتفاق داخلى",
+      "اتفاق بين دولتين ينظم حقوق التشغيل بينهما",
+      "اتفاق بين شركتين",
+      "اتفاق بين مطارين"
+     ],
+     "answer": 1,
+     "explain": "الاتفاقيات الثنائية تحدد المسارات والسعات والحقوق (Bilateral Air Services Agreement).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما وظيفة منظمة EASA؟",
+     "options": [
+      "تنظيم التجارة",
+      "إصدار التأشيرات",
+      "تنظيم سلامة الطيران المدنى فى الاتحاد الأوروبى",
+      "إدارة المطارات"
+     ],
+     "answer": 2,
+     "explain": "EASA هى وكالة سلامة الطيران الأوروبية (European Union Aviation Safety Agency).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما المقصود بالملحق 13 من ملاحق ICAO؟",
+     "options": [
+      "الاتصالات",
+      "قواعد الطقس",
+      "التراخيص",
+      "التحقيق فى حوادث الطائرات"
+     ],
+     "answer": 3,
+     "explain": "Annex 13 ينظم التحقيق فى الحوادث والوقائع (Aircraft Accident Investigation).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما المقصود بالملحق 19 من ملاحق ICAO؟",
+     "options": [
+      "إدارة السلامة (SMS)",
+      "الأمن",
+      "الشحن",
+      "البيئة"
+     ],
+     "answer": 0,
+     "explain": "Annex 19 يعنى بإدارة السلامة فى الطيران (Safety Management).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "من المسؤول عن تنفيذ معايير ICAO داخل الدولة؟",
+     "options": [
+      "شركات الطيران فقط",
+      "سلطة الطيران المدنى الوطنية",
+      "المطارات فقط",
+      "المصنعون"
+     ],
+     "answer": 1,
+     "explain": "الدولة تتبنى المعايير وتنفذها عبر سلطتها للطيران المدنى (State Authority).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما المقصود ببرنامج السلامة الوطنية (SSP)؟",
+     "options": [
+      "برنامج تدريب طيارين",
+      "خطة تسويق",
+      "إطار دولة لإدارة السلامة والرقابة",
+      "نظام حجز"
+     ],
+     "answer": 2,
+     "explain": "SSP يحدد أهداف السلامة والرقابة على مستوى الدولة (State Safety Programme).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "ما المقصود بنظام إدارة السلامة (SMS) لدى المشغل؟",
+     "options": [
+      "نظام صيانة فقط",
+      "نظام مبيعات",
+      "نظام حجز",
+      "نظام منظم لإدارة المخاطر والسلامة فى التشغيل"
+     ],
+     "answer": 3,
+     "explain": "SMS يشمل السياسات وتحديد المخاطر وضمان الأداء (Safety Management System).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "لماذا تُعتمد إجراءات التشغيل القياسية (SOP)؟",
+     "options": [
+      "لتوحيد الأداء وتقليل الأخطاء",
+      "لتحسين الديكور",
+      "لزيادة عدد الموظفين",
+      "لتقليل التدريب"
+     ],
+     "answer": 0,
+     "explain": "SOP توفر إجراءات موثقة موحدة تُتبع فى التشغيل (Standard Operating Procedures).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "ما المقصود بشهادة المشغل الجوى (AOC)؟",
+     "options": [
+      "تصريح مطار",
+      "تصريح للشركة بمزاولة النقل الجوى وفق الشروط",
+      "شهادة صيانة",
+      "رخصة طيار"
+     ],
+     "answer": 1,
+     "explain": "AOC تصدرها السلطة بعد التحقق من الكفاءة والسلامة (Air Operator Certificate).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما وظيفة الملحق 2 من ملاحق ICAO؟",
+     "options": [
+      "الأمن",
+      "الشحن",
+      "قواعد الطيران",
+      "الأرصاد"
+     ],
+     "answer": 2,
+     "explain": "Annex 2 يحدد قواعد الطيران العامة فى الجو وعلى الأرض (Rules of the Air).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "لماذا يُلزم المشغل بالإبلاغ عن الحوادث والوقائع الجسيمة؟",
+     "options": [
+      "لإصدار التأشيرات",
+      "لحساب الوقود",
+      "لتحديد الغرامات فقط",
+      "لتحليل الأسباب ومنع التكرار"
+     ],
+     "answer": 3,
+     "explain": "الإبلاغ يدعم التحقيق والسلامة الوقائية (Occurrence Reporting).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    }
+   ]
+  },
+  {
+   "id": "aviation-23",
+   "title": "السلامة الجوية والتحقيق فى الحوادث",
+   "questions": [
+    {
+     "q": "ما المقصود بحادث طيران (Accident) وفق ICAO؟",
+     "options": [
+      "حدث ينتج عنه إصابة جسيمة أو تلف كبير للطائرة",
+      "أى تأخير رحلة",
+      "أى عطل بسيط",
+      "أى هبوط مبكر"
+     ],
+     "answer": 0,
+     "explain": "التعريف الدولى يفصل بين الحادث والواقعة بناءً على درجة الإصابة والتلف (Accident Definition).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما الفرق بين الحادث والواقعة (Incident)؟",
+     "options": [
+      "الحادث إدارى",
+      "الحادث يتضمن ضررًا أو إصابة أكبر، والواقعة أقل خطورة",
+      "الواقعة أخطر دائمًا",
+      "لا فرق بينهما"
+     ],
+     "answer": 1,
+     "explain": "التصنيف يعتمد على شدّة الأثر، وكلتاهما تُبلَّغ وتُحقَّق (Incident).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما وظيفة الصندوق الأسود (FDR)؟",
+     "options": [
+      "تسجيل الصوت فقط",
+      "تسجيل الركاب",
+      "تسجيل معطيات الرحلة مثل السرعة والارتفاع والمسار",
+      "تسجيل الطقس"
+     ],
+     "answer": 2,
+     "explain": "مسجل معطيات الرحلة يسجل معاملات الطائرة (Flight Data Recorder).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما وظيفة مسجل صوت الكابينة (CVR)؟",
+     "options": [
+      "تسجيل بيانات المحرك",
+      "تسجيل الوقود",
+      "تسجيل الرادار",
+      "تسجيل الأصوات والاتصالات فى الكابينة"
+     ],
+     "answer": 3,
+     "explain": "CVR يسجل الحوار والاتصالات للمساعدة فى التحقيق (Cockpit Voice Recorder).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما الهدف الأساسى من التحقيق فى الحوادث؟",
+     "options": [
+      "منع تكرار الحوادث لا تحديد المسؤولية",
+      "إغلاق الشركة",
+      "إصدار تقارير إعلامية",
+      "تحديد الغرامات"
+     ],
+     "answer": 0,
+     "explain": "التحقيق يهدف للسلامة واستخلاص الدروس (Accident Prevention).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما المقصود بالثقافة العادلة (Just Culture)؟",
+     "options": [
+      "منع الإبلاغ",
+      "تشجيع الإبلاغ عن الأخطاء دون خوف من العقاب إلا عند الإهمال الجسيم",
+      "إخفاء الأخطاء",
+      "معاقبة كل خطأ"
+     ],
+     "answer": 1,
+     "explain": "الثقافة العادلة توازن بين المساءلة وتشجيع الإبلاغ (Just Culture).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "ما المقصود بنظام الإبلاغ الطوعى؟",
+     "options": [
+      "إلزام الإبلاغ عن الحوادث فقط",
+      "إبلاغ الجمهور",
+      "إتاحة الإبلاغ عن المخاطر دون عقاب لتحديد المشكلات مبكرًا",
+      "إلغاء الإبلاغ"
+     ],
+     "answer": 2,
+     "explain": "الإبلاغ الطوعى يكشف المخاطر قبل تحولها لحوادث (Voluntary Reporting).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "ما المقصود بتحليل السبب الجذرى (Root Cause Analysis)؟",
+     "options": [
+      "تقييم التكلفة",
+      "تحديد اسم المتسبب",
+      "إحصاء الحوادث",
+      "البحث عن الأسباب الأساسية للمشكلة لا الأعراض"
+     ],
+     "answer": 3,
+     "explain": "تحليل الجذر يكشف العوامل النظامية التى أدت للحدث (Root Cause).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "ما فائدة تحليل المخاطر الاستباقى؟",
+     "options": [
+      "تحديد المخاطر قبل وقوعها ووضع ضوابط",
+      "التحقيق بعد الحادث",
+      "حساب التكلفة",
+      "تدريب الطيارين فقط"
+     ],
+     "answer": 0,
+     "explain": "التحليل الاستباقى يقلل احتمالية الحوادث (Proactive Risk Management).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "ما المقصود بسلامة المدرج (Runway Safety) كأولوية؟",
+     "options": [
+      "زيادة سرعة الهبوط",
+      "منع التصادم والاقتحام والخروج عن المدرج",
+      "إلغاء الممرات",
+      "تقليل الإضاءة"
+     ],
+     "answer": 1,
+     "explain": "سلامة المدرج من أهم مجالات المخاطر فى المطارات (Runway Safety).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "لماذا تُحلَّل بيانات الطيران (FDA) دوريًا؟",
+     "options": [
+      "لتحديد الأسعار",
+      "لتنظيم الحجوزات",
+      "لكشف الأنماط والمخاطر الكامنة فى التشغيل",
+      "لحساب الرواتب"
+     ],
+     "answer": 2,
+     "explain": "تحليل بيانات الرحلة يكشف الانحرافات قبل أن تصبح حوادث (Flight Data Analysis).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    },
+    {
+     "q": "ما المقصود بالحادث الكارثى (Catastrophe) فى تصنيف الحوادث؟",
+     "options": [
+      "عطل فنى",
+      "حادث بسيط",
+      "واقعة",
+      "حادث بعدد وفيات كبير أو تلف جسيم"
+     ],
+     "answer": 3,
+     "explain": "التصنيفات تختلف بحسب الشدة والعدد، وتستخدمها جهات التحقيق (Accident Severity).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما وظيفة جهة التحقيق المستقلة؟",
+     "options": [
+      "ضمان تحقيق موضوعى غير متأثر بمصالح الأطراف",
+      "تحديد الأسعار",
+      "تسريع الرحلات",
+      "حماية الشركة"
+     ],
+     "answer": 0,
+     "explain": "الاستقلال يحفظ موضوعية التحقيق ومصداقيته (Independent Investigation).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما المقصود بتقرير السلامة النهائى؟",
+     "options": [
+      "تقرير مالى",
+      "تقرير يوثق التحقيق والنتائج والتوصيات",
+      "تقرير تسويقى",
+      "تقرير طقس"
+     ],
+     "answer": 1,
+     "explain": "التقرير النهائى ينشر النتائج والتوصيات لمنع التكرار (Final Report).",
+     "source": "ICAO Annex 13 — Aircraft Accident and Incident Investigation · icao.int"
+    },
+    {
+     "q": "ما أهم أثر لبرامج السلامة على شركات الطيران؟",
+     "options": [
+      "تقليل الرحلات",
+      "زيادة الأسعار",
+      "تقليل الحوادث والتكاليف وتحسين الأداء",
+      "إلغاء التدريب"
+     ],
+     "answer": 2,
+     "explain": "السلامة المنظمة تخفض المخاطر والتكاليف وتحسن السمعة (Safety Performance).",
+     "source": "ICAO Annex 19 — Safety Management · icao.int"
+    }
+   ]
   }
  ],
  "desc": "مبادئ الطيران، الأرصاد الجوية، أداء الطائرة، وإجراءات السلامة.",

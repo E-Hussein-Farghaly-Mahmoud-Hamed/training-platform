@@ -3351,6 +3351,936 @@
      "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
     }
    ]
+  },
+  {
+   "id": "aptitude-19",
+   "title": "الربح والخسارة والتسعير",
+   "questions": [
+    {
+     "q": "اشترى تاجر سلعة بـ 400 جنيه وباعها بـ 500. ما نسبة الربح على التكلفة؟",
+     "options": [
+      "25%",
+      "20%",
+      "50%",
+      "30%"
+     ],
+     "answer": 0,
+     "explain": "الربح = 100 جنيه، ونسبته إلى التكلفة = 100 ÷ 400 = 25% (Profit Percentage on Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "اشترى تاجر سلعة بـ 800 جنيه وباعها بـ 700. ما نسبة الخسارة؟",
+     "options": [
+      "14%",
+      "12.5%",
+      "20%",
+      "10%"
+     ],
+     "answer": 1,
+     "explain": "الخسارة = 100 جنيه، ونسبتها = 100 ÷ 800 = 12.5% (Loss Percentage).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "سلعة تكلفتها 250 جنيهًا ويُراد ربح 20% على التكلفة. ما سعر البيع؟",
+     "options": [
+      "320 جنيهًا",
+      "280 جنيهًا",
+      "300 جنيه",
+      "310 جنيهات"
+     ],
+     "answer": 2,
+     "explain": "الربح = 250 × 0.2 = 50، وسعر البيع = 300 جنيه (Markup on Cost).",
+     "source": "Khan Academy — Percentages and proportional reasoning · khanacademy.org/math"
+    },
+    {
+     "q": "سعر بيع سلعة 360 جنيهًا بربح 20% على التكلفة. ما التكلفة؟",
+     "options": [
+      "320 جنيهًا",
+      "340 جنيهًا",
+      "280 جنيهًا",
+      "300 جنيه"
+     ],
+     "answer": 3,
+     "explain": "التكلفة × 1.2 = 360، فالتكلفة = 300 جنيه (Cost from Selling Price).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما معنى هامش الربح الإجمالى 30%؟",
+     "options": [
+      "أن 30% من سعر البيع ربح إجمالى",
+      "أن الضريبة 30%",
+      "أن الخسارة 30%",
+      "أن 30% من التكلفة ربح"
+     ],
+     "answer": 0,
+     "explain": "هامش الربح الإجمالى يُحسب على سعر البيع: (البيع − التكلفة) ÷ البيع (Gross Margin).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "سلعة تكلفتها 500 وبِيعت بـ 650. ما هامش الربح الإجمالى تقريبًا؟",
+     "options": [
+      "30%",
+      "23%",
+      "35%",
+      "25%"
+     ],
+     "answer": 1,
+     "explain": "الربح 150، والهامش = 150 ÷ 650 ≈ 23% (Gross Margin on Sales).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما المقصود بنقطة التعادل (Break-even)؟",
+     "options": [
+      "أعلى ربح ممكن",
+      "حجم المخزون",
+      "الحجم الذى تتساوى عنده الإيرادات مع التكاليف الكلية",
+      "أقل سعر ممكن"
+     ],
+     "answer": 2,
+     "explain": "عند نقطة التعادل لا ربح ولا خسارة، لأن الإيراد الكلى يساوى التكلفة الكلية (Break-even Point).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "تكلفة ثابتة 2000 جنيه، وربح الوحدة 40 جنيهًا. كم وحدة للوصول إلى التعادل؟",
+     "options": [
+      "40 وحدة",
+      "60 وحدة",
+      "80 وحدة",
+      "50 وحدة"
+     ],
+     "answer": 3,
+     "explain": "الوحدات = التكلفة الثابتة ÷ ربح الوحدة = 2000 ÷ 40 = 50 وحدة (Break-even Units).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان سعر البيع 120 والتكلفة 90، فما نسبة الربح على التكلفة؟",
+     "options": [
+      "33%",
+      "30%",
+      "25%",
+      "40%"
+     ],
+     "answer": 0,
+     "explain": "الربح 30، ونسبته إلى التكلفة = 30 ÷ 90 = 33.3% (Markup on Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "باع تاجر سلعة بـ 900 جنيه بخسارة 10% من التكلفة. ما التكلفة؟",
+     "options": [
+      "1100 جنيه",
+      "1000 جنيه",
+      "1200 جنيه",
+      "950 جنيهًا"
+     ],
+     "answer": 1,
+     "explain": "التكلفة × 0.9 = 900، فالتكلفة = 1000 جنيه (Cost from Loss).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما الفرق بين الربح الإجمالى والربح الصافى؟",
+     "options": [
+      "لا فرق بينهما",
+      "الإجمالى بعد الضرائب",
+      "الإجمالى بعد خصم تكلفة البضاعة فقط، والصافى بعد كل المصاريف",
+      "الصافى أكبر دائمًا"
+     ],
+     "answer": 2,
+     "explain": "الربح الإجمالى = الإيراد − تكلفة البضاعة، والصافى = الإجمالى − المصاريف الأخرى والضرائب (Gross vs Net Profit).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "سلعة بسعر 200 عليها خصم 15% ثم ضريبة 10% على السعر بعد الخصم. ما السعر النهائى؟",
+     "options": [
+      "190 جنيهًا",
+      "200 جنيه",
+      "195 جنيهًا",
+      "187 جنيهًا"
+     ],
+     "answer": 3,
+     "explain": "بعد الخصم 170، وبعد الضريبة 170 × 1.1 = 187 جنيهًا (Discount then Tax).",
+     "source": "Khan Academy — Percentages and proportional reasoning · khanacademy.org/math"
+    },
+    {
+     "q": "لماذا يُحسب هامش الربح على سعر البيع لا على التكلفة فى التقارير؟",
+     "options": [
+      "لأنه يقيس ما يتبقى من كل جنيه بيع",
+      "لأنه مطلوب قانونًا",
+      "لأنه أسهل حسابًا",
+      "لأنه يزيد الرقم"
+     ],
+     "answer": 0,
+     "explain": "الهامش على البيع يوضح نسبة ما يتبقى من الإيراد بعد تكلفة البضاعة (Margin on Sales).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "تكلفة 8 وحدات 320 جنيهًا. ما تكلفة الوحدة؟",
+     "options": [
+      "35 جنيهًا",
+      "40 جنيهًا",
+      "50 جنيهًا",
+      "45 جنيهًا"
+     ],
+     "answer": 1,
+     "explain": "320 ÷ 8 = 40 جنيهًا للوحدة (Unit Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا زادت التكلفة 10% وبقى سعر البيع كما هو، ماذا يحدث للربح؟",
+     "options": [
+      "لا يتغير",
+      "يتضاعف",
+      "يقل",
+      "يزيد"
+     ],
+     "answer": 2,
+     "explain": "زيادة التكلفة مع ثبات سعر البيع تقلل الفرق بينهما أى الربح (Margin Compression).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-20",
+   "title": "العوامل والمضاعفات وتطبيقاتها",
+   "questions": [
+    {
+     "q": "ما عوامل العدد 12؟",
+     "options": [
+      "1، 3، 4، 12",
+      "1، 2، 6، 12 فقط",
+      "2، 3، 4، 6",
+      "1، 2، 3، 4، 6، 12"
+     ],
+     "answer": 3,
+     "explain": "عوامل 12 هى الأعداد التى تقسمه بلا باقٍ: 1، 2، 3، 4، 6، 12 (Factors).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما أكبر قاسم مشترك للعددين 24 و36؟",
+     "options": [
+      "12",
+      "6",
+      "8",
+      "18"
+     ],
+     "answer": 0,
+     "explain": "عوامل 24 تشمل 12 وعوامل 36 تشمل 12، وهو أكبر قاسم مشترك (GCD).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما أصغر مضاعف مشترك للعددين 6 و8؟",
+     "options": [
+      "18",
+      "24",
+      "48",
+      "12"
+     ],
+     "answer": 1,
+     "explain": "المضاعفات: 6، 12، 18، 24… و8، 16، 24… فأصغر مشترك 24 (LCM).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا كان 24 ÷ 6 = 4 بلا باقٍ، فماذا نستنتج؟",
+     "options": [
+      "24 عامل للعدد 6",
+      "6 عدد أولى",
+      "6 عامل للعدد 24",
+      "24 عدد أولى"
+     ],
+     "answer": 2,
+     "explain": "القسمة بلا باقٍ تعنى أن المقسوم عليه عامل للمقسوم (Divisibility).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "أى الأعداد التالية عدد أولى؟",
+     "options": [
+      "15",
+      "21",
+      "27",
+      "23"
+     ],
+     "answer": 3,
+     "explain": "23 لا تقبل القسمة إلا على 1 ونفسها، أما 15 و21 و27 فلها عوامل أخرى (Prime).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما أصغر عدد يقبل القسمة على 3 و4 و5 معًا؟",
+     "options": [
+      "60",
+      "120",
+      "45",
+      "30"
+     ],
+     "answer": 0,
+     "explain": "المضاعف المشترك الأصغر لـ 3 و4 و5 هو 60 (LCM of Three Numbers).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "كم عددًا أوليًا بين 10 و20؟",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+     ],
+     "answer": 1,
+     "explain": "الأعداد الأولية بين 10 و20 هى 11 و13 و17 و19، أى أربعة (Primes in a Range).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما باقى قسمة 100 على 7؟",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": 2,
+     "explain": "7 × 14 = 98، والباقى 2 (Remainder).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "أى عدد يقبل القسمة على 6؟",
+     "options": [
+      "14",
+      "20",
+      "26",
+      "18"
+     ],
+     "answer": 3,
+     "explain": "18 تقبل القسمة على 2 و3 معًا، فهى تقبل القسمة على 6 (Divisibility by 6).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا قُسم 60 كتابًا على مجموعات متساوية بلا بقية، أى عدد مجموعات غير ممكن؟",
+     "options": [
+      "7",
+      "5",
+      "4",
+      "3"
+     ],
+     "answer": 0,
+     "explain": "7 ليست من عوامل 60، فالقسمة عليها تترك باقيًا (Divisors).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما حاصل ضرب أكبر قاسم مشترك وأصغر مضاعف مشترك للعددين 8 و12؟",
+     "options": [
+      "48",
+      "96",
+      "72",
+      "24"
+     ],
+     "answer": 1,
+     "explain": "GCD(8,12) = 4 وLCM = 24، وحاصل ضربهما = 96 ويساوى حاصل ضرب العددين (GCD × LCM = a × b).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "أى الأعداد يقبل القسمة على 4؟",
+     "options": [
+      "3122",
+      "5010",
+      "2140",
+      "1326"
+     ],
+     "answer": 2,
+     "explain": "عدد يقبل القسمة على 4 إذا كان آخر رقمين منه يقبلان القسمة على 4؛ و40 تقبل القسمة على 4 (Rule for 4).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما عدد عوامل العدد 16؟",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+     ],
+     "answer": 3,
+     "explain": "عوامل 16: 1، 2، 4، 8، 16 أى خمسة عوامل (Number of Factors).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا كان عدد يقبل القسمة على 10، فعلى أى عددين بالتأكيد يقبل القسمة؟",
+     "options": [
+      "2 و5",
+      "3 و5",
+      "4 و5",
+      "6 و5"
+     ],
+     "answer": 0,
+     "explain": "القسمة على 10 تعنى القسمة على 2 و5 معًا لأن 10 = 2 × 5 (Divisibility).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما أصغر مضاعف مشترك للعددين 9 و12؟",
+     "options": [
+      "48",
+      "36",
+      "18",
+      "24"
+     ],
+     "answer": 1,
+     "explain": "9 = 3² و12 = 2² × 3، فالمضاعف المشترك الأصغر = 2² × 3² = 36 (LCM).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-21",
+   "title": "الاحتمال المركب والتوقعات",
+   "questions": [
+    {
+     "q": "عند رمى عملتين معًا، ما احتمال ظهور صورتين؟",
+     "options": [
+      "1/3",
+      "1/8",
+      "1/4",
+      "1/2"
+     ],
+     "answer": 2,
+     "explain": "الاحتمال = 1/2 × 1/2 = 1/4 لأن الرميتين مستقلتان (Independent Events).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "عند رمى حجر نرد مرتين، ما احتمال ظهور 6 فى المرة الأولى و6 فى الثانية؟",
+     "options": [
+      "1/18",
+      "1/12",
+      "1/6",
+      "1/36"
+     ],
+     "answer": 3,
+     "explain": "1/6 × 1/6 = 1/36 (Multiplication Rule).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "عند رمى حجر نرد، ما احتمال ظهور رقم أكبر من 2؟",
+     "options": [
+      "2/3",
+      "1/3",
+      "1/2",
+      "5/6"
+     ],
+     "answer": 0,
+     "explain": "الأرقام 3 و4 و5 و6 أى أربع نتائج من ست، فالاحتمال = 4/6 = 2/3 (Favourable Outcomes).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "كيس فيه 3 كرات حمراء و2 خضراء. ما احتمال سحب كرة خضراء؟",
+     "options": [
+      "4/5",
+      "2/5",
+      "3/5",
+      "1/5"
+     ],
+     "answer": 1,
+     "explain": "الاحتمال = 2 ÷ 5 = 2/5 (Simple Probability).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "إذا سُحبت كرة حمراء من الكيس السابق (3 حمراء و2 خضراء) دون إرجاع، فما احتمال سحب كرة خضراء فى السحب الثانى؟",
+     "options": [
+      "3/4",
+      "2/4",
+      "1/2",
+      "2/5"
+     ],
+     "answer": 2,
+     "explain": "بعد سحب حمراء تبقى 2 حمراء و2 خضراء من 4، فالاحتمال = 2/4 = 1/2 (Without Replacement).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما المقصود بالتوقع الرياضى (Expected Value)؟",
+     "options": [
+      "أقل نتيجة ممكنة",
+      "أعلى نتيجة ممكنة",
+      "عدد التجارب",
+      "متوسط النتائج المرجح باحتمالاتها على المدى الطويل"
+     ],
+     "answer": 3,
+     "explain": "التوقع = مجموع (كل نتيجة × احتمالها)، ويصف المتوسط المتوقع على المدى الطويل (Expected Value).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "فى لعبة: تربح 10 باحتمال 1/2 وتخسر 4 باحتمال 1/2. ما التوقع؟",
+     "options": [
+      "3",
+      "6",
+      "1",
+      "2"
+     ],
+     "answer": 0,
+     "explain": "التوقع = 10 × 0.5 + (−4) × 0.5 = 5 − 2 = 3 (Expected Value).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما احتمال عدم ظهور صورة عند رمى عملة ثلاث مرات؟",
+     "options": [
+      "3/8",
+      "1/8",
+      "1/4",
+      "1/2"
+     ],
+     "answer": 1,
+     "explain": "عدم ظهور صورة يعنى ظهور الكتاب فى الثلاث، والاحتمال = 1/2 × 1/2 × 1/2 = 1/8 (All Tails).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما الفرق بين حدثين متنافيين وحدثين مستقلين؟",
+     "options": [
+      "المتنافيان يؤثر أحدهما فى الآخر",
+      "المستقلان لا يقعان معًا",
+      "المتنافيان لا يقعان معًا، والمستقلان لا يؤثر أحدهما فى احتمال الآخر",
+      "لا فرق بينهما"
+     ],
+     "answer": 2,
+     "explain": "التنافى يمنع الوقوع معًا، والاستقلال يعنى عدم التأثير فى الاحتمال (Mutually Exclusive vs Independent).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "فى مجموعة 20 شخصًا، 12 يفضلون القهوة و8 الشاى. إذا اختير شخص عشوائيًا، ما احتمال أن يفضل الشاى؟",
+     "options": [
+      "3/5",
+      "8/12",
+      "1/2",
+      "2/5"
+     ],
+     "answer": 3,
+     "explain": "الاحتمال = 8 ÷ 20 = 2/5 (Probability from a Group).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما احتمال ظهور رقم فردى أو رقم 2 عند رمى نرد؟",
+     "options": [
+      "2/3",
+      "5/6",
+      "3/4",
+      "1/2"
+     ],
+     "answer": 0,
+     "explain": "الفردية 1 و3 و5 ومعها 2 أى أربع نتائج من ست = 2/3 (Addition Rule).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "إذا كان احتمال نجاح مشروع 0.7 واحتمال نجاح مشروع آخر مستقل 0.5، فما احتمال نجاح الاثنين؟",
+     "options": [
+      "0.5",
+      "0.35",
+      "0.7",
+      "0.2"
+     ],
+     "answer": 1,
+     "explain": "0.7 × 0.5 = 0.35 (Independent Events).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما احتمال سحب ورقة من فصيلة القلوب (Hearts) من مجموعة 52؟",
+     "options": [
+      "1/13",
+      "1/2",
+      "1/4",
+      "4/13"
+     ],
+     "answer": 2,
+     "explain": "13 ورقة قلوب من 52، فالاحتمال = 13/52 = 1/4 (Standard Deck).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "إذا رميت حجر نرد 60 مرة، فما العدد المتوقع لظهور الرقم 4 تقريبًا؟",
+     "options": [
+      "12",
+      "15",
+      "6",
+      "10"
+     ],
+     "answer": 3,
+     "explain": "العدد المتوقع = 60 × 1/6 = 10 (Expected Frequency).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما احتمال أن يكون مجموع رقمى نرد 12؟",
+     "options": [
+      "1/36",
+      "1/12",
+      "1/6",
+      "1/18"
+     ],
+     "answer": 0,
+     "explain": "الحالة الوحيدة هى (6،6) من 36 حالة ممكنة، فالاحتمال 1/36 (Sum of Two Dice).",
+     "source": "Khan Academy — Probability · khanacademy.org/math/statistics-probability"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-22",
+   "title": "معدلات العمل والتكلفة",
+   "questions": [
+    {
+     "q": "أنتج خط 600 وحدة فى 8 ساعات. ما معدل الإنتاج فى الساعة؟",
+     "options": [
+      "80 وحدة",
+      "75 وحدة",
+      "85 وحدة",
+      "70 وحدة"
+     ],
+     "answer": 1,
+     "explain": "600 ÷ 8 = 75 وحدة فى الساعة (Production Rate).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "تكلفة 12 وحدة 480 جنيهًا. ما تكلفة 20 وحدة بالمعدل نفسه؟",
+     "options": [
+      "840 جنيهًا",
+      "960 جنيهًا",
+      "800 جنيه",
+      "720 جنيهًا"
+     ],
+     "answer": 2,
+     "explain": "تكلفة الوحدة 40، و20 × 40 = 800 جنيه (Unit Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "تكلفة التشغيل 150 جنيهًا فى الساعة، ومدة المشروع 6 ساعات. ما التكلفة؟",
+     "options": [
+      "850 جنيهًا",
+      "800 جنيه",
+      "950 جنيهًا",
+      "900 جنيه"
+     ],
+     "answer": 3,
+     "explain": "6 × 150 = 900 جنيه (Operating Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا زادت الإنتاجية من 50 إلى 60 وحدة فى الساعة، فما نسبة الزيادة؟",
+     "options": [
+      "20%",
+      "15%",
+      "10%",
+      "25%"
+     ],
+     "answer": 0,
+     "explain": "الزيادة 10، ونسبتها إلى 50 = 20% (Productivity Gain).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما المقصود بالتكلفة الثابتة؟",
+     "options": [
+      "تكلفة تزيد مع كل وحدة",
+      "تكلفة لا تتغير بتغير حجم الإنتاج فى المدى القصير",
+      "تكلفة العمالة المؤقتة",
+      "تكلفة الوقود"
+     ],
+     "answer": 1,
+     "explain": "التكلفة الثابتة مثل الإيجار لا تتغير مع الكمية فى المدى القصير (Fixed Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما المقصود بالتكلفة المتغيرة؟",
+     "options": [
+      "تكلفة التراخيص",
+      "تكلفة الإيجار",
+      "تكلفة تتغير مع حجم الإنتاج مثل المواد الخام",
+      "تكلفة التأمين"
+     ],
+     "answer": 2,
+     "explain": "التكلفة المتغيرة تزيد أو تقل مع الكمية المنتجة (Variable Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "تكلفة ثابتة 1200 وتكلفة متغيرة 30 للوحدة. ما التكلفة الكلية لإنتاج 40 وحدة؟",
+     "options": [
+      "2600 جنيه",
+      "3000 جنيه",
+      "2500 جنيه",
+      "2400 جنيه"
+     ],
+     "answer": 3,
+     "explain": "التكلفة = 1200 + (40 × 30) = 2400 جنيه (Total Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا أنتجت 40 وحدة بتكلفة كلية 2400 جنيه، فما تكلفة الوحدة؟",
+     "options": [
+      "60 جنيهًا",
+      "65 جنيهًا",
+      "55 جنيهًا",
+      "50 جنيهًا"
+     ],
+     "answer": 0,
+     "explain": "2400 ÷ 40 = 60 جنيهًا للوحدة (Average Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما فائدة زيادة حجم الإنتاج على تكلفة الوحدة عند وجود تكلفة ثابتة؟",
+     "options": [
+      "تلغيها",
+      "تقلل تكلفة الوحدة لأن الثابتة تُوزع على كمية أكبر",
+      "لا تؤثر",
+      "تزيدها"
+     ],
+     "answer": 1,
+     "explain": "توزيع التكلفة الثابتة على عدد أكبر من الوحدات يخفض متوسط التكلفة (Economies of Scale).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "موظف أنجز 45 سجلًا فى 3 ساعات. كم ينجز فى 7 ساعات بالمعدل نفسه؟",
+     "options": [
+      "90 سجلًا",
+      "135 سجلًا",
+      "105 سجلات",
+      "120 سجلًا"
+     ],
+     "answer": 2,
+     "explain": "المعدل 15 سجلًا فى الساعة، و7 × 15 = 105 (Rate).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "تكلفة الطباعة 0.5 جنيه للصفحة وثمن الورق 0.2 جنيه للصفحة. ما تكلفة 200 صفحة؟",
+     "options": [
+      "180 جنيهًا",
+      "120 جنيهًا",
+      "160 جنيهًا",
+      "140 جنيهًا"
+     ],
+     "answer": 3,
+     "explain": "التكلفة للصفحة 0.7، و200 × 0.7 = 140 جنيهًا (Combined Unit Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا انخفض زمن الإنتاج للوحدة من 20 دقيقة إلى 15، فما نسبة الانخفاض فى الزمن؟",
+     "options": [
+      "25%",
+      "30%",
+      "33%",
+      "20%"
+     ],
+     "answer": 0,
+     "explain": "الانخفاض 5 دقائق، ونسبته إلى 20 = 25% (Time Reduction).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما المقصود بالإنتاجية (Productivity)؟",
+     "options": [
+      "حجم المخزون",
+      "المخرجات مقسومة على المدخلات فى فترة",
+      "إجمالى المبيعات",
+      "عدد الموظفين"
+     ],
+     "answer": 1,
+     "explain": "الإنتاجية تقيس كفاءة تحويل المدخلات إلى مخرجات (Output per Input).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "مشروع يحتاج 120 ساعة عمل، والفريق 5 أفراد يعملون 8 ساعات يوميًا. كم يومًا يلزم؟",
+     "options": [
+      "6 أيام",
+      "4 أيام",
+      "3 أيام",
+      "5 أيام"
+     ],
+     "answer": 2,
+     "explain": "ساعات العمل اليومية = 40، والأيام = 120 ÷ 40 = 3 (Workload).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كانت تكلفة الساعة 80 جنيهًا والموظف يعمل 6 ساعات يوميًا لمدة 5 أيام، فما إجمالى التكلفة؟",
+     "options": [
+      "2200 جنيه",
+      "2000 جنيه",
+      "2600 جنيه",
+      "2400 جنيه"
+     ],
+     "answer": 3,
+     "explain": "الساعات = 30، والتكلفة = 30 × 80 = 2400 جنيه (Labour Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-23",
+   "title": "المقارنة واتخاذ القرار بالأرقام",
+   "questions": [
+    {
+     "q": "أى العرضين أفضل: 3 عبوات بـ 60 جنيهًا أم 5 عبوات بـ 90 جنيهًا؟",
+     "options": [
+      "5 عبوات",
+      "لا يمكن المقارنة",
+      "3 عبوات",
+      "متساويان"
+     ],
+     "answer": 0,
+     "explain": "سعر العبوة الأولى 20، والثانية 18، فالثانى أفضل (Unit Price Comparison).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "مشروع أ: تكلفة 5000 وزمن 10 أيام. مشروع ب: تكلفة 4500 وزمن 15 يومًا. أيهما أقل تكلفة يومية؟",
+     "options": [
+      "متساويان",
+      "ب (300 يوميًا)",
+      "لا يمكن",
+      "أ (500 يوميًا)"
+     ],
+     "answer": 1,
+     "explain": "تكلفة اليوم فى أ = 500، وفى ب = 300، فب أقل تكلفة يومية (Cost per Day).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كانت جودة الحل أ 8/10 وتكلفته 6000، وجودة ب 6/10 وتكلفته 3000، فما القرار الأنسب إذا كانت الميزانية 4000؟",
+     "options": [
+      "لا شىء",
+      "الحل أ",
+      "الحل ب",
+      "الانتظار"
+     ],
+     "answer": 2,
+     "explain": "الحل أ يتجاوز الميزانية، فيُختار ب الذى يحقق أفضل قيمة داخل الحد المتاح (Constrained Choice).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى المؤشرين أدق لقياس كفاءة الموظف: عدد السجلات أم عدد السجلات الصحيحة؟",
+     "options": [
+      "عدد ساعات العمل",
+      "عدد السجلات",
+      "عدد الأخطاء فقط",
+      "عدد السجلات الصحيحة"
+     ],
+     "answer": 3,
+     "explain": "السجلات الصحيحة تجمع الكمية والجودة، أما العدد الخام فقد يتحقق على حساب الأخطاء (Quality-Adjusted Output).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "شركة أ: 100 موظف بإنتاج 2000 وحدة. شركة ب: 40 موظفًا بإنتاج 1000 وحدة. أيهما أعلى إنتاجية للفرد؟",
+     "options": [
+      "ب (25 وحدة)",
+      "أ (20 وحدة)",
+      "متساويتان",
+      "لا يمكن"
+     ],
+     "answer": 0,
+     "explain": "أ = 2000 ÷ 100 = 20، وب = 1000 ÷ 40 = 25، فب أعلى (Output per Employee).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما معنى المقارنة بتعادل القوة الشرائية؟",
+     "options": [
+      "مقارنة أسعار الفائدة",
+      "مقارنة الدخل بما يمكن شراؤه فعلًا فى كل بلد",
+      "مقارنة عدد السكان",
+      "مقارنة الأرقام الاسمية"
+     ],
+     "answer": 1,
+     "explain": "تعادل القوة الشرائية يعدّل فروق الأسعار بين الدول (Purchasing Power Parity).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان خيار أ ينجح باحتمال 70% وخيار ب باحتمال 50%، فما القرار الأنسب عند تساوى التكلفة؟",
+     "options": [
+      "ب",
+      "متساويان",
+      "أ",
+      "لا شىء"
+     ],
+     "answer": 2,
+     "explain": "عند تساوى التكلفة يُختار الخيار الأعلى احتمال نجاح (Risk-Adjusted Choice).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى القيمتين أفضل عند مقارنة تكلفة سنوية: 1200 سنويًا أم 110 شهريًا؟",
+     "options": [
+      "لا يمكن",
+      "متساويتان",
+      "110 شهريًا (1320 سنويًا)",
+      "1200 سنويًا"
+     ],
+     "answer": 3,
+     "explain": "110 × 12 = 1320، فالعرض السنوى 1200 أقل (Annualised Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما المقصود بالمقايضة (Trade-off) فى القرار؟",
+     "options": [
+      "التنازل عن ميزة مقابل الحصول على أخرى",
+      "تأجيل القرار",
+      "اختيار كل البدائل",
+      "رفض المقارنة"
+     ],
+     "answer": 0,
+     "explain": "المقايضة تعنى أن كل خيار له تكلفة وفرصة بديلة (Trade-off).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان الخيار أ أسرع بـ 20% وأغلى بـ 50%، فمتى يكون اختياره مبررًا؟",
+     "options": [
+      "عندما يكون الوقت غير مهم",
+      "عندما تكون سرعة التسليم أهم من التكلفة",
+      "أبدًا",
+      "دائمًا"
+     ],
+     "answer": 1,
+     "explain": "القرار يعتمد على وزن كل معيار بحسب الأهمية (Weighted Criteria).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما أفضل طريقة لمقارنة ثلاثة عروض بمقاييس مختلفة؟",
+     "options": [
+      "اختيار الأسرع",
+      "اختيار الأرخص دائمًا",
+      "تحويل المقاييس إلى درجات موحدة مع أوزان",
+      "مقارنة السعر فقط"
+     ],
+     "answer": 2,
+     "explain": "توحيد المقاييس وإعطاء أوزان يجعل المقارنة عادلة (Scoring Model).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان مطلوبًا اختيار خيار يقلل التكلفة دون تقليل الجودة، فما القيد الأساسى؟",
+     "options": [
+      "أن يقل الزمن فقط",
+      "أن يزيد عدد الموظفين",
+      "أن تكون التكلفة صفرًا",
+      "ألا تنخفض الجودة عن الحد المطلوب"
+     ],
+     "answer": 3,
+     "explain": "القيد يحافظ على مستوى الجودة كحد أدنى أثناء تحسين التكلفة (Constraint).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما فائدة تحليل الحساسية فى القرار؟",
+     "options": [
+      "معرفة أثر تغيّر الافتراضات على النتيجة",
+      "تغيير المعايير",
+      "زيادة التكلفة",
+      "إلغاء القرار"
+     ],
+     "answer": 0,
+     "explain": "تحليل الحساسية يختبر قوة القرار عند تغيّر المتغيرات (Sensitivity Analysis).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى مؤشر يدل على أن القرار يحتاج مراجعة؟",
+     "options": [
+      "زيادة عدد الملفات",
+      "ظهور بيانات جديدة تخالف الافتراضات",
+      "تغير الموظف المسؤول",
+      "انتهاء الاجتماع"
+     ],
+     "answer": 1,
+     "explain": "القرار يُراجَع عند تغيّر الافتراضات أو ظهور معلومات جديدة (Review Trigger).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما الفرق بين القرار الفورى والقرار المؤجل؟",
+     "options": [
+      "المؤجل أفضل دائمًا",
+      "الفورى أدق دائمًا",
+      "الفورى يُتخذ الآن، والمؤجل يُنتظر فيه معلومة أو وقت أنسب",
+      "لا فرق بينهما"
+     ],
+     "answer": 2,
+     "explain": "التأجيل يُستخدم عند نقص المعلومة أو وجود تكلفة للاستعجال (Timing of Decisions).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
   }
  ],
  "desc": "منطق وكمي واستدلال لفظي لاختبارات التوظيف.",

@@ -3339,6 +3339,936 @@
      "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
     }
    ]
+  },
+  {
+   "id": "grammar-19",
+   "title": "أدوات التعريف والتنكير",
+   "questions": [
+    {
+     "q": "متى تُستخدم a ومتى an فى الإنجليزية؟",
+     "options": [
+      "a قبل الصوت الساكن وan قبل الصوت المتحرك",
+      "لا فرق بينهما",
+      "a للجمع فقط",
+      "an قبل الساكن وa قبل المتحرك"
+     ],
+     "answer": 0,
+     "explain": "الاختيار يتبع الصوت لا الحرف: a book وan hour (Articles by Sound).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الصيغ صحيحة مع كلمة hour؟",
+     "options": [
+      "a hour",
+      "an hour",
+      "a apple",
+      "an university"
+     ],
+     "answer": 1,
+     "explain": "hour تبدأ بصوت متحرك لأن h صامتة، فتُستخدم an (Silent H).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الصيغ صحيحة مع كلمة university؟",
+     "options": [
+      "an book",
+      "an university",
+      "a university",
+      "a hour"
+     ],
+     "answer": 2,
+     "explain": "university تبدأ بصوت /juː/ الساكن، فتُستخدم a (Consonant Sound).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "متى تُستخدم the؟",
+     "options": [
+      "مع كل اسم",
+      "مع الأسماء غير المعدودة فقط",
+      "مع الجمع دائمًا",
+      "عند الإشارة إلى شىء محدد أو معروف أو فريد"
+     ],
+     "answer": 3,
+     "explain": "the للتعريف: شىء ذُكر سابقًا أو معروف أو وحيد مثل the sun (Definite Article).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى استخدام أدوات التعريف؟",
+     "options": [
+      "I saw a cat. The cat was black.",
+      "I saw the cat. A cat was black.",
+      "I saw a cat. A cat was black.",
+      "I saw cat. Cat was black."
+     ],
+     "answer": 0,
+     "explain": "أول ذكر يستخدم a ثم the للمعرفة السابقة (First Mention vs Known).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "متى لا تُستخدم أداة تعريف قبل الاسم فى الإنجليزية؟",
+     "options": [
+      "مع الأسماء المعرفة",
+      "مع الأسماء غير المعدودة عند الحديث العام",
+      "مع الأسماء المفردة المعدودة دائمًا",
+      "مع أسماء الأعلام دائمًا"
+     ],
+     "answer": 1,
+     "explain": "نقول Water is essential دون a لأن الاسم غير معدود وفى معنى عام (Zero Article).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما وظيفة «ال» فى العربية؟",
+     "options": [
+      "تنكير الاسم",
+      "جمعه",
+      "تعريف الاسم",
+      "تأنيثه"
+     ],
+     "answer": 2,
+     "explain": "«ال» أداة تعريف تدخل على الاسم فتجعلعه معرفة: كتاب ← الكتاب (Definite Article).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما الفرق بين اللام الشمسية والقمرية؟",
+     "options": [
+      "القمرية تُدغم",
+      "لا فرق بينهما",
+      "الشمسية تُحذف",
+      "الشمسية تُدغم فى الحرف التالى، والقمرية تُنطق ساكنة"
+     ],
+     "answer": 3,
+     "explain": "«الشمس» تُنطق ash-shams بإدغام اللام، و«القمر» al-qamar بإظهارها (Solar and Lunar Lam).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أى الكلمات بها لام شمسية؟",
+     "options": [
+      "السماء",
+      "الكتاب",
+      "الباب",
+      "القمر"
+     ],
+     "answer": 0,
+     "explain": "السين من الحروف الشمسية، فتُدغم اللام: السماء (Solar Letter).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى الكلمات بها لام قمرية؟",
+     "options": [
+      "الرجل",
+      "الكتاب",
+      "الشمس",
+      "الطالب"
+     ],
+     "answer": 1,
+     "explain": "الكاف من الحروف القمرية، فتُنطق اللام ساكنة: الكتاب (Lunar Letter).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أى الصيغ صحيحة عند الحديث عن مهنة بصيغة عامة؟",
+     "options": [
+      "She is an doctors.",
+      "She is the doctor always.",
+      "She is a doctor.",
+      "She is doctor."
+     ],
+     "answer": 2,
+     "explain": "المهن المفردة تحتاج أداة تنكير: a doctor (Indefinite Article with Professions).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "متى تُستخدم الأداة مع أسماء الأعلام؟",
+     "options": [
+      "دائمًا",
+      "أبدًا",
+      "مع أسماء المدن فقط",
+      "فى حالات خاصة مثل الأنهار والسلاسل الجبلية والمحيطات"
+     ],
+     "answer": 3,
+     "explain": "the تُستخدم مع الأنهار والمحيطات والسلاسل: the Nile وthe Alps (Geographical Names).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى استخدام the مع الأشياء الفريدة؟",
+     "options": [
+      "The sun rises in the east.",
+      "The sun rises in a east.",
+      "Sun rises in east.",
+      "A sun rises in a east."
+     ],
+     "answer": 0,
+     "explain": "الشمس والاتجاهات تُعرَّف بـ the لأنها معروفة وفريدة (Unique Reference).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما حكم الاسم بعد «كل» فى العربية من حيث التعريف؟",
+     "options": [
+      "يُعرَّف دائمًا",
+      "يُضاف إلى معرفة أو نكرة بحسب التركيب",
+      "لا يأخذ أداة",
+      "يُنكَّر دائمًا"
+     ],
+     "answer": 1,
+     "explain": "«كل الطلاب» إضافة إلى معرفة، و«كل طالب» إضافة إلى نكرة، ويختلف المعنى (Quantifier).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "لماذا تُحذف أداة التنكير قبل الجمع غير المعدود فى الإنجليزية؟",
+     "options": [
+      "لأنها خطأ دائمًا",
+      "لأن الجمع ممنوع",
+      "لأن الجمع غير المحدد لا يحتاج a أو an",
+      "لأنها تُستخدم مع الأفعال"
+     ],
+     "answer": 2,
+     "explain": "نقول Books are useful دون a لأن الجمع غير محدد لا يأخذ أداة نكرة مفردة (Plural Nouns).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-20",
+   "title": "الأفعال الناقصة والمساعدة",
+   "questions": [
+    {
+     "q": "ما وظيفة can فى «She can swim»؟",
+     "options": [
+      "التعبير عن الملكية",
+      "التعبير عن الوجوب",
+      "التعبير عن المستقبل",
+      "التعبير عن القدرة"
+     ],
+     "answer": 3,
+     "explain": "can تعبر عن القدرة أو الإمكانية (Ability).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما الفرق بين must وhave to؟",
+     "options": [
+      "must غالبًا التزام داخلى أو قوى، وhave to التزام خارجى",
+      "لا فرق بينهما",
+      "must للطلب",
+      "have to للقدرة"
+     ],
+     "answer": 0,
+     "explain": "must تعبر عن إلزام من المتكلم أو قاعدة قوية، وhave to عن إلزام من ظرف خارجى (Obligation).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما معنى mustn't؟",
+     "options": [
+      "غير مطلوب",
+      "محظور/ممنوع",
+      "مرغوب",
+      "مسموح"
+     ],
+     "answer": 1,
+     "explain": "mustn't تفيد النهى، بخلاف don't have to التى تفيد عدم الوجوب (Prohibition vs No Obligation).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما معنى don't have to؟",
+     "options": [
+      "مؤكد",
+      "مستحيل",
+      "ليس مطلوبًا/لا حاجة",
+      "ممنوع"
+     ],
+     "answer": 2,
+     "explain": "don't have to تعنى عدم وجود إلزام، وليست نهيًا (Absence of Obligation).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما وظيفة should؟",
+     "options": [
+      "التعبير عن القدرة",
+      "التعبير عن الوجوب القاطع",
+      "التعبير عن الملكية",
+      "تقديم نصيحة أو توصية"
+     ],
+     "answer": 3,
+     "explain": "should تُستخدم للنصيحة والرأى (Advice).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما الفرق فى الدلالة بين may وmight؟",
+     "options": [
+      "might أقل تأكيدًا فى الاحتمال",
+      "might للوجوب",
+      "may للقدرة",
+      "لا فرق بينهما"
+     ],
+     "answer": 0,
+     "explain": "كلتاهما للاحتمال، وmight أضعف وأقل تأكيدًا (Possibility).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الصيغ صحيحة بعد الأفعال الناقصة؟",
+     "options": [
+      "He can swims.",
+      "He can swim.",
+      "He cans swim.",
+      "He can to swim."
+     ],
+     "answer": 1,
+     "explain": "الفعل بعد الناقص يأتى فى المصدر بلا to ودون إضافة s (Modal + Base Verb).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما وظيفة could فى «Could you help me?»؟",
+     "options": [
+      "نهى",
+      "وجوب",
+      "طلب مؤدب",
+      "قدرة ماضية"
+     ],
+     "answer": 2,
+     "explain": "could تُستخدم للطلب المؤدب، وهى أكثر تهذيبًا من can (Polite Request).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما وظيفة may فى «May I come in?»؟",
+     "options": [
+      "التعبير عن النفى",
+      "التعبير عن الوجوب",
+      "التعبير عن القدرة",
+      "طلب الإذن"
+     ],
+     "answer": 3,
+     "explain": "may تُستخدم لطلب الإذن بشكل رسمى (Permission).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل تعبر عن استنتاج قوى؟",
+     "options": [
+      "He must be tired.",
+      "He can be tired.",
+      "He should be tired.",
+      "He might be tired."
+     ],
+     "answer": 0,
+     "explain": "must تفيد استنتاجًا قويًا من الأدلة (Deduction).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما معنى «You should have called»؟",
+     "options": [
+      "يجب أن تتصل الآن",
+      "كان ينبغى أن تتصل ولم تفعل",
+      "لا تحتاج للاتصال",
+      "من الممكن أن تتصل"
+     ],
+     "answer": 1,
+     "explain": "should have + التصريف الثالث تعبر عن نقد فعل لم يحدث فى الماضى (Past Regret).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما وظيفة will فى «I will call you»؟",
+     "options": [
+      "التعبير عن الوجوب",
+      "التعبير عن القدرة",
+      "التعبير عن قرار أو وعد فى المستقبل",
+      "التعبير عن الإذن"
+     ],
+     "answer": 2,
+     "explain": "will تُستخدم للمستقبل والقرار والوعد (Future).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى النفى مع الأفعال الناقصة؟",
+     "options": [
+      "He can not swims.",
+      "He not can swim.",
+      "He doesn't can swim.",
+      "He cannot swim."
+     ],
+     "answer": 3,
+     "explain": "النفى يُضاف إلى الناقص نفسه: cannot/can't، ولا يُستخدم doesn't (Modal Negation).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما الفرق بين used to وbe used to؟",
+     "options": [
+      "used to للماضى المتكرر، وbe used to يعنى معتاد على",
+      "used to للوجوب",
+      "لا فرق بينهما",
+      "be used to للمستقبل"
+     ],
+     "answer": 0,
+     "explain": "used to + مصدر تعنى كان يفعل، وbe used to + اسم/ing تعنى معتاد على (Habit vs Familiarity).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "لماذا لا تُصرَّف الأفعال الناقصة بحسب الفاعل؟",
+     "options": [
+      "لأنها أفعال ضعيفة",
+      "لأنها لا تأخذ s فى المضارع ولا تصريفًا خاصًا",
+      "لأنها تُحذف دائمًا",
+      "لأنها أسماء"
+     ],
+     "answer": 1,
+     "explain": "نقول he can لا cans، لأن النواقص لا تتصرف بحسب الفاعل (Modal Invariance).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-21",
+   "title": "الجمل الشرطية",
+   "questions": [
+    {
+     "q": "ما صيغة الشرط الصفرى (Zero Conditional)؟",
+     "options": [
+      "If + مضارع، ماضٍ",
+      "If + ماضٍ، would",
+      "If + مضارع، مضارع",
+      "If + ماضٍ تام، would have"
+     ],
+     "answer": 2,
+     "explain": "الشرط الصفرى يعبر عن حقائق عامة: If you heat water, it boils (Zero Conditional).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما صيغة الشرط الأول (First Conditional)؟",
+     "options": [
+      "If + ماضٍ تام، would have",
+      "If + ماضٍ، would",
+      "If + مضارع، مضارع",
+      "If + مضارع، will + مصدر"
+     ],
+     "answer": 3,
+     "explain": "الشرط الأول لاحتمال واقعى فى المستقبل: If it rains, we will stay (First Conditional).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما صيغة الشرط الثانى (Second Conditional)؟",
+     "options": [
+      "If + ماضٍ بسيط، would + مصدر",
+      "If + ماضٍ تام، would have",
+      "If + مضارع، مضارع",
+      "If + مضارع، will"
+     ],
+     "answer": 0,
+     "explain": "الشرط الثانى لحالة غير واقعية فى الحاضر: If I had time, I would travel (Second Conditional).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما صيغة الشرط الثالث (Third Conditional)؟",
+     "options": [
+      "If + مضارع، will",
+      "If + had + التصريف الثالث، would have + التصريف الثالث",
+      "If + مضارع، مضارع",
+      "If + ماضٍ، would"
+     ],
+     "answer": 1,
+     "explain": "الشرط الثالث لماضٍ غير واقعى: If I had studied, I would have passed (Third Conditional).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ماذا يعبر الشرط الثالث؟",
+     "options": [
+      "أمرًا",
+      "حقيقة عامة",
+      "افتراضًا مخالفًا للواقع فى الماضى",
+      "احتمالًا مستقبليًا"
+     ],
+     "answer": 2,
+     "explain": "الشرط الثالث يناقش ما كان يمكن أن يحدث لو تغيّر شىء فى الماضى (Past Unreal).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة؟",
+     "options": [
+      "If I was you, I will apologise.",
+      "If I am you, I would apologise.",
+      "If I were you, I will apologise.",
+      "If I were you, I would apologise."
+     ],
+     "answer": 3,
+     "explain": "الشرط الثانى يستخدم were مع would: If I were you, I would… (Hypothetical).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما المقصود بالشرط المختلط (Mixed Conditional)؟",
+     "options": [
+      "خلط زمن الشرط مع زمن النتيجة مثل ماضٍ ينتج عنه أثر حاضر",
+      "شرط بالنفى فقط",
+      "شرط بلا نتيجة",
+      "شرط بأمرين"
+     ],
+     "answer": 0,
+     "explain": "مثال: If I had studied medicine, I would be a doctor now (Mixed Conditional).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما وظيفة unless؟",
+     "options": [
+      "تعنى «بعد»",
+      "تعنى «إن لم» أى شرطًا منفيًا",
+      "تعنى «لأن»",
+      "تعنى «إذا»"
+     ],
+     "answer": 1,
+     "explain": "unless = if not: Unless you hurry, you will be late (Negative Condition).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الأدوات تُستخدم فى الجمل الشرطية بمعنى if؟",
+     "options": [
+      "therefore",
+      "although",
+      "provided that / as long as",
+      "because"
+     ],
+     "answer": 2,
+     "explain": "provided that وas long as تعبران عن شرط بمعنى «بشرط أن» (Conditional Connectors).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "هل تُستخدم will بعد if فى الشرط الأول؟",
+     "options": [
+      "نعم فى النفى فقط",
+      "نعم دائمًا",
+      "نعم فى السؤال",
+      "لا، يُستخدم المضارع البسيط فى جملة الشرط"
+     ],
+     "answer": 3,
+     "explain": "القاعدة: If + مضارع، will + مصدر، ولا will بعد if (No will in the if-clause).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما المقصود بالجملة الشرطية غير الواقعية فى العربية؟",
+     "options": [
+      "أسلوب «لو» الامتناعية لما مضى",
+      "أسلوب الأمر",
+      "أسلوب النداء",
+      "أسلوب الاستفهام"
+     ],
+     "answer": 0,
+     "explain": "«لو» الامتناعية تفيد امتناع الشرط لامتناع الجواب، نحو: لو درستَ لنجحتَ (Counterfactual).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى جملة تعبر عن نتيجة محتملة فى المستقبل؟",
+     "options": [
+      "If she had called, I would have answered.",
+      "If she calls, I will answer.",
+      "If she called, I would answer.",
+      "If she calls, I answered."
+     ],
+     "answer": 1,
+     "explain": "الشرط الأول يعبر عن احتمال مستقبلى واقعى (First Conditional).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما وظيفة «لولا» فى العربية؟",
+     "options": [
+      "الأمر",
+      "الاستفهام",
+      "الشرط الامتناعى بمعنى «لو لم يكن»",
+      "التعجب"
+     ],
+     "answer": 2,
+     "explain": "«لولا» تفيد امتناع الجواب لوجود الشرط، نحو: لولا المساعدةُ لهلكتُ (Conditional Particle).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "كيف تُصاغ النتيجة فى الشرط الثانى بالإنجليزية؟",
+     "options": [
+      "had + التصريف الثالث",
+      "would have + التصريف الثالث",
+      "will + المصدر",
+      "would + المصدر"
+     ],
+     "answer": 3,
+     "explain": "الشرط الثانى: would + المصدر بلا to (Would + Base Verb).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما الفرق بين الشرط الأول والثانى فى الدلالة؟",
+     "options": [
+      "الأول احتمال واقعى، والثانى افتراض غير واقعى أو ضعيف الاحتمال",
+      "الثانى للماضى فقط",
+      "الأول للافتراض",
+      "لا فرق بينهما"
+     ],
+     "answer": 0,
+     "explain": "الأول لحالة ممكنة، والثانى لحالة خيالية أو بعيدة الاحتمال (Real vs Hypothetical).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-22",
+   "title": "الكلام المنقول والأسئلة المنقولة",
+   "questions": [
+    {
+     "q": "كيف يتغير المضارع البسيط فى الكلام المنقول؟",
+     "options": [
+      "إلى مستقبل",
+      "إلى ماضٍ بسيط",
+      "إلى مضارع تام",
+      "لا يتغير"
+     ],
+     "answer": 1,
+     "explain": "فى النقل بعد فعل ماضٍ: \"I work\" ← He said he worked (Backshift).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "كيف يُنقل «I am tired» بعد said؟",
+     "options": [
+      "He said he is being tired.",
+      "He said I am tired.",
+      "He said he was tired.",
+      "He said he is tired."
+     ],
+     "answer": 2,
+     "explain": "يتغير الضمير والفعل معًا فى النقل (Pronoun and Tense Shift).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "كيف يُنقل السؤال «Where do you live?»؟",
+     "options": [
+      "He asked where did I live.",
+      "He asked where I live?",
+      "He asked where do I live.",
+      "He asked where I lived."
+     ],
+     "answer": 3,
+     "explain": "السؤال المنقول يعود ترتيبه خبرىًا ويُحذف do (Reported Question).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "كيف يُنقل الأمر «Close the door»؟",
+     "options": [
+      "He told me to close the door.",
+      "He asked me close the door.",
+      "He said me close the door.",
+      "He told to close the door."
+     ],
+     "answer": 0,
+     "explain": "الأمر يُنقل بـ told/asked + to + مصدر (Reported Command).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "كيف يُنقل النهى «Don't be late»؟",
+     "options": [
+      "He told me to not be late.",
+      "He told me not to be late.",
+      "He said me not be late.",
+      "He told not to be late."
+     ],
+     "answer": 1,
+     "explain": "النهى يُنقل بـ not to + مصدر (Reported Negative Command).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "كيف تُنقل «today» فى الكلام المنقول؟",
+     "options": [
+      "إلى yesterday",
+      "لا تتغير",
+      "إلى that day",
+      "إلى tomorrow"
+     ],
+     "answer": 2,
+     "explain": "تعبيرات الزمن تتغير: today ← that day، tomorrow ← the next day (Time Expressions).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "كيف يُنقل «tomorrow»؟",
+     "options": [
+      "لا يتغير",
+      "إلى that day",
+      "إلى yesterday",
+      "إلى the next day"
+     ],
+     "answer": 3,
+     "explain": "tomorrow ← the next day/the following day (Time Shift).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "كيف يُنقل «here»؟",
+     "options": [
+      "إلى there",
+      "إلى this",
+      "لا يتغير",
+      "إلى where"
+     ],
+     "answer": 0,
+     "explain": "here ← there، وnow ← then فى النقل (Place and Time Shift).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما الفرق بين say وtell فى النقل؟",
+     "options": [
+      "لا فرق بينهما",
+      "tell تحتاج مفعولًا شخصيًا، وsay لا",
+      "tell للأوامر فقط",
+      "say للأسئلة"
+     ],
+     "answer": 1,
+     "explain": "نقول He told me… وHe said (that)… (Reporting Verbs).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "متى لا يتغير الزمن فى الكلام المنقول؟",
+     "options": [
+      "دائمًا",
+      "فى الأسئلة فقط",
+      "عندما يكون فعل النقل فى المضارع أو الحقيقة ثابتة",
+      "عند النقل عن شخص"
+     ],
+     "answer": 2,
+     "explain": "إذا كان فعل النقل مضارعًا أو كانت المعلومة حقيقة ثابتة، فلا يلزم تغيير الزمن (No Backshift).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "كيف يُنقل السؤال «Are you ready?»؟",
+     "options": [
+      "He said if I ready.",
+      "He asked that I was ready.",
+      "He asked if am I ready.",
+      "He asked if I was ready."
+     ],
+     "answer": 3,
+     "explain": "أسئلة نعم/لا تُنقل بـ if/whether وترتيب خبرى (Yes/No Reported Question).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "كيف يُنقل «I have finished»؟",
+     "options": [
+      "He said he had finished.",
+      "He said he will finish.",
+      "He said he finished tomorrow.",
+      "He said he has finished."
+     ],
+     "answer": 0,
+     "explain": "المضارع التام يتحول إلى ماضٍ تام فى النقل (Present Perfect → Past Perfect).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "كيف يُنقل «I will call you»؟",
+     "options": [
+      "He said he calls me.",
+      "He said he would call me.",
+      "He said he will call me.",
+      "He said he is calling me."
+     ],
+     "answer": 1,
+     "explain": "will تتحول إلى would فى النقل (Will → Would).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما وظيفة النقل بفعل ask فى الأسئلة؟",
+     "options": [
+      "إدخال نداء",
+      "إدخال أمر",
+      "إدخال سؤال منقول بترتيب خبرى",
+      "إدخال تعجب"
+     ],
+     "answer": 2,
+     "explain": "ask تُستخدم للأسئلة المنقولة مع if أو أداة الاستفهام (Reporting Questions).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما الخطأ الشائع فى نقل الأسئلة؟",
+     "options": [
+      "حذف do",
+      "استخدام if",
+      "تغيير الضمائر",
+      "الإبقاء على ترتيب السؤال وعلامة الاستفهام"
+     ],
+     "answer": 3,
+     "explain": "السؤال المنقول جملة خبرية بلا علامة استفهام ولا ترتيب سؤال (Common Error).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-23",
+   "title": "الاشتقاق وتكوين الكلمات",
+   "questions": [
+    {
+     "q": "ما وظيفة السابقة (Prefix) un- فى unhappy؟",
+     "options": [
+      "النفى أو العكس",
+      "التصغير",
+      "التكبير",
+      "الجمع"
+     ],
+     "answer": 0,
+     "explain": "un- تنفى المعنى: happy ← unhappy (Negative Prefix).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما معنى السابقة re- فى rewrite؟",
+     "options": [
+      "المقارنة",
+      "الإعادة",
+      "النفى",
+      "التكبير"
+     ],
+     "answer": 1,
+     "explain": "re- تعنى الإعادة: rewrite أى يعيد الكتابة (Prefix of Repetition).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما وظيفة اللاحقة -tion فى education؟",
+     "options": [
+      "تكوين ظرف",
+      "تكوين فعل",
+      "تكوين اسم من فعل",
+      "تكوين صفة"
+     ],
+     "answer": 2,
+     "explain": "-tion تحول الفعل educate إلى اسم education (Noun Suffix).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما وظيفة اللاحقة -able فى readable؟",
+     "options": [
+      "تكوين اسم",
+      "تكوين فعل",
+      "تكوين ظرف",
+      "تكوين صفة بمعنى قابل لـ"
+     ],
+     "answer": 3,
+     "explain": "-able تعنى «قابل للقراءة» (Adjective Suffix).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما وظيفة اللاحقة -ly فى quickly؟",
+     "options": [
+      "تكوين ظرف",
+      "تكوين صفة",
+      "تكوين فعل",
+      "تكوين اسم"
+     ],
+     "answer": 0,
+     "explain": "-ly تحول الصفة quick إلى ظرف quickly (Adverb Suffix).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما الكلمة المشتقة من الفعل manage بمعنى الإدارة؟",
+     "options": [
+      "managerial",
+      "management",
+      "managed",
+      "managing"
+     ],
+     "answer": 1,
+     "explain": "management اسم بمعنى الإدارة، وmanagerial صفة (Word Family).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما السابقة التى تعنى «قبل» فى preview؟",
+     "options": [
+      "un-",
+      "re-",
+      "pre-",
+      "post-"
+     ],
+     "answer": 2,
+     "explain": "pre- تعنى قبل: preview أى معاينة قبل العرض (Prefix of Time).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما وظيفة اللاحقة -ness فى happiness؟",
+     "options": [
+      "تكوين صفة",
+      "تكوين فعل",
+      "تكوين ظرف",
+      "تكوين اسم من صفة"
+     ],
+     "answer": 3,
+     "explain": "-ness تحول happy إلى اسم happiness (Noun Suffix).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "فى العربية، ما وزن اسم الفاعل من الفعل غير الثلاثى «استخدم»؟",
+     "options": [
+      "مُستخدِم (على وزن مضارعه)",
+      "مستخدَم",
+      "استخدام",
+      "مستخدم (مفعول)"
+     ],
+     "answer": 0,
+     "explain": "اسم الفاعل من غير الثلاثى على وزن مضارعه مع ميم مضمومة وكسر ما قبل الآخر (Active Participle).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما الفرق بين اسم الفاعل واسم المفعول فى «كاتب» و«مكتوب»؟",
+     "options": [
+      "لا فرق بينهما",
+      "الأول يدل على من فعل، والثانى على ما وقع عليه الفعل",
+      "الأول للمفعول",
+      "الثانى للفاعل"
+     ],
+     "answer": 1,
+     "explain": "اسم الفاعل يدل على مُحدث الفعل، واسم المفعول على المتأثر به (Active vs Passive Participle).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما وظيفة السابقة dis- فى disagree؟",
+     "options": [
+      "المقارنة",
+      "الإعادة",
+      "النفى أو المخالفة",
+      "التكبير"
+     ],
+     "answer": 2,
+     "explain": "dis- تفيد النفى أو العكس: agree ← disagree (Negative Prefix).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما وظيفة اللاحقة -ment فى development؟",
+     "options": [
+      "تكوين ظرف",
+      "تكوين صفة",
+      "تكوين فعل",
+      "تكوين اسم من فعل"
+     ],
+     "answer": 3,
+     "explain": "-ment تحول develop إلى اسم development (Noun Suffix).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما الكلمة الصحيحة للصفة المشتقة من economy بمعنى اقتصادى؟",
+     "options": [
+      "economic",
+      "economy",
+      "economics",
+      "economically"
+     ],
+     "answer": 0,
+     "explain": "economic صفة، وeconomics اسم العلم، وeconomically ظرف (Word Formation).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "فى العربية، ما وزن «مفتاح»؟",
+     "options": [
+      "تفعيل",
+      "مِفعال (اسم آلة)",
+      "فاعل",
+      "مفعول"
+     ],
+     "answer": 1,
+     "explain": "«مفتاح» اسم آلة على وزن مِفعال من الفتح (Noun of Instrument).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "لماذا يُهم معرفة عائلة الكلمة (Word Family) فى الكتابة؟",
+     "options": [
+      "لتغيير المعنى",
+      "لتحسين النطق فقط",
+      "لاستخدام الصيغة الصحيحة نحويًا فى الجملة",
+      "لزيادة عدد الكلمات فقط"
+     ],
+     "answer": 2,
+     "explain": "اختيار الاسم أو الصفة أو الظرف الصحيح يحفظ صحة التركيب (Word Class).",
+     "source": "Purdue OWL — Grammar and mechanics · owl.purdue.edu"
+    }
+   ]
   }
  ],
  "desc": "قواعد عملية للعربية والإنجليزية بأمثلة وتصحيح الأخطاء الشائعة.",
