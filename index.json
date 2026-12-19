@@ -101,8 +101,8 @@
    "desc": "المكوّنات، الدوائر، أجهزة القياس، واستكشاف الأعطال خطوة بخطوة.",
    "file": "electronics.json",
    "status": "live",
-   "models": 8,
-   "questions": 120
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "cyber",
@@ -113,8 +113,8 @@
    "desc": "TCP/IP والتوجيه، أساسيات الأمن، الهجمات الشائعة، والحماية العملية.",
    "file": "cyber.json",
    "status": "live",
-   "models": 8,
-   "questions": 120
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "aviation",
