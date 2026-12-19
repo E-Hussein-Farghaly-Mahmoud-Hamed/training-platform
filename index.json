@@ -77,8 +77,8 @@
    "desc": "GSM وLTE، التغطية، الألياف الضوئية، وقياسات الشبكة الميدانية.",
    "file": "telecom.json",
    "status": "live",
-   "models": 13,
-   "questions": 195
+   "models": 18,
+   "questions": 270
   },
   {
    "id": "protection",
