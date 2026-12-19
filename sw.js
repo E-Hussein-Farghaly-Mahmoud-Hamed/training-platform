@@ -1,5 +1,5 @@
 /* عامل الخدمة — عمل بلا إنترنت */
-var CACHE = "train-v2";
+var CACHE = "train-v3";
 var FILES = [
   "./", "index.html", "section.html", "exam.html", "result.html", "certificate.html", "search.html",
   "style.css", "app.js", "sections.js", "cns.js", "office.js",
