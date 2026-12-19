@@ -305,8 +305,8 @@
    "desc": "المخزون، الشحن، التخليص، وسلاسل الإمداد من المصدر للمستهلك.",
    "file": "logistics.json",
    "status": "live",
-   "models": 18,
-   "questions": 270
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "translation",
