@@ -113,8 +113,8 @@
    "desc": "TCP/IP والتوجيه، أساسيات الأمن، الهجمات الشائعة، والحماية العملية.",
    "file": "cyber.json",
    "status": "live",
-   "models": 18,
-   "questions": 270
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "aviation",
