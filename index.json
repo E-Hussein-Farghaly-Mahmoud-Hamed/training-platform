@@ -101,8 +101,8 @@
    "desc": "المكوّنات، الدوائر، أجهزة القياس، واستكشاف الأعطال خطوة بخطوة.",
    "file": "electronics.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "cyber",
