@@ -89,8 +89,8 @@
    "desc": "رحلات الحماية، قواطع الجهد المتوسط، اختبارات العزل والتأريض والسلامة.",
    "file": "protection.json",
    "status": "live",
-   "models": 13,
-   "questions": 195
+   "models": 18,
+   "questions": 270
   },
   {
    "id": "electronics",
