@@ -1,5 +1,5 @@
 /* عامل الخدمة v9 — تثبيت التطبيق، عمل بلا إنترنت للأصول، وتحديث تلقائى للصفحات والبيانات */
-var CACHE = "train-v9";
+var CACHE = "train-v10";
 /* القشرة الثابتة فقط: الصفحات والأصول والخطوط والأيقونات. بيانات الأقسام تُجلب من الشبكة أولاً. */
 var SHELL = [
   "index.html", "sections.html", "section.html", "model.html", "exam.html", "result.html",
@@ -7,8 +7,8 @@ var SHELL = [
   "search.html", "certificate.html",
   "style.v7.css", "core.v7.js", "learn.v7.js", "more.v7.js", "content.v7.js", "pwa.v7.js",
   "manifest.webmanifest",
-  "fonts/plex-arabic-400.woff2", "fonts/plex-arabic-600.woff2", "fonts/plex-arabic-700.woff2",
-  "fonts/plex-latin-400.woff2", "fonts/plex-latin-600.woff2", "fonts/plex-latin-700.woff2",
+  "plex-arabic-400.woff2", "plex-arabic-600.woff2", "plex-arabic-700.woff2",
+  "plex-latin-400.woff2", "plex-latin-600.woff2", "plex-latin-700.woff2",
   "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon-180.png",
   "index.json"
 ];
