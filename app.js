@@ -505,7 +505,8 @@
       '<div class="row" style="margin-top:16px;flex-wrap:wrap">' +
       '<a class="btn" href="exam.html?section=' + encodeURIComponent(a.section) + '&bank=' + encodeURIComponent(a.bank) + '">' + I.refresh + ' إعادة</a>' +
       (a.total - a.correct > 0 ? '<a class="btn ghost" href="exam.html?mode=wrong&a=' + encodeURIComponent(a.id) + '">أعد الأسئلة الخاطئة</a>' : '') +
-      '<a class="btn ghost" href="certificate.html?a=' + encodeURIComponent(a.id) + '">' + I.award + ' شهادة</a>' +
+      (pass ? '<a class="btn ghost" href="certificate.html?a=' + encodeURIComponent(a.id) + '">' + I.award + ' شهادة</a>'
+            : '<span class="btn ghost" style="opacity:.55;cursor:not-allowed" title="الشهادة تُمنح عند ' + (a.pass || 70) + '% أو أعلى">' + I.award + ' الشهادة عند ' + (a.pass || 70) + '% أو أعلى</span>') +
       '<a class="btn ghost" href="index.html">الرئيسية</a></div></div></div></div>' +
       '<div class="sechead"><h2>مراجعة الأسئلة</h2><span class="muted small">' + a.total + ' سؤالًا</span></div>' +
       '<div class="review">' + a.items.map(function (it, i) {
@@ -529,6 +530,18 @@
     chrome(""); foot();
     var a = attemptById(qs("a")), root = $("#root");
     if (!a) { root.innerHTML = '<div class="empty">الشهادة غير متاحة. <a href="index.html">الرئيسية</a></div>'; return; }
+    var need = a.pass || 70;
+    if (a.percent < need) {
+      root.innerHTML = '<div class="row small muted" style="gap:8px"><a href="index.html">الرئيسية</a><span>/</span><span>الشهادة</span></div>' +
+        '<div class="card pad-lg" style="margin-top:14px;max-width:640px;text-align:center">' +
+        '<div class="secicon" style="margin:0 auto 12px">' + I.award + '</div>' +
+        '<h1 style="font-size:22px">الشهادة تُمنح عند ' + need + '% أو أعلى</h1>' +
+        '<p class="muted">نتيجتك فى «' + esc(a.title) + '» هى <b class="num">' + a.percent + '%</b>، وهى أقل من حد النجاح (' + need + '%).</p>' +
+        '<div class="row" style="justify-content:center;margin-top:16px">' +
+        '<a class="btn" href="exam.html?section=' + encodeURIComponent(a.section) + '&bank=' + encodeURIComponent(a.bank) + '">' + I.refresh + ' أعد المحاولة</a>' +
+        '<a class="btn ghost" href="result.html?a=' + encodeURIComponent(a.id) + '">مراجعة الأسئلة</a></div></div>';
+      return;
+    }
     var name = lsGet(K.name, "") || "";
     root.innerHTML = '<div class="between no-print" style="margin-bottom:16px;flex-wrap:wrap;gap:10px">' +
       '<div><h1 style="font-size:22px">شهادة النتيجة</h1><p class="muted small">اكتب اسمك ثم اطبع أو احفظ كـPDF.</p></div>' +
