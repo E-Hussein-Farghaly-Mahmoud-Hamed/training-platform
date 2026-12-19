@@ -135,17 +135,32 @@
       return U.section(sid).then(function (sec) { return buildOne(sec, mid); });
     }).catch(U.fail);
 
+    function key(q) { return String(q.q || "").replace(/\s+/g, " ").trim(); }
+
     function buildAll(ix) {
       var live = U.liveSections(ix);
       Promise.all(live.map(function (s) { return U.section(s.id); })).then(function (secs) {
-        var pool = [];
-        secs.forEach(function (sec) {
+        /* سحب متوازن: جولة على كل قسم بالتناوب، بلا تكرار نص السؤال */
+        var queues = secs.map(function (sec) {
+          var arr = [];
           sec.models.forEach(function (m) {
-            m.questions.forEach(function (q, i) { pool.push({ s: sec.id, st: sec.short || sec.title, m: m.id, mt: m.title, qi: i, q: q }); });
+            m.questions.forEach(function (q, i) { arr.push({ s: sec.id, st: sec.short || sec.title, m: m.id, mt: m.title, qi: i, q: q }); });
           });
+          return shuffle(arr);
         });
-        shuffle(pool);
-        var items = pool.slice(0, Math.min(20, pool.length));
+        var items = [], seenText = {};
+        var guard = 0;
+        while (items.length < 20 && guard++ < 500) {
+          var added = false;
+          for (var k = 0; k < queues.length && items.length < 20; k++) {
+            while (queues[k].length) {
+              var it = queues[k].pop(), kk = key(it.q);
+              if (seenText[kk]) continue;
+              seenText[kk] = 1; items.push(it); added = true; break;
+            }
+          }
+          if (!added) break;
+        }
         U.head("اختبار شامل — منصة التدريب");
         start({ title: "اختبار شامل عشوائي", s: "all", m: "__all", items: items, minutes: 20, pass: 70 });
       }).catch(U.fail);
@@ -154,10 +169,22 @@
     function buildOne(sec, mid) {
       var m = U.findModel(sec, mid);
       if (!m) return U.fail(new Error("نموذج غير معروف"));
-      var items = m.questions.map(function (q, i) { return { s: sec.id, st: sec.short || sec.title, m: m.id, mt: m.title, qi: i, q: q }; });
+      var seenT = {};
+      var items = m.questions.map(function (q, i) { return { s: sec.id, st: sec.short || sec.title, m: m.id, mt: m.title, qi: i, q: q }; })
+        .filter(function (it) {
+          var kk = key(it.q);
+          if (seenT[kk]) return false;   /* لا سؤال مكرر داخل النموذج */
+          seenT[kk] = 1; return true;
+        });
       if (wrong) {
         var keep = wrong.split(",").map(function (x) { return +x; });
-        items = items.filter(function (it) { return keep.indexOf(it.qi) >= 0; });
+        var seenW = {};
+        items = items.filter(function (it) {
+          if (keep.indexOf(it.qi) < 0) return false;
+          var kk = key(it.q);
+          if (seenW[kk]) return false;   /* ولا فى إعادة الأخطاء */
+          seenW[kk] = 1; return true;
+        });
       }
       if (!items.length) return U.fail(new Error("لا أسئلة فى هذا الاختبار"));
       U.head((wrong ? "إعادة الأخطاء — " : "") + m.title);
