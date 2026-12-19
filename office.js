@@ -467,3 +467,166 @@ registerBank("office", {
  ]
 });
 })();
+(function(){
+registerBank("office", {
+ id: "o6",
+ title: "Outlook والبريد الإلكترونى",
+ desc: "حقل Bcc ومتى يُستخدم، والتعرف على رسائل التصيّد والانتحال والتعامل معها بأمان.",
+ minutes: 14, pass: 70,
+ src: { label: "Microsoft Support — Outlook", url: "https://support.microsoft.com/en-us/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows" },
+ questions: [
+ { q: "ماذا يحدث عند إدخال مستلم فى حقل Bcc؟", o: [
+   "يستلم نسخة من الرسالة دون أن يظهر اسمه للمستلمين الآخرين",
+   "لا يستلم الرسالة إطلاقًا",
+   "يظهر اسمه لكل المستلمين بلون مختلف",
+   "تُرسل الرسالة إليه بعد قراءة الجميع لها" ], a: 0,
+   e: "توثيق Microsoft: من تُدخل اسمه فى Bcc يستلم نسخة من البريد دون أن يظهر اسمه للمستلمين الآخرين.",
+   s: "Show, hide, and view the Bcc field", u: "https://support.microsoft.com/en-us/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows" },
+
+ { q: "لماذا يُستخدم Bcc عند مراسلة مجموعة كبيرة لا تعرف بعضها؟", o: [
+   "لحماية عناوينهم من الظهور لبقية المستلمين",
+   "لإخفاء نص الرسالة عنهم",
+   "لمنعهم من الرد على الرسالة",
+   "لتسريع الإرسال" ], a: 0,
+   e: "Bcc يخفى عناوين المستلمين عن بعضهم، وهو ما يحمى الخصوصية عند إرسال رسالة جماعية.",
+   s: "Show, hide, and view the Bcc field", u: "https://support.microsoft.com/en-us/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows" },
+
+ { q: "ما تعريف رسالة التصيّد (Phishing) كما يذكره Microsoft؟", o: [
+   "بريد يبدو شرعيًا لكنه فى الحقيقة محاولة للحصول على معلوماتك الشخصية أو سرقة أموالك",
+   "بريد دعائى من متجر معروف",
+   "رسالة خطأ من خادم البريد",
+   "إشعار تحديث نظام" ], a: 0,
+   e: "التوثيق: رسالة التصيّد بريد يبدو شرعيًا لكنه محاولة للحصول على المعلومات الشخصية أو سرقة المال.",
+   s: "Phishing and suspicious behavior in Outlook", u: "https://support.microsoft.com/en-us/outlook/mail/phishing-and-suspicious-behavior-in-outlook" },
+
+ { q: "ما معنى أن عنوان المرسل منتحل (spoofed)؟", o: [
+   "أن الرسالة تبدو من مرسل موثوق لكن عنوان المصدر مزوّر",
+   "أن المرسل كتب عنوانًا طويلًا",
+   "أن الرسالة أُرسلت من هاتف",
+   "أن الرسالة بلا موضوع" ], a: 0,
+   e: "التوثيق: بعض الرسائل الخادعة تبدو من مرسل آمن لكن لها عنوان مصدر مزوّر (spoofed) للخداع.",
+   s: "Phishing and suspicious behavior in Outlook", u: "https://support.microsoft.com/en-us/outlook/mail/phishing-and-suspicious-behavior-in-outlook" },
+
+ { q: "ماذا تفعل خاصية Spoof Intelligence فى الحماية؟", o: [
+   "تتحقق من أن المرسل هو من يقول إنه هو، وتضع الرسائل الخبيثة فى البريد المزعج",
+   "تحذف كل الرسائل الواردة",
+   "تشفّر المرفقات تلقائيًا",
+   "توقف حساب المرسل دائمًا" ], a: 0,
+   e: "التوثيق: Spoof intelligence داخل Exchange Online Protection تمنع رسائل التصيّد من الوصول، وتتحقق من هوية المرسل وتضع الرسائل الخبيثة فى البريد المزعج.",
+   s: "Phishing and suspicious behavior in Outlook", u: "https://support.microsoft.com/en-us/outlook/mail/phishing-and-suspicious-behavior-in-outlook" },
+
+ { q: "إذا كانت الرسالة مشبوهة لكنها ليست خبيثة بشكل مؤكد، ماذا يفعل النظام؟", o: [
+   "يعلّم المرسل كغير موثّق (unverified) لتنبيه المستخدم",
+   "يحذف الرسالة فورًا",
+   "يرسلها إلى المدير",
+   "يعطّل حساب المستخدم" ], a: 0,
+   e: "التوثيق: إذا كانت الرسالة مشبوهة وليست خبيثة، يُعلَّم المرسل كغير موثّق لتنبيه المستخدم.",
+   s: "Phishing and suspicious behavior in Outlook", u: "https://support.microsoft.com/en-us/outlook/mail/phishing-and-suspicious-behavior-in-outlook" },
+
+ { q: "أى علامة تُرجّح أن الرسالة تصيّد؟", o: [
+   "طلب عاجل لكلمة المرور أو بيانات البطاقة عبر رابط فى البريد",
+   "رسالة من زميل عن اجتماع الغد",
+   "إشعار من نظام الشركة بلا روابط",
+   "تقرير أسبوعى مرفق بصيغة PDF" ], a: 0,
+   e: "الرسائل التى تطلب بيانات حساسة أو أموالًا مع إلحاح واستخدام روابط هى نمط التصيّد الذى يحذر منه التوثيق.",
+   s: "Phishing and suspicious behavior in Outlook", u: "https://support.microsoft.com/en-us/outlook/mail/phishing-and-suspicious-behavior-in-outlook" },
+
+ { q: "ما التصرف الصحيح مع مرفق غير متوقع من مرسل غير معروف؟", o: [
+   "عدم فتحه، والإبلاغ عن الرسالة كمشبوهة أو مزعجة",
+   "فتحه لمعرفة محتواه",
+   "إعادة إرساله لزميل ليفتحه",
+   "الرد على المرسل ببياناتك" ], a: 0,
+   e: "التوثيق ينصح بالتعامل الحذر مع الرسائل المشبوهة واستخدام أدوات الإبلاغ عن التصيّد والبريد المزعج بدلًا من فتح المرفقات.",
+   s: "Phishing and suspicious behavior in Outlook", u: "https://support.microsoft.com/en-us/outlook/mail/phishing-and-suspicious-behavior-in-outlook" },
+
+ { q: "قبل الضغط على رابط فى بريد يبدو من بنك أو شركة، ما الخطوة الصحيحة؟", o: [
+   "التحقق من عنوان المرسل الحقيقى ومن وجهة الرابط، أو الدخول للموقع بكتابة عنوانه بنفسك",
+   "الضغط مباشرة لأن الرسالة تحمل شعار الشركة",
+   "إعادة توجيه الرسالة لأصدقائك",
+   "إرسال بياناتك لتأكيد الهوية" ], a: 0,
+   e: "انتحال العنوان هو أسلوب التصيّد الأساسى، لذا يُتحقق من عنوان المصدر ويُدخل الموقع يدويًا بدلًا من اتباع الرابط.",
+   s: "Phishing and suspicious behavior in Outlook", u: "https://support.microsoft.com/en-us/outlook/mail/phishing-and-suspicious-behavior-in-outlook" },
+
+ { q: "ما فائدة إظهار حقل Bcc فى نافذة الرسالة؟", o: [
+   "إتاحة إرسال نسخة لمستلم دون إظهار اسمه للبقية",
+   "إخفاء موضوع الرسالة",
+   "منع إرفاق الملفات",
+   "تحويل الرسالة إلى مسودة" ], a: 0,
+   e: "توثيق Microsoft يوضح كيفية إظهار وإخفاء حقل Bcc؛ إظهاره يتيح إضافة مستلمين بلا إظهار عناوينهم للبقية.",
+   s: "Show, hide, and view the Bcc field", u: "https://support.microsoft.com/en-us/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows" }
+ ]
+});
+
+registerBank("office", {
+ id: "o7",
+ title: "Word وتتبّع التغييرات",
+ desc: "تشغيل Track Changes وإيقافه، دلالات علامات الحذف والإضافة والألوان، والتعامل مع مستند مُشارك للمراجعة.",
+ minutes: 12, pass: 70,
+ src: { label: "Microsoft Support — Word", url: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" },
+ questions: [
+ { q: "من أين يُشغَّل Track Changes فى Word؟", o: [
+   "من تبويب Review ثم Tracking ثم Track Changes",
+   "من تبويب Insert ثم Table",
+   "من File ثم Print",
+   "من View ثم Zoom" ], a: 0,
+   e: "التوثيق: من تبويب Review اختر Tracking ثم Track Changes لتشغيل التتبّع أو إيقافه.",
+   s: "Track changes in Word", u: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" },
+
+ { q: "عند تشغيل Track Changes، كيف يظهر الحذف؟", o: [
+   "بخط يتوسطه (strikethrough)",
+   "بخط تحته خط",
+   "بلون الخلفية الأصفر",
+   "بخط مائل" ], a: 0,
+   e: "التوثيق: عند التشغيل تُعلَّم الحذوف بخط يتوسطه، وتُعلَّم الإضافات بخط تحته خط.",
+   s: "Track changes in Word", u: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" },
+
+ { q: "كيف تظهر الإضافات عند تشغيل التتبّع؟", o: [
+   "بخط تحته خط",
+   "بخط يتوسطه",
+   "بخلفية رمادية",
+   "بخط أصغر" ], a: 0,
+   e: "التوثيق: الإضافات تُعلَّم بخط تحته خط (underline)، والحذوف بخط يتوسطه.",
+   s: "Track changes in Word", u: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" },
+
+ { q: "كيف تُميَّز تغييرات كل مراجع عن الآخر؟", o: [
+   "بألوان مختلفة لكل مؤلف",
+   "بأرقام بجانب كل سطر",
+   "بخطوط مختلفة الحجم",
+   "بترقيم الصفحات" ], a: 0,
+   e: "التوثيق: تغييرات المؤلفين المختلفين تظهر بألوان مختلفة.",
+   s: "Track changes in Word", u: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" },
+
+ { q: "ماذا يحدث للجزء المعدَّل عند إيقاف Track Changes؟", o: [
+   "لا يبقى مظلّلًا/معلَّمًا، فالتغييرات الجديدة لا تُسجَّل",
+   "يُحذف تلقائيًا",
+   "يتحول إلى تعليق",
+   "يُرسل إلى المؤلف الآخر" ], a: 0,
+   e: "التوثيق: عند إيقاف التتبّع لا يظل القسم معلَّمًا، أى أن التعديلات الجديدة لا تُسجَّل كتغييرات.",
+   s: "Track changes in Word", u: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" },
+
+ { q: "إذا شُورك معك مستند للمراجعة ولم تستطع إيقاف Track Changes، فما الحل؟", o: [
+   "احفظ نسخة من المستند أو اطلب من المرسل مشاركته مرة أخرى مع إيقاف وضع المراجعة",
+   "احذف كل التعليقات",
+   "غيّر صيغة الملف إلى PDF",
+   "أعد تشغيل البرنامج" ], a: 0,
+   e: "التوثيق: قد لا تتمكن من إيقاف التتبّع فى مستند شُورك للمراجعة؛ والحل حفظ نسخة أو طلب مشاركة جديدة بلا وضع مراجعة.",
+   s: "Track changes in Word", u: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" },
+
+ { q: "لماذا يفيد Track Changes فى العمل المكتبى؟", o: [
+   "لأنه يوثّق من عدّل ماذا ومتى، فيسهل قبول التعديلات أو رفضها",
+   "لأنه يمنع فتح الملف",
+   "لأنه يضغط حجم الملف",
+   "لأنه يحوّل المستند إلى صورة" ], a: 0,
+   e: "التتبّع يسجّل الإضافات والحذوفات لكل مؤلف، وهو ما يتيح مراجعة التغييرات وقبولها أو رفضها لاحقًا.",
+   s: "Track changes in Word", u: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" },
+
+ { q: "قبل إرسال مستند نهائى لعميل، ما الإجراء الصحيح بخصوص التتبّع؟", o: [
+   "إيقاف التتبّع ومراجعة التغييرات المعلّقة والتأكد من نظافة المستند",
+   "ترك كل التغييرات ظاهرة",
+   "إرسال نسخة من المسودة بلا مراجعة",
+   "تحويل الملف إلى نص عادى" ], a: 0,
+   e: "المستند النهائى يُرسل بعد إيقاف التتبّع ومعالجة التغييرات المعلّقة، وإلا ظهرت للمرسل إليه ملاحظات داخلية لا يُقصد إظهارها.",
+   s: "Track changes in Word", u: "https://support.microsoft.com/en-us/word/training/track-changes-in-word" }
+ ]
+});
+})();
