@@ -29,8 +29,8 @@
    "desc": "الاتصالات الجوية وإجراءات البرج، أعطال الملاحة (VOR/DME/ILS/NDB)، والمراقبة الرادارية وADS-B.",
    "file": "cns.json",
    "status": "live",
-   "models": 19,
-   "questions": 304
+   "models": 24,
+   "questions": 379
   },
   {
    "id": "office",
@@ -77,8 +77,8 @@
    "desc": "GSM وLTE، التغطية، الألياف الضوئية، وقياسات الشبكة الميدانية.",
    "file": "telecom.json",
    "status": "live",
-   "models": 18,
-   "questions": 270
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "protection",
@@ -89,8 +89,8 @@
    "desc": "رحلات الحماية، قواطع الجهد المتوسط، اختبارات العزل والتأريض والسلامة.",
    "file": "protection.json",
    "status": "live",
-   "models": 18,
-   "questions": 270
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "electronics",
@@ -113,8 +113,8 @@
    "desc": "TCP/IP والتوجيه، أساسيات الأمن، الهجمات الشائعة، والحماية العملية.",
    "file": "cyber.json",
    "status": "live",
-   "models": 13,
-   "questions": 195
+   "models": 18,
+   "questions": 270
   },
   {
    "id": "aviation",
