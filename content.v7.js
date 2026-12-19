@@ -41,7 +41,7 @@
   /* ---------- البطاقات ---------- */
   TP.pages.cards = function () {
     U.head("بطاقات المراجعة — منصة التدريب");
-    U.loadJSON("data/flashcards.json").then(function (F) {
+    U.loadJSON("flashcards.json").then(function (F) {
       var decks = F.decks || {}, keys = Object.keys(decks).filter(function (k) { return decks[k].length; });
       if (!keys.length) throw new Error("لا بطاقات");
       var want = U.qs("f"), field = want && decks[want] ? want : keys[0];
@@ -85,7 +85,7 @@
   /* ---------- المقالات ---------- */
   TP.pages.articles = function () {
     U.head("المقالات — منصة التدريب");
-    Promise.all([U.articles(), U.loadJSON("data/flashcards.json")]).then(function (res) {
+    Promise.all([U.articles(), U.loadJSON("flashcards.json")]).then(function (res) {
       var list = res[0].articles, labels = (res[1] && res[1].fields) || {};
       var fields = [];
       list.forEach(function (a) { if (a.field && fields.indexOf(a.field) < 0) fields.push(a.field); });
@@ -128,7 +128,7 @@
 
   TP.pages.article = function () {
     var id = U.qs("id");
-    Promise.all([U.articles(), U.loadJSON("data/flashcards.json")]).then(function (res) {
+    Promise.all([U.articles(), U.loadJSON("flashcards.json")]).then(function (res) {
       var list = res[0].articles, labels = (res[1] && res[1].fields) || {};
       var a = list.filter(function (x) { return x.id === id; })[0] || list[0];
       if (!a) throw new Error("لا مقال");

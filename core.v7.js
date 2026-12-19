@@ -121,7 +121,7 @@ window.TP = (function () {
     }).catch(function (e) { delete cache[path]; throw e; });
     return cache[path];
   }
-  function index() { return loadJSON("data/index.json"); }
+  function index() { return loadJSON("index.json"); }
   function secMeta(id) {
     return index().then(function (ix) {
       return ix.sections.filter(function (s) { return s.id === id; })[0] || null;
@@ -134,10 +134,10 @@ window.TP = (function () {
       return loadJSON(m.file);
     });
   }
-  function glossary() { return loadJSON("data/glossary.json"); }
-  function cards() { return loadJSON("data/cards.json"); }
-  function plan() { return loadJSON("data/plan.json"); }
-  function articles() { return loadJSON("data/articles.json"); }
+  function glossary() { return loadJSON("glossary.json"); }
+  function cards() { return loadJSON("cards.json"); }
+  function plan() { return loadJSON("plan.json"); }
+  function articles() { return loadJSON("articles.json"); }
   function liveSections(ix) { return ix.sections.filter(function (s) { return s.status === "live"; }); }
   function totalQ(ix) { return liveSections(ix).reduce(function (n, s) { return n + (s.questions || 0); }, 0); }
   function totalModels(ix) { return liveSections(ix).reduce(function (n, s) { return n + (s.models || 0); }, 0); }
