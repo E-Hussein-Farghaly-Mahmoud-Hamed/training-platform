@@ -2011,6 +2011,1005 @@
      "sourceUrl": "https://support.microsoft.com/en-us/office"
     }
    ]
+  },
+  {
+   "id": "o13",
+   "title": "دوال Excel المتقدمة",
+   "questions": [
+    {
+     "q": "ما ميزة INDEX/MATCH على VLOOKUP فى البحث؟",
+     "options": [
+      "يغنى عن الجداول",
+      "يعمل بلا بيانات",
+      "يمكنه البحث فى أى اتجاه دون أن يكون عمود البحث أول الأعمدة",
+      "أسرع فى الكتابة"
+     ],
+     "answer": 2,
+     "explain": "VLOOKUP يبحث يميناً فقط من عمود البحث، أما INDEX/MATCH فيسمح بالبحث أفقياً أو يساراً ويربط بعمود مفتاح مستقل.",
+     "source": "Microsoft Support — INDEX and MATCH functions",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة IFERROR؟",
+     "options": [
+      "تنسيق الخلايا",
+      "إرجاع قيمة بديلة عند حدوث خطأ بدل إظهار رسالة الخطأ",
+      "حذف الأخطاء",
+      "تصحيح الأخطاء الحسابية"
+     ],
+     "answer": 1,
+     "explain": "IFERROR يغلّف المعادلة ويعرض بديلاً (0 أو نص أو فراغ) عند #N/A أو #DIV/0، فينظف التقارير.",
+     "source": "Microsoft Support — IFERROR function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الذى يفعله SUMPRODUCT عند ضرب مصفوفتين وجمعهما؟",
+     "options": [
+      "يحسب مجموع حواصل ضرب العناصر المتناظرة",
+      "يضرب المجموع فى 2",
+      "يحذف التكرار",
+      "يجمع الأرقام فقط"
+     ],
+     "answer": 0,
+     "explain": "SUMPRODUCT يحسب مجموع حاصل ضرب العناصر عنصراً بعنصر، ويُستخدم فى الحسابات الشرطية المتقدمة.",
+     "source": "Microsoft Support — SUMPRODUCT function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُنسّق رقماً كنص داخل معادلة؟",
+     "options": [
+      "بتحويله لصورة",
+      "بالتنسيق اليدوى",
+      "بإضافة مسافة",
+      "باستخدام دالة TEXT مع صيغة التنسيق"
+     ],
+     "answer": 3,
+     "explain": "TEXT يحوّل الرقم إلى نص بصيغة محددة (مثل «0.00» أو تاريخ)، ويُستخدم عند دمج الأرقام فى رسائل أو تقارير.",
+     "source": "Microsoft Support — TEXT function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "أى دالة تُرجع آخر يوم فى الشهر لتاريخ معين؟",
+     "options": [
+      "WEEKDAY",
+      "TODAY",
+      "EOMONTH",
+      "DATEVALUE"
+     ],
+     "answer": 2,
+     "explain": "EOMONTH يعيد آخر يوم فى الشهر بعدد أشهر محدد (0 للشهر الحالى)، ويفيد فى حساب الاستحقاقات الشهرية.",
+     "source": "Microsoft Support — EOMONTH function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة الدوال الديناميكية مثل FILTER وUNIQUE وSORT؟",
+     "options": [
+      "حماية الورقة",
+      "طباعة الجداول",
+      "تغيير التنسيق",
+      "إرجاع نتائج تتوسع تلقائياً دون سحب المعادلة على نطاق"
+     ],
+     "answer": 3,
+     "explain": "الدوال الديناميكية تُنتج مصفوفة نتائج تمتد تلقائياً، فتقل الحاجة للمعادلات المنسوخة وتحديثها يدوياً.",
+     "source": "Microsoft Support — Dynamic arrays and spilled array behavior",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة الدالة LET؟",
+     "options": [
+      "حذف الصفوف",
+      "تعريف أسماء لمتغيرات داخل المعادلة لتبسيطها وتحسين أدائها",
+      "تحويل الحروف",
+      "تكرار النص"
+     ],
+     "answer": 1,
+     "explain": "LET يسمح بتعريف قيمة مرة واحدة واستخدامها عدة مرات، فيقلل التكرار ويُسهّل قراءة المعادلات الطويلة.",
+     "source": "Microsoft Support — LET function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الفرق بين ROUND وتنسيق الخلية بخانتين عشريتين؟",
+     "options": [
+      "ROUND للعرض",
+      "ROUND يغيّر القيمة الفعلية، والتنسيق يغيّر العرض فقط",
+      "لا فرق",
+      "التنسيق يغيّر القيمة"
+     ],
+     "answer": 1,
+     "explain": "الفرق مهم فى الحسابات: القيمة المعروضة قد تبدو 2.00 بينما القيمة الفعلية 2.004، فتختلف الإجماليات.",
+     "source": "Microsoft Support — ROUND function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "متى تُستخدم IFS بدل IF المتداخلة؟",
+     "options": [
+      "عند الحاجة للنص",
+      "عند الطباعة",
+      "عند وجود شرط واحد",
+      "عند تعدد الشروط، لأنها أوضح وأسهل قراءة وصيانة"
+     ],
+     "answer": 3,
+     "explain": "IFS تختبر شروطاً متعددة بالترتيب دون تداخل، وتقلل الأقواس والأخطاء فى المعادلات الطويلة.",
+     "source": "Microsoft Support — IFS function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة TEXTJOIN؟",
+     "options": [
+      "تقسيم النص",
+      "دمج نصوص من نطاق بفاصل محدد وتجاهل الفراغات عند الطلب",
+      "جمع الأرقام",
+      "ترتيب النص"
+     ],
+     "answer": 1,
+     "explain": "TEXTJOIN يدمج عدة خلايا بفاصل (مثل فاصلة) ويستبعد الخلايا الفارغة، وهو أنسب من & المتكرر.",
+     "source": "Microsoft Support — TEXTJOIN function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُسمّى نطاقاً لاستخدامه فى المعادلات؟",
+     "options": [
+      "بحفظ الملف",
+      "بتلوينه",
+      "بنسخ النطاق",
+      "من Name Box أو Name Manager بتحديد النطاق وإعطائه اسماً"
+     ],
+     "answer": 3,
+     "explain": "الأسماء تجعل المعادلات مقروءة وتقلل أخطاء المراجع، وتُستخدم فى القوائم والتحقق من البيانات.",
+     "source": "Microsoft Support — Define and use names in formulas",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة أداة التعبئة السريعة (Flash Fill)؟",
+     "options": [
+      "نسخ التنسيق",
+      "حساب المجموع",
+      "استنتاج نمط التحويل من أمثلة وتطبيقه على بقية العمود",
+      "حذف التكرار"
+     ],
+     "answer": 2,
+     "explain": "Flash Fill يستنتج النمط (فصل الاسم أو إعادة تنسيق رقم) من مثالين أو ثلاثة، ويُستخدم للحالات البسيطة مع مراجعة النتيجة.",
+     "source": "Microsoft Support — Flash Fill",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الفرق بين المراجع النسبية والمطلقة؟",
+     "options": [
+      "النسبية للطباعة",
+      "النسبية تتغير عند النسخ، والمطلقة ($) تبقى ثابتة",
+      "لا فرق",
+      "المطلقة تتغير"
+     ],
+     "answer": 1,
+     "explain": "علامة $ تثبت العمود أو الصف أو كليهما، وهو ضرورى عند النسخ على نطاق واسع لتجنب انحراف المراجع.",
+     "source": "Microsoft Support — Switch between relative and absolute references",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُرجع قيمة من صف باستخدام رقم عمود محسوب؟",
+     "options": [
+      "بـ INDEX مع رقم صف وعمود محددين أو محسوبين",
+      "بـ SUM",
+      "بـ COUNT",
+      "بـ VLOOKUP فقط"
+     ],
+     "answer": 0,
+     "explain": "INDEX يأخذ رقم الصف والعمود ويعيد القيمة عند تقاطعهما، ويمكن دمجه مع MATCH لإيجاد الموضع ديناميكياً.",
+     "source": "Microsoft Support — INDEX function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الخطر فى استخدام معادلات كثيرة على نطاق ضخم؟",
+     "options": [
+      "زيادة الأمان",
+      "تقليل الحجم",
+      "تحسين الأداء",
+      "بطء الحساب واحتمال أخطاء الصيانة، وقد يُفضَّل PivotTable أو Power Query"
+     ],
+     "answer": 3,
+     "explain": "المعادلات الكثيفة تُبطئ الملف وتصعب صيانتها؛ تُستخدم أدوات التحليل أو استعلامات البيانات للبيانات الكبيرة.",
+     "source": "Microsoft Support — Improve calculation performance in Excel",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
+  },
+  {
+   "id": "o14",
+   "title": "الرسوم البيانية ولوحات المعلومات",
+   "questions": [
+    {
+     "q": "أى نوع رسم أنسب لإظهار اتجاه قيمة عبر الزمن؟",
+     "options": [
+      "رسم دائرى",
+      "رسم خطى (Line Chart)",
+      "رسم مبعثر بلا محور",
+      "رسم هرمى"
+     ],
+     "answer": 1,
+     "explain": "الخط يوضح الاتجاه والتغير الزمنى بوضوح، بينما الدائرى يوضح النسب الجزئية فى لحظة واحدة.",
+     "source": "Microsoft Support — Available chart types in Office",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "أى نوع رسم أنسب لمقارنة قيم عدة فئات؟",
+     "options": [
+      "أعمدة أو أشرطة (Column/Bar)",
+      "دائرى",
+      "مبعثر",
+      "خطى"
+     ],
+     "answer": 0,
+     "explain": "الأعمدة والأشرطة تُظهر الفروق بين الفئات بوضوح، ويُفضَّل الأفقى عند أسماء طويلة.",
+     "source": "Microsoft Support — Available chart types",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "متى يُستخدم الرسم المدمج بمحور ثانوى (Combo Chart)؟",
+     "options": [
+      "لإظهار الألوان",
+      "عندما تختلف وحدات القياس بين سلسلتين (مثل مبيعات ونسبة نمو)",
+      "لتقليل الحجم",
+      "لكل البيانات"
+     ],
+     "answer": 1,
+     "explain": "المحور الثانوى يسمح بمقارنة سلسلتين بمقاييس مختلفة دون أن تطغى إحداهما على الأخرى.",
+     "source": "Microsoft Support — Add or remove a secondary axis in a chart",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يُنصح بتجنب الرسوم الدائرية ذات الشرائح الكثيرة؟",
+     "options": [
+      "لأنها تحتاج بيانات",
+      "لأنها بطيئة",
+      "لأنها لا تُطبع",
+      "لأن المقارنة بين الزوايا الصغيرة صعبة وتصبح غير مقروءة"
+     ],
+     "answer": 3,
+     "explain": "الدائرى يوضح النسب الجزئية بوضوح مع عدد قليل من الشرائح؛ الزيادة تُربك القارئ ويُفضل الأعمدة أو الشريط المكدس.",
+     "source": "Microsoft Support — Data visualization guidance",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما خطر قطع محور القيم (Truncated Axis) فى رسم أعمدة؟",
+     "options": [
+      "لا خطر",
+      "تحسين الدقة",
+      "تضخيم الفروق وجعلها تبدو أكبر مما هى، فيضلل القارئ",
+      "تسريع الرسم"
+     ],
+     "answer": 2,
+     "explain": "البدء من قيمة غير الصفر يبالغ فى الفروق؛ يُذكر ذلك بوضوح أو يُبدأ من الصفر عند مقارنة الأحجام.",
+     "source": "Microsoft Support / data visualization ethics",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة المؤشرات المصغرة (Sparklines)؟",
+     "options": [
+      "إظهار اتجاه سريع داخل خلية بجانب الرقم",
+      "إنشاء تقرير",
+      "تلوين الخلايا",
+      "طباعة الجداول"
+     ],
+     "answer": 0,
+     "explain": "المؤشر المصغر يعطى فكرة فورية عن الاتجاه دون رسم كامل، ويُستخدم فى الجداول ولوحات المتابعة.",
+     "source": "Microsoft Support — Use sparklines to show data trends",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُبرز القيم العليا والدنيا بصرياً دون رسم؟",
+     "options": [
+      "بإضافة صور",
+      "بالتنسيق الشرطى (Conditional Formatting) وأشرطة البيانات",
+      "بحذف القيم",
+      "بتغيير الخط"
+     ],
+     "answer": 1,
+     "explain": "التنسيق الشرطى يلون أو يرسم أشرطة داخل الخلايا، فيكشف الاتجاهات والقيم الشاذة بسرعة.",
+     "source": "Microsoft Support — Use conditional formatting",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أول خطوة فى تصميم لوحة متابعة (Dashboard)؟",
+     "options": [
+      "تنسيق الخطوط",
+      "اختيار الألوان",
+      "تحديد الجمهور والقرارات والمؤشرات المطلوبة قبل التصميم",
+      "إضافة رسوم كثيرة"
+     ],
+     "answer": 2,
+     "explain": "اللوحة تخدم قراراً معيناً؛ تحديد الأسئلة والمؤشرات يمنع ازدحامها برسوم لا تُستخدم.",
+     "source": "Microsoft Support — Create a dashboard / data visualization best practice",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يُهم الاتساق فى الألوان عبر اللوحة؟",
+     "options": [
+      "للجمال فقط",
+      "لتسريع الطباعة",
+      "لتقليل الحبر",
+      "لأن اللون الواحد يجب أن يعنى الشىء نفسه، ولتفادى التباس دلالات الخطر والنجاح"
+     ],
+     "answer": 3,
+     "explain": "تعدد الدلالات للألوان نفسها يربك القارئ؛ يُستخدم نظام لونى ثابت مع مراعاة عمى الألوان والتباين.",
+     "source": "W3C WCAG - Use of color",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يُضمن تحديث الرسم عند إضافة صفوف جديدة؟",
+     "options": [
+      "بنسخ الرسم",
+      "بحذف الرسم",
+      "بتغيير نوع الرسم",
+      "بتحويل المصدر إلى جدول (Table) ليتمدد تلقائياً"
+     ],
+     "answer": 3,
+     "explain": "الجدول المنظم يتمدد مع البيانات الجديدة، فيتحدث الرسم والمراجع المرتبطة به دون تعديل يدوى.",
+     "source": "Microsoft Support — Create and format tables",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة بطاقات المؤشرات (KPI Cards) فى اللوحة؟",
+     "options": [
+      "إبراز أهم رقم مع مقارنة بالهدف أو الفترة السابقة",
+      "تسجيل الملاحظات",
+      "طباعة الأسماء",
+      "عرض تفاصيل كل صف"
+     ],
+     "answer": 0,
+     "explain": "بطاقة المؤشر تجمع القيمة والاتجاه والمقارنة فى مساحة صغيرة، فتُظهر الحالة بلمحة واحدة.",
+     "source": "Microsoft Support — KPI visuals guidance",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُعد لوحة المتابعة للطباعة أو المشاركة؟",
+     "options": [
+      "بإرسال ملف البيانات فقط",
+      "بتصغير الخط",
+      "بتحديد منطقة الطباعة وضبط الاتجاه والمقاس والتحقق من وضوح النصوص",
+      "بحذف الرسوم"
+     ],
+     "answer": 2,
+     "explain": "اللوحة تحتاج اختبار طباعة أو تصدير لضمان ظهور كل العناصر ووضوحها على الورق أو الشاشة.",
+     "source": "Microsoft Support — Print a worksheet or workbook",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة عنوان واضح وتعليق قصير على الرسم؟",
+     "options": [
+      "تزيين",
+      "تقليل البيانات",
+      "توضيح ما يعرضه الرسم والرسالة المقصودة دون تفسير طويل",
+      "زيادة الحجم"
+     ],
+     "answer": 2,
+     "explain": "العنوان يوجه القارئ للاستنتاج مباشرة، ويقلل التفسير الخاطئ خاصة عند المقارنات الزمنية.",
+     "source": "Microsoft Support — Add a chart title",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "متى يكون الجدول أنسب من الرسم؟",
+     "options": [
+      "عند إظهار الاتجاه",
+      "عند المقارنة البصرية",
+      "عند الحاجة للدقة والتفاصيل والأرقام الدقيقة",
+      "عند العرض التقديمى"
+     ],
+     "answer": 2,
+     "explain": "الرسم يوضح النمط، والجدول يعطى القيم الدقيقة؛ كثيراً ما يُجمع بينهما أو يُستخدم الجدول للتفاصيل المرفقة.",
+     "source": "Microsoft Support - Data presentation guidance",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يُراعى عمى الألوان فى الرسوم؟",
+     "options": [
+      "بالجمع بين اللون والنمط أو التسمية المباشرة وتباين كافٍ",
+      "بتكبير الرسم",
+      "بإلغاء الألوان",
+      "بالاعتماد على اللون وحده"
+     ],
+     "answer": 0,
+     "explain": "بعض الناس لا يميزون الأحمر والأخضر؛ إضافة التسميات والأنماط تجعل الرسم مفهوماً للجميع.",
+     "source": "W3C WCAG 2.2 - Use of color",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
+  },
+  {
+   "id": "o15",
+   "title": "العمل التعاونى على الملفات السحابية",
+   "questions": [
+    {
+     "q": "ما المقصود بالتحرير التعاونى (Co-authoring)؟",
+     "options": [
+      "طباعة نسخ",
+      "عمل عدة أشخاص على الملف نفسه فى الوقت نفسه مع حفظ التغييرات",
+      "نسخ الملف لكل شخص",
+      "إرسال الملف بالبريد"
+     ],
+     "answer": 1,
+     "explain": "التحرير التعاونى يعتمد على ملف سحابى واحد وتحديث فورى، فيقلل النسخ المتعددة وفقدان التغييرات.",
+     "source": "Microsoft Support — Collaborate on files in Microsoft 365",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الفرق بين التعليق والتعديل المباشر فى ملف مشترك؟",
+     "options": [
+      "التعليق يحذف",
+      "التعديل للطباعة",
+      "لا فرق",
+      "التعليق ملاحظة لا تغيّر النص، والتعديل يغيّره ويحتاج مراجعة"
+     ],
+     "answer": 3,
+     "explain": "استخدام التعليقات للمراجعة يحفظ النص الأصلى، ويُتفق على من يملك حق التعديل النهائى.",
+     "source": "Microsoft Support — Add comments in Word and Excel",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة وضع الاقتراح (Suggesting Mode) فى Word؟",
+     "options": [
+      "طباعة المسودة",
+      "تنسيق الصفحة",
+      "تسجيل التعديلات كاقتراحات للمراجعة دون تغيير النص مباشرة",
+      "حذف النص"
+     ],
+     "answer": 2,
+     "explain": "الوضع يسمح بالمساهمة دون فرض التغيير، ويقبل المالك أو يرفض الاقتراحات لاحقاً.",
+     "source": "Microsoft Support — Track changes in Word (suggesting mode)",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يُستعاد إصدار سابق من ملف سحابى؟",
+     "options": [
+      "بطلب نسخة من الزميل",
+      "من Version History باختيار الإصدار واستعادته",
+      "بالبحث فى البريد",
+      "بإعادة إنشاء الملف"
+     ],
+     "answer": 1,
+     "explain": "سجل الإصدارات يحفظ نسخاً مؤرخة بأسماء من عدّلوها، ويمكن استعادتها عند خطأ أو تعديل غير مرغوب.",
+     "source": "Microsoft Support — View and restore previous versions",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل ممارسة عند العمل دون اتصال ثم المزامنة؟",
+     "options": [
+      "إرسال الملف بالبريد",
+      "التحرير فى الملف الأصلى المتاح دون اتصال ثم المزامنة ومعالجة التعارضات",
+      "حذف الملف",
+      "إنشاء نسخة جديدة"
+     ],
+     "answer": 1,
+     "explain": "التحرير فى نفس الملف يسمح بدمج التغييرات؛ إنشاء نسخة موازية يخلق تعارضاً ونسخاً متعددة.",
+     "source": "Microsoft Support — Work offline and sync in OneDrive",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الذى يقلل خطر تعارض النسخ (Version Conflict)؟",
+     "options": [
+      "ملف واحد مصدر للحقيقة وتقسيم الأجزاء بين المحررين والتواصل الواضح",
+      "تعدد النسخ",
+      "العمل على أجهزة مختلفة",
+      "إرسال الملف لكل فريق"
+     ],
+     "answer": 0,
+     "explain": "المصدر الواحد وتوزيع الأجزاء يمنعان تعديل الجزء نفسه فى وقت واحد، ويقللان الحاجة للدمج اليدوى.",
+     "source": "Microsoft Support / SharePoint co-authoring best practice",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة الإشارة (@mention) فى تعليق؟",
+     "options": [
+      "حذف التعليق",
+      "إغلاق الملف",
+      "تلوين النص",
+      "إشعار الشخص المحدد لمتابعة التعليق والرد"
+     ],
+     "answer": 3,
+     "explain": "الإشارة ترسل تنبيهاً للشخص المعنى، فيُسرَّع الرد ويُوثق من طُلب منه الإجراء.",
+     "source": "Microsoft Support — Use @mentions in comments",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما القاعدة فى مشاركة ملف مع ضيف خارجى (Guest)؟",
+     "options": [
+      "مشاركة الحساب",
+      "إرسال الملف بالبريد",
+      "صلاحية تحرير كاملة دائماً",
+      "منح أقل صلاحية لازمة وتحديد مدة الوصول وإلغاؤه بعد الانتهاء"
+     ],
+     "answer": 3,
+     "explain": "الوصول المحدود والمؤقت يقلل مخاطر التسريب، ويُوثق من وصل إلى ماذا.",
+     "source": "Microsoft Support — Manage guest access in Microsoft 365",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا تُستخدم القوالب الجماعية (Team Templates)؟",
+     "options": [
+      "لتقليل الملفات",
+      "لتوحيد البنية والتنسيق وتقليل إعادة العمل بين أعضاء الفريق",
+      "لتسريع الطباعة",
+      "لزيادة المساحة"
+     ],
+     "answer": 1,
+     "explain": "القالب يضمن أن كل مستند جديد يبدأ بالبنية والأنماط الصحيحة، فيقل التصحيح ويُسرَّع الإنجاز.",
+     "source": "Microsoft Support — Create and use document templates",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الإجراء قبل إرسال الملف النهائى للعميل؟",
+     "options": [
+      "إرسال الرابط مباشرة",
+      "حذف السجل",
+      "تغيير الاسم",
+      "إزالة التعليقات والمسودات والبيانات الشخصية والتحقق من الصلاحيات"
+     ],
+     "answer": 3,
+     "explain": "التعليقات والخصائص قد تكشف ملاحظات داخلية؛ تُزال ويُراجع الرابط والصلاحيات قبل الإرسال.",
+     "source": "Microsoft Support — Document Inspector",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة تحديد انتهاء صلاحية رابط المشاركة؟",
+     "options": [
+      "تقليل الحجم",
+      "إلغاء الوصول تلقائياً بعد فترة تقلل خطر بقاء الرابط متاحاً",
+      "تسريع التحميل",
+      "تحسين الشكل"
+     ],
+     "answer": 1,
+     "explain": "الروابط القديمة قد تُعاد مشاركتها أو تُنسخ؛ تحديد الصلاحية يحدّ من التعرض مع الوقت.",
+     "source": "Microsoft Support — Set expiration date for sharing links",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يُراجع من وصل إلى الملف؟",
+     "options": [
+      "من سجل الوصول والصلاحيات (Access/Activity) للملف",
+      "من حجم الملف",
+      "من اسم الملف",
+      "بالسؤال الشفهى"
+     ],
+     "answer": 0,
+     "explain": "سجل النشاط يبين من فتح أو عدّل أو شارك، ويساعد فى التحقق من الصلاحيات وكشف الوصول غير المصرح.",
+     "source": "Microsoft Support — Review file activity and sharing",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما حدود التحرير من الهاتف فى الملفات المعقدة؟",
+     "options": [
+      "أدق دائماً",
+      "لا حدود",
+      "بعض التنسيقات والوظائف المتقدمة قد لا تعمل بكاملها، فيُفضَّل المراجعة على الحاسوب",
+      "أسرع دائماً"
+     ],
+     "answer": 2,
+     "explain": "تطبيقات الهاتف تدعم أساسيات التحرير لكن بعض التنسيقات والمراجع قد تختلف؛ المراجعة النهائية على الحاسوب أفضل.",
+     "source": "Microsoft Support — Edit files on mobile devices",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يُنظَّم تعاون فريق على مستند طويل؟",
+     "options": [
+      "الجميع يحررون النص كله",
+      "تقسيم الأجزاء بين المحررين مع مالك للملف ومراجعة نهائية موحدة",
+      "نسخ المستند لكل شخص",
+      "العمل بالتناوب اليومى"
+     ],
+     "answer": 1,
+     "explain": "توزيع الأجزاء ومالك واضح ومراجعة نهائية يمنعان التكرار والتعارض ويضمنان اتساق الأسلوب.",
+     "source": "Microsoft Support / collaboration best practice",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل ممارسة بعد اجتماع مراجعة على الملف؟",
+     "options": [
+      "حذف الملف",
+      "ترك التعليقات",
+      "تحديث الملف وإغلاق التعليقات المعالجة وإبلاغ الفريق بالتغييرات",
+      "إنشاء نسخة جديدة لكل تعديل"
+     ],
+     "answer": 2,
+     "explain": "إغلاق التعليقات المعالجة وتوثيق التغييرات يمنع إعادة فتح النقاش ويُظهر ما تم الاتفاق عليه.",
+     "source": "Microsoft Support — Resolve comments and track changes",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
+  },
+  {
+   "id": "o16",
+   "title": "آداب التواصل فى Teams والدردشة",
+   "questions": [
+    {
+     "q": "متى تُستخدم قناة الفريق (Channel) بدل الدردشة الفردية (Chat)؟",
+     "options": [
+      "للرسائل العاجلة فقط",
+      "للمواضيع الشخصية",
+      "للمواضيع التى تهم الفريق ويحتاج أعضاؤه متابعتها والرجوع إليها",
+      "للأسرار"
+     ],
+     "answer": 2,
+     "explain": "القناة تحفظ النقاش والمعرفة للفريق، أما الدردشة الفردية فلموضوع محدد بين شخصين أو مجموعة صغيرة.",
+     "source": "Microsoft Support — Teams channels and chats",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الاستخدام الصحيح للإشارة (@mention)؟",
+     "options": [
+      "للترويج",
+      "لكل رسالة",
+      "عند الحاجة لانتباه شخص محدد أو إجراء منه",
+      "للتزيين"
+     ],
+     "answer": 2,
+     "explain": "الإكثار من الإشارات يسبب إزعاجاً وفقدان الحساسية لها؛ تُستخدم عند وجود طلب أو معلومة تخص الشخص.",
+     "source": "Microsoft Support — Use @mentions in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ماذا تعنى حالة «Do not disturb» فى Teams؟",
+     "options": [
+      "فى اجتماع",
+      "لا يعمل",
+      "لا يرغب فى استقبال الإشعارات والرسائل الآن",
+      "خارج المكتب"
+     ],
+     "answer": 2,
+     "explain": "الحالة تُعلم الآخرين بعدم الإزعاج، وتُستخدم أثناء التركيز أو العرض، ويجب عدم افتراض سرعة الرد.",
+     "source": "Microsoft Support — Change your status in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل ممارسة عند الرد على رسالة فى قناة؟",
+     "options": [
+      "الرد بالبريد",
+      "الرد فى الموضوع (Thread) للحفاظ على السياق",
+      "إنشاء رسالة جديدة دائماً",
+      "حذف الرسالة"
+     ],
+     "answer": 1,
+     "explain": "الرد فى الموضوع يجمع النقاش فى مكان واحد ويمنع تشتت القناة، ويُسهّل المتابعة لاحقاً.",
+     "source": "Microsoft Support — Reply to a channel message",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "أين تُشارك ملفات العمل داخل قناة؟",
+     "options": [
+      "فى تبويب الملفات أو المكتبة المرتبطة بالقناة لتعمل نسخة واحدة مشتركة",
+      "كصور مرفقة",
+      "فى الرسائل فقط",
+      "بالبريد"
+     ],
+     "answer": 0,
+     "explain": "مكتبة القناة تحفظ نسخة واحدة محدثة وتتيح التعاون والبحث، بدل مرفقات متعددة لا يُعرف أحدثها.",
+     "source": "Microsoft Support — Share files in Teams channels",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُكتب رسالة عمل واضحة فى الدردشة؟",
+     "options": [
+      "باختصارات",
+      "برموز تعبيرية",
+      "بسياق مختصر وطلب واضح والموعد والمطلوب من الشخص",
+      "بجملة واحدة غامضة"
+     ],
+     "answer": 2,
+     "explain": "الرسالة الواضحة تقلل جولات التوضيح: ما الموضوع، وما المطلوب، ومتى، ومن المسؤول.",
+     "source": "Microsoft Support — Write effective messages in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما القناة الأنسب لطلب عاجل يحتاج تدخلاً فورياً؟",
+     "options": [
+      "تعليق قديم",
+      "بريد إلكترونى مع نسخة",
+      "منشور عام",
+      "الاتصال أو الإشارة فى القناة المناسبة حسب سياسة الفريق"
+     ],
+     "answer": 3,
+     "explain": "الاستعجال يحتاج وسيلة تنبيه مناسبة؛ البريد قد لا يُقرأ فوراً، ويُتفق داخل الفريق على قناة الطوارئ.",
+     "source": "Microsoft Support / workplace communication guidance",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُدار كثرة الإشعارات؟",
+     "options": [
+      "حذف التطبيق",
+      "إغلاق كل الإشعارات",
+      "تجاهل الرسائل",
+      "ضبط إعدادات القنوات والمتابعة والكلمات المفتاحية لتصفية المهم"
+     ],
+     "answer": 3,
+     "explain": "ضبط الإشعارات على Mentions والرسائل المهمة يقلل التشتت مع عدم فقدان ما يخصك.",
+     "source": "Microsoft Support — Manage notifications in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة تثبيت الرسائل (Pin)؟",
+     "options": [
+      "إبقاء معلومة مهمة فى أعلى القناة للرجوع السريع",
+      "إرسالها للبريد",
+      "تلوينها",
+      "حذفها"
+     ],
+     "answer": 0,
+     "explain": "التثبيت يحفظ الروابط والقرارات والتعليمات المهمة فى متناول الفريق بدل البحث فى السجل.",
+     "source": "Microsoft Support — Pin a message in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما القاعدة قبل تسجيل اجتماع أو محادثة؟",
+     "options": [
+      "التسجيل مباشرة",
+      "تسجيل الصوت فقط",
+      "التسجيل سراً",
+      "إبلاغ المشاركين والحصول على الموافقة والالتزام بالسياسة"
+     ],
+     "answer": 3,
+     "explain": "التسجيل يمس الخصوصية ويحتاج إفصاحاً وموافقة، ويُحدد مكان حفظه ومن يمكنه الوصول.",
+     "source": "Microsoft Support — Record a meeting in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الذى يجب مراعاته مع الضيوف الخارجيين فى الفريق؟",
+     "options": [
+      "إرسال كل الملفات",
+      "تحديد القنوات والملفات المتاحة لهم ومراجعة الصلاحيات دورياً",
+      "إلغاء الوصول",
+      "منحهم كل الصلاحيات"
+     ],
+     "answer": 1,
+     "explain": "الضيف يرى ما يُشارك معه فقط؛ يُراجع نطاق الوصول ومدته ويُوثق لمنح الثقة.",
+     "source": "Microsoft Support — Guest access in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الحكم فى تعديل رسالة أُرسلت أو حذفها؟",
+     "options": [
+      "مسموح بلا قيود",
+      "للمدير فقط",
+      "مسموح للتصحيح، لكن يجب ألا يحذف معلومة يعتمد عليها الآخرون دون تنبيه",
+      "ممنوع دائماً"
+     ],
+     "answer": 2,
+     "explain": "التصحيح الجيد أن تعدل وتوضح التعديل؛ حذف سياق مهم يربك الفريق ويُفقد السجل.",
+     "source": "Microsoft Support — Edit or delete a message in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الذى لا يُشارك فى الدردشة؟",
+     "options": [
+      "الجداول",
+      "الصور",
+      "الروابط",
+      "كلمات المرور والبيانات الشخصية الحساسة"
+     ],
+     "answer": 3,
+     "explain": "الدردشة قد تُحفظ وتُنسخ وتُصدَّر؛ الأسرار تُشارك عبر قنوات آمنة أو مدير كلمات مرور لا فى نص مفتوح.",
+     "source": "Microsoft Support / security best practice",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما معنى التواصل غير المتزامن (Asynchronous)؟",
+     "options": [
+      "إرسال الرسالة دون انتظار رد لحظى مع توقع الرد فى وقت مناسب",
+      "الاجتماعات",
+      "المكالمات",
+      "الرد الفورى"
+     ],
+     "answer": 0,
+     "explain": "غير المتزامن يحترم وقت التركيز ويسمح بالرد المتأنى، ويحتاج توقعات واضحة عن زمن الرد.",
+     "source": "Microsoft Work Trend Index / async work guidance",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما توقع الرد المناسب فى فرق العمل عن بُعد؟",
+     "options": [
+      "لا توقع",
+      "وفق اتفاق الفريق على زمن الاستجابة، مع تصعيد عند الطوارئ",
+      "بعد أسبوع",
+      "فوراً دائماً"
+     ],
+     "answer": 1,
+     "explain": "اتفاق واضح على زمن الرد يقلل القلق والتكرار، ويميز بين العاجل والعادى.",
+     "source": "Microsoft Support / remote team norms",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
+  },
+  {
+   "id": "o17",
+   "title": "لوحات المهام وتتبع التسليم",
+   "questions": [
+    {
+     "q": "ما أساس لوحة كانبان (Kanban Board)؟",
+     "options": [
+      "قائمة بريد",
+      "جدول رواتب",
+      "تقويم سنوى",
+      "أعمدة تمثل مراحل العمل تنتقل بينها البطاقات"
+     ],
+     "answer": 3,
+     "explain": "اللوحة تُظهر حالة كل مهمة بصرياً (قائمة الانتظار، قيد التنفيذ، مراجعة، منتهية)، فتكشف التراكم والاختناق.",
+     "source": "Microsoft Support — Planner boards / Kanban fundamentals",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة تحديد حد للعمل الجارى (WIP Limit)؟",
+     "options": [
+      "تقليل عدد الأعضاء",
+      "زيادة المهام",
+      "منع فتح مهام أكثر من الطاقة وإبراز الاختناق",
+      "تسريع الطباعة"
+     ],
+     "answer": 2,
+     "explain": "حد WIP يجبر الفريق على إكمال ما بدأ قبل سحب مهام جديدة، فيقل التبديل ويُكشف الاختناق مبكراً.",
+     "source": "Kanban (Anderson, D.) - WIP limits"
+    },
+    {
+     "q": "ما الذى يجب أن تحتويه بطاقة المهمة؟",
+     "options": [
+      "عدد المشاهدات",
+      "الوصف والمسؤول والموعد والأولوية وقائمة التحقق والمرفقات",
+      "لون البطاقة",
+      "العنوان فقط"
+     ],
+     "answer": 1,
+     "explain": "البطاقة الواضحة تمنع السؤال المتكرر «من المسؤول ومتى»، وتُتيح متابعة التنفيذ دون اجتماعات إضافية.",
+     "source": "Microsoft Support — Create a task in Planner",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة قائمة الانتظار (Backlog)؟",
+     "options": [
+      "قائمة الإجازات",
+      "أرشيف المهام المنتهية",
+      "سلة المحذوفات",
+      "مكان تجميع المهام المقترحة وترتيبها قبل البدء"
+     ],
+     "answer": 3,
+     "explain": "الـBacklog يحفظ الأفكار والمهام غير المجدولة ويُرتّب بالأولوية، فيُسحب منه إلى العمل عند توفر الطاقة.",
+     "source": "Scrum Guide (Schwaber & Sutherland) - Product Backlog"
+    },
+    {
+     "q": "كيف تُدار أولويات المهام؟",
+     "options": [
+      "بعدد التعليقات",
+      "بمعايير واضحة (أثر، عاجل، تبعية) وتسميات متفق عليها",
+      "بترتيب الإضافة",
+      "بلون عشوائى"
+     ],
+     "answer": 1,
+     "explain": "المعايير المشتركة تمنع الجدل وتضمن أن الأعلى أثراً يُنفذ أولاً، مع مراجعة دورية.",
+     "source": "Microsoft Support — Use priority in Planner",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُتابع مهمة فوّضتها لزميل؟",
+     "options": [
+      "بمراقبته",
+      "بنسيانها",
+      "بمهمة موثقة بمسؤول وموعد ونقاط متابعة متفق عليها",
+      "بمطالبته اليومية"
+     ],
+     "answer": 2,
+     "explain": "التفويض الموثق بموعد ونقاط متابعة واضحة يحفظ المسؤولية دون إزعاج متكرر.",
+     "source": "Microsoft Support / delegation best practice",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما المقصود بالتبعية (Dependency) بين المهام؟",
+     "options": [
+      "حذف المهمة",
+      "تكرار المهمة",
+      "أن مهمة لا تبدأ إلا بعد إنجاز أخرى",
+      "تشابه المهام"
+     ],
+     "answer": 2,
+     "explain": "تحديد التبعيات يكشف المسار الحرج ويمنع تأخيراً متسلسلاً، ويُظهر ما يجب إنجازه أولاً.",
+     "source": "PMI - PMBOK Guide (dependencies)"
+    },
+    {
+     "q": "ما فائدة أتمتة اللوحة (Automation)؟",
+     "options": [
+      "استبدال الفريق",
+      "نقل البطاقات وإرسال التنبيهات وتحديث الحالات عند تحقق شرط",
+      "زيادة المهام",
+      "حذف السجل"
+     ],
+     "answer": 1,
+     "explain": "الأتمتة تقلل العمل اليدوى وتُبقي الحالة محدثة، مثل إشعار المسؤول عند إضافة مهمة أو اقتراب الموعد.",
+     "source": "Microsoft Support — Automate tasks in Planner",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الغرض من اجتماع المتابعة اليومى القصير؟",
+     "options": [
+      "توزيع الرواتب",
+      "مزامنة ما أُنجز وما هو تالٍ والعوائق",
+      "قراءة البريد",
+      "تقييم الأداء"
+     ],
+     "answer": 1,
+     "explain": "الاجتماع القصير (Stand-up) يكشف العوائق ويُنسّق العمل، ويُبقى على اللوحة لا على التقارير الطويلة.",
+     "source": "Scrum Guide - Daily Scrum"
+    },
+    {
+     "q": "كيف يُبلَّغ عن تقدم مشروع لمدير غير مشارك فى اللوحة؟",
+     "options": [
+      "برابط اللوحة فقط",
+      "بدعوته لكل اجتماع",
+      "بالبريد اليومى",
+      "بتقرير موجز: المنجز والتالى والعوائق والمواعيد"
+     ],
+     "answer": 3,
+     "explain": "التقرير الموجز يعطى صورة سريعة قابلة للقرار، ويُرفق برابط اللوحة لمن يريد التفاصيل.",
+     "source": "PMI - status reporting practice"
+    },
+    {
+     "q": "ماذا يُفعل بالمهام المنتهية على اللوحة؟",
+     "options": [
+      "تُترك مكانها",
+      "تُنقل للأرشيف أو عمود المنتهى مع الاحتفاظ بالسجل",
+      "تُلوّن",
+      "تُحذف فوراً"
+     ],
+     "answer": 1,
+     "explain": "الأرشفة تحفظ السجل وتقلل ازدحام اللوحة، وتُتيح الرجوع إلى ما تم إنجازه ومتى.",
+     "source": "Microsoft Support — Archive a plan in Planner",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "متى تُستخدم لوحة شخصية بدل لوحة الفريق؟",
+     "options": [
+      "للاجتماعات",
+      "لمهامك الفردية وتنظيم أولوياتك دون إشراك الفريق",
+      "للميزانية",
+      "لكل الأعمال"
+     ],
+     "answer": 1,
+     "explain": "اللوحة الشخصية تنظم عمل الفرد، أما لوحة الفريق فتحتاج شفافية وتحديثاً مشتركاً للأعمال المشتركة.",
+     "source": "Microsoft Support — Create a personal plan in Planner",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة قوالب المشاريع المتكررة؟",
+     "options": [
+      "تقليل الأعضاء",
+      "إنشاء المهام والمراحل الجاهزة لمشروع متكرر دون إعادة إدخال",
+      "تسريع الطباعة",
+      "إلغاء المتابعة"
+     ],
+     "answer": 1,
+     "explain": "القالب يوحّد الخطوات ويضمن عدم نسيان مرحلة، ويُخصَّص لكل مشروع جديد بتواريخه ومسؤوليه.",
+     "source": "Microsoft Support — Create a plan from a template",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يُختار أداة إدارة المهام المناسبة؟",
+     "options": [
+      "بسعرها الأعلى",
+      "بحسب حجم الفريق ونوع العمل والتكامل مع الأدوات المستخدمة وسهولة الاستخدام",
+      "بلون الواجهة",
+      "بشهرتها فقط"
+     ],
+     "answer": 1,
+     "explain": "الأداة تنجح إذا ناسبت طريقة العمل وتكاملت مع البريد والملفات، وإلا أصبحت عبئاً يُهمَل.",
+     "source": "Microsoft Support / project management tool selection",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما مؤشر صحة تنفيذ المهام؟",
+     "options": [
+      "نسبة المهام فى موعدها والمتأخرة والمنجزة أسبوعياً",
+      "عدد البطاقات",
+      "حجم الملف",
+      "عدد الأعضاء"
+     ],
+     "answer": 0,
+     "explain": "متابعة الالتزام بالمواعيد والمتأخرات والإنجاز تكشف الاختناق وتسمح بتصحيح مبكر قبل تراكم العمل.",
+     "source": "PMI / Kanban metrics (throughput, cycle time)"
+    }
+   ]
   }
  ]
 }

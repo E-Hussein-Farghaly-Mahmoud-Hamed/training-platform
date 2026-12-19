@@ -2421,6 +2421,936 @@
      "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
     }
    ]
+  },
+  {
+   "id": "aptitude-14",
+   "title": "الكسور والأعداد العشرية والنسب",
+   "questions": [
+    {
+     "q": "ما الكسر المبسط المكافئ للعدد 0.75؟",
+     "options": [
+      "3/4",
+      "3/5",
+      "7/5",
+      "4/3"
+     ],
+     "answer": 0,
+     "explain": "0.75 = 75/100 = 3/4 بعد القسمة على 25 (Fraction–Decimal Equivalence).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "ما القيمة العشرية للكسر 2/5؟",
+     "options": [
+      "0.45",
+      "0.4",
+      "0.25",
+      "0.5"
+     ],
+     "answer": 1,
+     "explain": "2 ÷ 5 = 0.4 (Decimal Conversion).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "ما نسبة 3/8 بالمئة؟",
+     "options": [
+      "35%",
+      "40%",
+      "37.5%",
+      "30%"
+     ],
+     "answer": 2,
+     "explain": "3 ÷ 8 = 0.375 = 37.5% (Fraction to Percentage).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "ما ناتج 1/2 + 1/3؟",
+     "options": [
+      "2/6",
+      "2/5",
+      "3/5",
+      "5/6"
+     ],
+     "answer": 3,
+     "explain": "بتوحيد المقامات: 3/6 + 2/6 = 5/6 (Adding Fractions).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "ما ناتج 3/4 × 2/3؟",
+     "options": [
+      "1/2",
+      "6/7",
+      "2/3",
+      "5/7"
+     ],
+     "answer": 0,
+     "explain": "3/4 × 2/3 = 6/12 = 1/2 (Multiplying Fractions).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما ناتج 5/8 ÷ 1/4؟",
+     "options": [
+      "5/2",
+      "2.5",
+      "1.25",
+      "5/32"
+     ],
+     "answer": 1,
+     "explain": "القسمة بضرب فى المقلوب: 5/8 × 4/1 = 20/8 = 2.5 (Dividing Fractions).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما الكسر المبسط المكافئ للعدد 0.125؟",
+     "options": [
+      "1/16",
+      "1/5",
+      "1/8",
+      "1/4"
+     ],
+     "answer": 2,
+     "explain": "0.125 = 125/1000 = 1/8 (Terminating Decimal).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "أى القيم التالية هى الأكبر؟",
+     "options": [
+      "0.6",
+      "3/5",
+      "0.55",
+      "5/8"
+     ],
+     "answer": 3,
+     "explain": "5/8 = 0.625، وهى أكبر من 0.6 و0.55 (Comparing Fractions and Decimals).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما ناتج 1.5 + 2.25؟",
+     "options": [
+      "3.75",
+      "3.5",
+      "4.25",
+      "3.85"
+     ],
+     "answer": 0,
+     "explain": "1.50 + 2.25 = 3.75 (Decimal Addition).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "أى كسر يساوى 40%؟",
+     "options": [
+      "4/5",
+      "2/5",
+      "3/5",
+      "1/4"
+     ],
+     "answer": 1,
+     "explain": "40% = 40/100 = 2/5 (Percentage to Fraction).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "ما الكسر المبسط المكافئ للعدد 0.05؟",
+     "options": [
+      "1/50",
+      "5/10",
+      "1/20",
+      "1/5"
+     ],
+     "answer": 2,
+     "explain": "0.05 = 5/100 = 1/20 (Simplifying Decimals).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "ما ناتج 7/10 + 0.25؟",
+     "options": [
+      "1.05",
+      "0.85",
+      "0.75",
+      "0.95"
+     ],
+     "answer": 3,
+     "explain": "7/10 = 0.7، و0.7 + 0.25 = 0.95 (Mixing Fractions and Decimals).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى كسر يقارب 0.333؟",
+     "options": [
+      "1/3",
+      "2/5",
+      "1/4",
+      "3/10"
+     ],
+     "answer": 0,
+     "explain": "1/3 = 0.333... وهو كسر دورى لا ينتهى (Repeating Decimal).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "ما قيمة 15% من 80؟",
+     "options": [
+      "10",
+      "12",
+      "15",
+      "16"
+     ],
+     "answer": 1,
+     "explain": "0.15 × 80 = 12 (Percentage of a Number).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    },
+    {
+     "q": "ما أبسط صورة للكسر 18/24؟",
+     "options": [
+      "9/12",
+      "2/3",
+      "3/4",
+      "6/8"
+     ],
+     "answer": 2,
+     "explain": "القاسم المشترك الأكبر 6، فالناتج 3/4 (Simplifying Fractions).",
+     "source": "Khan Academy — Fractions, decimals and percentages · khanacademy.org/math/arithmetic"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-15",
+   "title": "الترميز وفك الشفرات",
+   "questions": [
+    {
+     "q": "إذا كان A = 1 وB = 2 وC = 3، فما قيمة الحرف D؟",
+     "options": [
+      "6",
+      "3",
+      "5",
+      "4"
+     ],
+     "answer": 3,
+     "explain": "الترتيب الأبجدى: D هى الحرف الرابع (Letter Position).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى ترميز يُستبدل كل حرف بالحرف التالى له، كيف تُكتب كلمة CAT؟",
+     "options": [
+      "DBU",
+      "DAT",
+      "CBU",
+      "BZS"
+     ],
+     "answer": 0,
+     "explain": "C→D وA→B وT→U، فتصبح DBU (Letter Shifting).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان كل حرف يُرمز له بموضعه (C=3، A=1، B=2)، فما مجموع رموز كلمة CAB؟",
+     "options": [
+      "4",
+      "6",
+      "7",
+      "5"
+     ],
+     "answer": 1,
+     "explain": "3 + 1 + 2 = 6 (Letter Value Sum).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كانت كلمة BOOK مكتوبة بالعكس، فما الناتج؟",
+     "options": [
+      "BOOK",
+      "KOBO",
+      "KOOB",
+      "BOKO"
+     ],
+     "answer": 2,
+     "explain": "عكس الحروف يقلب الترتيب: BOOK ← KOOB (Reversal).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا حُذفت الحروف المتحركة (A, E, I, O, U) من كلمة HOUSE، فما يتبقى؟",
+     "options": [
+      "HS E",
+      "HUS",
+      "OSE",
+      "HS"
+     ],
+     "answer": 3,
+     "explain": "HOUSE حروفها H-O-U-S-E، وبعد حذف O وU وE يتبقى HS (Vowel Removal).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان كل حرف يُستبدل بالحرف الذى يسبقه فى الأبجدية، فما ناتج كلمة DOG؟",
+     "options": [
+      "CNF",
+      "EPH",
+      "DPH",
+      "CPF"
+     ],
+     "answer": 0,
+     "explain": "D←C وO←N وG←F، فتصبح الكلمة CNF (Backward Letter Shifting).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى الكلمات التالية تُقرأ بالشكل نفسه من الاتجاهين (Palindrome)؟",
+     "options": [
+      "RIVER",
+      "MADAM",
+      "PLANE",
+      "HOUSE"
+     ],
+     "answer": 1,
+     "explain": "MADAM تُقرأ من اليمين كقراءتها من اليسار (Palindrome).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان A = 26 وB = 25 وC = 24 (ترتيب عكسى)، فما قيمة E؟",
+     "options": [
+      "21",
+      "24",
+      "22",
+      "23"
+     ],
+     "answer": 2,
+     "explain": "الترتيب العكسى: E هى الحرف الخامس من البداية، فقيمتها 26 − 4 = 22 (Reverse Alphabet Coding).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "الرمز 3-15-4 يمثل كلمة، علماً بأن C=3 وO=15 وD=4. ما الكلمة؟",
+     "options": [
+      "DOC",
+      "COB",
+      "DOD",
+      "COD"
+     ],
+     "answer": 3,
+     "explain": "بمطابقة الأرقام بالحروف نحصل على C-O-D (Decoding).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان رقم كل حرف يساوى موضعه مضروبًا فى 2، فما قيمة C؟",
+     "options": [
+      "6",
+      "4",
+      "5",
+      "8"
+     ],
+     "answer": 0,
+     "explain": "C موضعها 3، و3 × 2 = 6 (Coded Values).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كم عدد حروف كلمة PROGRAM؟",
+     "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+     ],
+     "answer": 1,
+     "explain": "P-R-O-G-R-A-M = 7 حروف (Counting Letters).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "بالترتيب الأبجدي، أى الكلمات تأتى أولًا؟",
+     "options": [
+      "APRICOT",
+      "AVOCADO",
+      "APPLE",
+      "BANANA"
+     ],
+     "answer": 2,
+     "explain": "APPLE تسبق APRICOT لأن P تسبق R فى الحرف الثالث (Alphabetical Order).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كانت كلمة ABCD قد كُتبت بتبادل كل حرفين معًا فأصبحت BADC، فما أصل الكلمة DCBA؟",
+     "options": [
+      "CDBA",
+      "DCAB",
+      "BCDA",
+      "ABCD"
+     ],
+     "answer": 3,
+     "explain": "التبادل عملية عكسية لنفسها، فبتطبيقها مرة أخرى على DCBA نحصل على ABCD (Pair Swapping).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان كل حرف يُرمز له بموضعه من نهاية الأبجدية (A=26)، فما قيمة B؟",
+     "options": [
+      "25",
+      "24",
+      "26",
+      "23"
+     ],
+     "answer": 0,
+     "explain": "B هى الحرف الثانى، فقيمتها 26 − 1 = 25 (Reverse Position).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كلمة مكونة من 5 حروف، أولها وآخرها متطابقان، ما مثال صحيح عليها؟",
+     "options": [
+      "STORM",
+      "LEVEL",
+      "HOUSE",
+      "PLANT"
+     ],
+     "answer": 1,
+     "explain": "LEVEL تبدأ وتنتهى بحرف L وهى متناظرة (Pattern Match).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-16",
+   "title": "التصنيف والعلاقات اللفظية",
+   "questions": [
+    {
+     "q": "أى الكلمات لا تنتمى إلى المجموعة: قلم، مسطرة، كتاب، تفاحة؟",
+     "options": [
+      "مسطرة",
+      "قلم",
+      "تفاحة",
+      "كتاب"
+     ],
+     "answer": 2,
+     "explain": "التفاحة فاكهة، أما الباقى فأدوات مكتبية وقرطاسية (Odd One Out).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "طبيب : مستشفى :: مدرس : ؟",
+     "options": [
+      "طالب",
+      "سبورة",
+      "كتاب",
+      "مدرسة"
+     ],
+     "answer": 3,
+     "explain": "العلاقة بين المهنة ومكان العمل: الطبيب فى المستشفى والمدرس فى المدرسة (Analogy: Place of Work).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "سمكة : ماء :: طائر : ؟",
+     "options": [
+      "هواء",
+      "عش",
+      "طعام",
+      "شجرة"
+     ],
+     "answer": 0,
+     "explain": "العلاقة بين الكائن وبيئته الأساسية (Analogy: Habitat).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى الأشكال لا ينتمى: مربع، مثلث، دائرة، مكعب؟",
+     "options": [
+      "دائرة",
+      "مكعب",
+      "مثلث",
+      "مربع"
+     ],
+     "answer": 1,
+     "explain": "المكعب مجسم ثلاثى الأبعاد والباقى أشكال مستوية (2D vs 3D).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كتاب : قراءة :: أغنية : ؟",
+     "options": [
+      "طباعة",
+      "بيع",
+      "سماع",
+      "كتابة"
+     ],
+     "answer": 2,
+     "explain": "العلاقة بين الشىء وطريقة استخدامه (Analogy: Function).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى الوحدات لا تنتمى: متر، كيلومتر، سنتيمتر، كيلوجرام؟",
+     "options": [
+      "سنتيمتر",
+      "متر",
+      "كيلومتر",
+      "كيلوجرام"
+     ],
+     "answer": 3,
+     "explain": "الكيلوجرام وحدة كتلة، والباقى وحدات طول (Units Classification).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "عطش : ماء :: جوع : ؟",
+     "options": [
+      "طعام",
+      "ماء",
+      "هواء",
+      "نوم"
+     ],
+     "answer": 0,
+     "explain": "العلاقة بين الحاجة وما يشبعها (Analogy: Need and Satisfaction).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى المدن لا تنتمى: القاهرة، الإسكندرية، أسوان، الرياض؟",
+     "options": [
+      "القاهرة",
+      "الرياض",
+      "أسوان",
+      "الإسكندرية"
+     ],
+     "answer": 1,
+     "explain": "الرياض فى السعودية والباقى مدن مصرية (Geographic Grouping).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "قفل : مفتاح :: مشكلة : ؟",
+     "options": [
+      "خطأ",
+      "نتيجة",
+      "حل",
+      "سبب"
+     ],
+     "answer": 2,
+     "explain": "العلاقة بين الشىء وما يفتحه أو يحلّه (Analogy: Solution).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى الكائنات لا تنتمى: نحلة، نملة، فراشة، عصفور؟",
+     "options": [
+      "نملة",
+      "نحلة",
+      "فراشة",
+      "عصفور"
+     ],
+     "answer": 3,
+     "explain": "العصفور فقارى، والباقى حشرات (Biological Classification).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "شمس : نهار :: قمر : ؟",
+     "options": [
+      "ليل",
+      "نجم",
+      "سماء",
+      "ظلام دائم"
+     ],
+     "answer": 0,
+     "explain": "العلاقة بين الجرم والوقت المرتبط به عادة (Analogy: Association).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى الأعضاء لا ينتمى: عين، أذن، أنف، قلب؟",
+     "options": [
+      "عين",
+      "قلب",
+      "أذن",
+      "أنف"
+     ],
+     "answer": 1,
+     "explain": "القلب عضو داخلى وليس عضو حس، والباقى أعضاء حسية (Sensory Organs).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "طالب : امتحان :: موظف : ؟",
+     "options": [
+      "إجازة",
+      "راتب",
+      "تقييم أداء",
+      "مكتب"
+     ],
+     "answer": 2,
+     "explain": "العلاقة بين الشخص وأداة قياس أدائه (Analogy: Evaluation).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى المركبات لا تنتمى: سيارة، قطار، طائرة، دراجة؟",
+     "options": [
+      "طائرة",
+      "سيارة",
+      "قطار",
+      "دراجة"
+     ],
+     "answer": 3,
+     "explain": "الدراجة تعمل بالجهد العضلى والباقى بمحرك (Means of Transport).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "قلم : كتابة :: فرشاة : ؟",
+     "options": [
+      "طلاء أو رسم",
+      "حمل",
+      "قياس",
+      "قراءة"
+     ],
+     "answer": 0,
+     "explain": "العلاقة بين الأداة واستخدامها (Analogy: Tool and Use).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-17",
+   "title": "الوقت والتقويم",
+   "questions": [
+    {
+     "q": "إذا كان 1 يناير يوم الأحد، فما يوم 8 يناير؟",
+     "options": [
+      "الثلاثاء",
+      "الأحد",
+      "السبت",
+      "الاثنين"
+     ],
+     "answer": 1,
+     "explain": "8 يناير = 7 أيام بعد 1 يناير، أى أسبوع كامل، فيكون الأحد (Day Arithmetic).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كم يومًا فى السنة الكبيسة؟",
+     "options": [
+      "364",
+      "367",
+      "366",
+      "365"
+     ],
+     "answer": 2,
+     "explain": "السنة الكبيسة 366 يومًا لوجود 29 فبراير (Leap Year).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان اليوم الثلاثاء، فما اليوم بعد 21 يومًا؟",
+     "options": [
+      "الخميس",
+      "الجمعة",
+      "الأربعاء",
+      "الثلاثاء"
+     ],
+     "answer": 3,
+     "explain": "21 يومًا = 3 أسابيع كاملة، فيعود اليوم نفسه (Modular Weeks).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كم ساعة فى أسبوعين؟",
+     "options": [
+      "336 ساعة",
+      "168 ساعة",
+      "240 ساعة",
+      "360 ساعة"
+     ],
+     "answer": 0,
+     "explain": "14 يومًا × 24 ساعة = 336 ساعة (Time Conversion).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كانت الساعة 3:45، فكم دقيقة تبقى حتى 5:00؟",
+     "options": [
+      "85 دقيقة",
+      "75 دقيقة",
+      "60 دقيقة",
+      "70 دقيقة"
+     ],
+     "answer": 1,
+     "explain": "من 3:45 إلى 4:00 = 15 دقيقة، ومن 4:00 إلى 5:00 = 60، فالإجمالى 75 (Elapsed Time).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كم دقيقة من 8:20 إلى 9:05؟",
+     "options": [
+      "55 دقيقة",
+      "40 دقيقة",
+      "45 دقيقة",
+      "35 دقيقة"
+     ],
+     "answer": 2,
+     "explain": "من 8:20 إلى 9:00 = 40 دقيقة، ثم 5 دقائق = 45 (Time Difference).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا بدأ شهر من 30 يومًا يوم الجمعة، فما يوم آخر يوم فيه؟",
+     "options": [
+      "الاثنين",
+      "الأحد",
+      "الجمعة",
+      "السبت"
+     ],
+     "answer": 3,
+     "explain": "آخر يوم هو اليوم 30، أى بعد 29 يومًا من البداية؛ 29 ÷ 7 = 4 والباقى 1، فيكون السبت (Calendar Arithmetic).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كم عدد أشهر السنة الميلادية؟",
+     "options": [
+      "12",
+      "10",
+      "13",
+      "11"
+     ],
+     "answer": 0,
+     "explain": "السنة الميلادية 12 شهرًا (Gregorian Calendar).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "انطلقت رحلة 7:30 صباحًا ووصلت 10:15 صباحًا. ما مدة الرحلة؟",
+     "options": [
+      "ساعتان و15 دقيقة",
+      "ساعتان و45 دقيقة",
+      "3 ساعات",
+      "ساعتان و30 دقيقة"
+     ],
+     "answer": 1,
+     "explain": "من 7:30 إلى 10:15 = ساعتان و45 دقيقة (Flight Time).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كم دقيقة فى اليوم الكامل؟",
+     "options": [
+      "1200 دقيقة",
+      "720 دقيقة",
+      "1440 دقيقة",
+      "1680 دقيقة"
+     ],
+     "answer": 2,
+     "explain": "24 ساعة × 60 دقيقة = 1440 دقيقة (Day Duration).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى سنة كبيسة، ما اليوم التالى لـ 28 فبراير؟",
+     "options": [
+      "1 مارس",
+      "27 فبراير",
+      "2 مارس",
+      "29 فبراير"
+     ],
+     "answer": 3,
+     "explain": "السنة الكبيسة تضم 29 فبراير، فهو اليوم التالى مباشرة (Leap Day).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما فرق التوقيت بين القاهرة (UTC+2) ولندن (UTC+0)؟",
+     "options": [
+      "ساعتان",
+      "3 ساعات",
+      "ساعة واحدة",
+      "لا فرق"
+     ],
+     "answer": 0,
+     "explain": "فرق المنطقتين ساعتان، فالقاهرة تسبق لندن بساعتين (Time Zones).",
+     "source": "IANA Time Zone Database · iana.org/time-zones"
+    },
+    {
+     "q": "إذا كان الاجتماع 14:00 بتوقيت القاهرة (UTC+2) فما الساعة فى نيويورك (UTC−5)؟",
+     "options": [
+      "5:00 مساءً",
+      "7:00 صباحًا",
+      "9:00 صباحًا",
+      "11:00 صباحًا"
+     ],
+     "answer": 1,
+     "explain": "فرق التوقيت 7 ساعات، فالساعة = 14:00 − 7 = 7:00 صباحًا (Time Zone Conversion).",
+     "source": "IANA Time Zone Database · iana.org/time-zones"
+    },
+    {
+     "q": "كم مرة يتقابل عقربا الساعة (الساعات والدقائق) خلال 12 ساعة؟",
+     "options": [
+      "12 مرة",
+      "13 مرة",
+      "11 مرة",
+      "10 مرات"
+     ],
+     "answer": 2,
+     "explain": "يتقابل العقربان 11 مرة فى كل 12 ساعة لأن سرعة عقرب الدقائق تفوق عقرب الساعات 11 مرة نسبيًا (Clock Hands).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا بدأ العمل 9:00 وانتهى 17:00 مع ساعة راحة، فكم ساعة عمل فعلية؟",
+     "options": [
+      "9 ساعات",
+      "8 ساعات",
+      "6 ساعات",
+      "7 ساعات"
+     ],
+     "answer": 3,
+     "explain": "8 ساعات إجمالًا − ساعة راحة = 7 ساعات عمل (Working Hours).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-18",
+   "title": "القياس والوحدات والتحويل",
+   "questions": [
+    {
+     "q": "كم مترًا فى الكيلومتر الواحد؟",
+     "options": [
+      "1000 متر",
+      "500 متر",
+      "100 متر",
+      "10000 متر"
+     ],
+     "answer": 0,
+     "explain": "الكيلو يعنى 1000، فالكيلومتر = 1000 متر (Metric Prefixes).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم جرامًا فى 2.5 كيلوجرام؟",
+     "options": [
+      "25000 جرام",
+      "2500 جرام",
+      "250 جرامًا",
+      "1000 جرام"
+     ],
+     "answer": 1,
+     "explain": "1 كجم = 1000 جم، فـ 2.5 × 1000 = 2500 جرام (Mass Conversion).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم مليلترًا فى اللتر الواحد؟",
+     "options": [
+      "500 مل",
+      "10000 مل",
+      "1000 مل",
+      "100 مل"
+     ],
+     "answer": 2,
+     "explain": "اللتر = 1000 مليلتر (Volume Conversion).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم سنتيمترًا مربعًا فى المتر المربع؟",
+     "options": [
+      "1000",
+      "100",
+      "100000",
+      "10000"
+     ],
+     "answer": 3,
+     "explain": "1 م = 100 سم، فالمتر المربع = 100 × 100 = 10000 سم² (Area Conversion).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم دقيقة فى 3 ساعات؟",
+     "options": [
+      "180 دقيقة",
+      "120 دقيقة",
+      "200 دقيقة",
+      "150 دقيقة"
+     ],
+     "answer": 0,
+     "explain": "3 × 60 = 180 دقيقة (Time Units).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم لترًا فى 500 مليلتر؟",
+     "options": [
+      "0.05 لتر",
+      "0.5 لتر",
+      "5 لترات",
+      "50 لترًا"
+     ],
+     "answer": 1,
+     "explain": "500 ÷ 1000 = 0.5 لتر (Unit Conversion).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم كيلوجرامًا فى الطن المترى؟",
+     "options": [
+      "100 كجم",
+      "10000 كجم",
+      "1000 كجم",
+      "500 كجم"
+     ],
+     "answer": 2,
+     "explain": "الطن المترى = 1000 كيلوجرام (Metric Ton).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "ما قيمة 0 درجة مئوية بالفهرنهايت؟",
+     "options": [
+      "64°F",
+      "100°F",
+      "0°F",
+      "32°F"
+     ],
+     "answer": 3,
+     "explain": "التحويل: F = C × 9/5 + 32، وعند C = 0 يكون F = 32 (Temperature Conversion).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "ما قيمة 100 درجة فهرنهايت بالسيلزيوس تقريبًا؟",
+     "options": [
+      "37.8°C",
+      "27.8°C",
+      "42°C",
+      "32°C"
+     ],
+     "answer": 0,
+     "explain": "C = (F − 32) × 5/9 = (100 − 32) × 5/9 ≈ 37.8 (Temperature Conversion).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم مترًا مربعًا فى الهكتار؟",
+     "options": [
+      "100 م²",
+      "10000 م²",
+      "100000 م²",
+      "1000 م²"
+     ],
+     "answer": 1,
+     "explain": "الهكتار = 10000 متر مربع (Hectare).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم كيلومترًا فى 1500 متر؟",
+     "options": [
+      "150 كم",
+      "15 كم",
+      "1.5 كم",
+      "0.15 كم"
+     ],
+     "answer": 2,
+     "explain": "1500 ÷ 1000 = 1.5 كم (Length Conversion).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم سنتيمترًا فى البوصة الواحدة تقريبًا؟",
+     "options": [
+      "4.54 سم",
+      "1.54 سم",
+      "3.54 سم",
+      "2.54 سم"
+     ],
+     "answer": 3,
+     "explain": "البوصة تساوى 2.54 سنتيمتر بالتعريف الدولى (Inch Definition).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم كيلوجرامًا فى 250 جرامًا؟",
+     "options": [
+      "0.25 كجم",
+      "0.025 كجم",
+      "25 كجم",
+      "2.5 كجم"
+     ],
+     "answer": 0,
+     "explain": "250 ÷ 1000 = 0.25 كجم (Mass Conversion).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "ما ناتج 2 لتر + 750 مليلتر باللتر؟",
+     "options": [
+      "2.25 لتر",
+      "2.75 لتر",
+      "3 لترات",
+      "2.5 لتر"
+     ],
+     "answer": 1,
+     "explain": "750 مل = 0.75 لتر، والمجموع 2.75 لتر (Adding Volumes).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    },
+    {
+     "q": "كم سنتيمترًا فى المتر الواحد؟",
+     "options": [
+      "10 سم",
+      "10000 سم",
+      "100 سم",
+      "1000 سم"
+     ],
+     "answer": 2,
+     "explain": "المتر = 100 سنتيمتر (Centimetre).",
+     "source": "National Physical Laboratory — SI units and conversion factors · npl.co.uk"
+    }
+   ]
   }
  ],
  "desc": "منطق وكمي واستدلال لفظي لاختبارات التوظيف.",

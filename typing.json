@@ -2421,6 +2421,936 @@
      "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
     }
    ]
+  },
+  {
+   "id": "typing-14",
+   "title": "إدارة الملفات والمجلدات",
+   "questions": [
+    {
+     "q": "ماذا يعنى امتداد الملف .pdf؟",
+     "options": [
+      "مستند ثابت التنسيق يُعرض كما صُمم",
+      "جدول بيانات",
+      "ملف نصى بسيط",
+      "ملف مضغوط"
+     ],
+     "answer": 0,
+     "explain": "PDF يحفظ التنسيق والخطوط بشكل ثابت على مختلف الأجهزة (Portable Document Format).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ماذا يعنى امتداد .xlsx؟",
+     "options": [
+      "مستند نصى",
+      "مصنف جداول بيانات",
+      "ملف صوتى",
+      "صورة"
+     ],
+     "answer": 1,
+     "explain": "XLSX هو تنسيق مصنفات Excel (Office Open XML Spreadsheet).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما وظيفة ضغط الملفات إلى ZIP؟",
+     "options": [
+      "تشفير الملف دائمًا",
+      "حذف الملف",
+      "تقليل الحجم وجمع عدة ملفات فى ملف واحد",
+      "تحويل الملف إلى صورة"
+     ],
+     "answer": 2,
+     "explain": "الضغط يقلل الحجم ويسهّل النقل، وقد يدعم كلمة مرور لكنه ليس تشفيرًا قويًا (Compression).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما الفرق بين النسخ (Copy) والنقل (Cut)؟",
+     "options": [
+      "النسخ يحذف الأصل",
+      "النقل يترك الأصل",
+      "لا فرق بينهما",
+      "النسخ يترك الأصل والنقل يزيله من موضعه"
+     ],
+     "answer": 3,
+     "explain": "Copy يكرر الملف، وCut ينقله مع إزالته من المكان الأول (Copy vs Move).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "كيف تستعيد ملفًا حُذف بالخطأ من سلة المحذوفات؟",
+     "options": [
+      "بالنقر عليه واختيار استعادة (Restore)",
+      "بحذف ملف آخر",
+      "بتغيير اسمه",
+      "بتشغيل الجهاز من جديد"
+     ],
+     "answer": 0,
+     "explain": "الاستعادة من السلة تعيد الملف إلى موضعه الأصلى (Restore from Recycle Bin).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "لماذا يُفضَّل تنظيم الملفات فى مجلدات هرمية واضحة؟",
+     "options": [
+      "لمنع النسخ الاحتياطى",
+      "لتسهيل الوصول والبحث وتقليل التكرار",
+      "لتسريع الإنترنت",
+      "لزيادة حجم القرص"
+     ],
+     "answer": 1,
+     "explain": "التنظيم المنطقى يقلل وقت البحث ويحد من الملفات المكررة (Folder Structure).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما أفضل صيغة لتسمية ملفات مشروع بحيث تُرتَّب زمنيًا؟",
+     "options": [
+      "اسم-الملف-نهائى-جديد",
+      "ملف1",
+      "YYYY-MM-DD-اسم-الملف",
+      "نسخة أخيرة جدًا"
+     ],
+     "answer": 2,
+     "explain": "بدء الاسم بالتاريخ بصيغة ISO يضمن الترتيب الزمنى الصحيح (Naming Convention).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما وظيفة البحث عن الملفات بنمط *.csv؟",
+     "options": [
+      "إظهار الملفات المخفية",
+      "فتح ملف واحد",
+      "حذف ملفات CSV",
+      "إظهار كل ملفات CSV فى المجلد"
+     ],
+     "answer": 3,
+     "explain": "الرمز * يمثل أى اسم، فالنمط *.csv يعرض كل ملفات هذا الامتداد (Wildcard Search).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "لماذا تُعد الأسماء الطويلة جدًا للملفات مشكلة؟",
+     "options": [
+      "قد تتجاوز حدود المسار فى بعض الأنظمة فتتعذر القراءة أو النسخ",
+      "لأنها تمنع الطباعة",
+      "لأنها تُبطئ الإنترنت",
+      "لأنها تغيّر الامتداد"
+     ],
+     "answer": 0,
+     "explain": "حدود طول المسار تختلف بين الأنظمة، والمسارات الطويلة جدًا قد تفشل فى النسخ (Path Length Limit).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما الفرق بين المزامنة السحابية والنسخ الاحتياطى؟",
+     "options": [
+      "النسخ الاحتياطى يحذف الملفات",
+      "المزامنة تنشر التغيير والحذف أيضًا، والنسخ الاحتياطى يحفظ نسخة مستقلة",
+      "المزامنة تحفظ نسخًا مؤرخة دائمًا",
+      "لا فرق بينهما"
+     ],
+     "answer": 1,
+     "explain": "المزامنة تعكس الحالة الحالية وقد تنشر الحذف أو الفساد، أما النسخة الاحتياطية فتحفظ حالة سابقة مستقلة (Sync vs Backup).",
+     "source": "Microsoft Support — OneDrive and version history · support.microsoft.com"
+    },
+    {
+     "q": "ما وظيفة «الوصول دون اتصال» (Offline Access) فى خدمات التخزين السحابى؟",
+     "options": [
+      "حذف الملفات من السحابة",
+      "منع المزامنة نهائيًا",
+      "إتاحة الملفات على الجهاز عند انقطاع الإنترنت",
+      "تشفير الملفات"
+     ],
+     "answer": 2,
+     "explain": "الوصول دون اتصال يحفظ نسخة محلية تسمح بالعمل ثم المزامنة لاحقًا (Offline Files).",
+     "source": "Microsoft Support — OneDrive and version history · support.microsoft.com"
+    },
+    {
+     "q": "كيف تُظهر الملفات المخفية فى مستكشف ملفات ويندوز؟",
+     "options": [
+      "بتغيير الامتداد",
+      "بحذف مجلد النظام",
+      "بإعادة تشغيل الجهاز",
+      "من تبويب العرض بتفعيل خيار العناصر المخفية"
+     ],
+     "answer": 3,
+     "explain": "إظهار العناصر المخفية يكشف ملفات الإعدادات والملفات المحمية (Hidden Files).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما وظيفة سلة المحذوفات (Recycle Bin)؟",
+     "options": [
+      "الاحتفاظ بالملفات المحذوفة مؤقتًا لإمكانية الاستعادة",
+      "نسخ الملفات",
+      "ضغط الملفات",
+      "حذف الملفات نهائيًا"
+     ],
+     "answer": 0,
+     "explain": "السلة تحفظ الملفات المحذوفة حتى تُفرَّغ أو تُحذف نهائيًا (Shift+Delete يتجاوزها).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما أفضل ممارسة عند إرسال ملف لجهة أخرى؟",
+     "options": [
+      "إرسال ملف مضغوط دائمًا",
+      "إرسال الصيغة الأنسب للاستخدام مع اسم واضح",
+      "إرسال صورة منه فقط",
+      "إرسال نسخة قابلة للتعديل دائمًا"
+     ],
+     "answer": 1,
+     "explain": "اختيار الصيغة (PDF للعرض، DOCX للتعديل) والاسم الواضح يقلل الاحتكاك مع المستلم (File Delivery).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "كيف تعرف حجم المساحة المستهلكة فى القرص؟",
+     "options": [
+      "من مدير المهام فقط",
+      "من سلة المحذوفات",
+      "من خصائص القرص أو إعدادات التخزين",
+      "من المتصفح"
+     ],
+     "answer": 2,
+     "explain": "خصائص القرص وإعدادات التخزين تعرض المساحة المتاحة والمستخدمة وأنواع الملفات (Disk Usage).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    }
+   ]
+  },
+  {
+   "id": "typing-15",
+   "title": "النسخ الاحتياطى والاستعادة",
+   "questions": [
+    {
+     "q": "ما أهم مبدأ فى النسخ الاحتياطى؟",
+     "options": [
+      "النسخ مرة واحدة عند الشراء",
+      "الاعتماد على المزامنة فقط",
+      "نسخ الملفات على القرص نفسه",
+      "وجود نسخة مستقلة عن الأصل يمكن استعادتها"
+     ],
+     "answer": 3,
+     "explain": "النسخة يجب أن تكون مستقلة عن الأصل، وإلا فُقدت معه عند التلف أو السرقة (Backup Principle).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "لماذا يجب اختبار استعادة النسخة الاحتياطية دوريًا؟",
+     "options": [
+      "للتأكد من صلاحيتها وأنها قابلة للاستعادة فعلًا",
+      "لتسريع الجهاز",
+      "لأنها تزيد الأمان تلقائيًا",
+      "لتوفير مساحة"
+     ],
+     "answer": 0,
+     "explain": "نسخة لم تُختبر قد تكون تالفة أو ناقصة؛ الاختبار هو ما يثبت جدواها (Restore Test).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "ما قاعدة النسخ الاحتياطى 3-2-1؟",
+     "options": [
+      "نسخة واحدة مؤرخة",
+      "3 نسخ، على وسيطين مختلفين، وواحدة خارج الموقع",
+      "3 نسخ على القرص نفسه",
+      "نسختان على الإنترنت فقط"
+     ],
+     "answer": 1,
+     "explain": "تعدد النسخ والوسائط والموقع يحمى من الأعطال والحرائق والبرمجيات الخبيثة (3-2-1 Rule).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "لماذا تُعد النسخة غير المتصلة بالشبكة (Offline) مهمة ضد برامج الفدية؟",
+     "options": [
+      "لأنها توفر مساحة",
+      "لأنها أسرع",
+      "لأنها لا تُشفَّر مع بقية الملفات عند الهجوم",
+      "لأنها تعمل دون كهرباء"
+     ],
+     "answer": 2,
+     "explain": "برامج الفدية تشفّر ما تصل إليه؛ النسخة المنفصلة تبقى سليمة للاستعادة (Ransomware Protection).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما المقصود بسجل الإصدارات (Versioning) فى النسخ الاحتياطى؟",
+     "options": [
+      "حذف النسخ القديمة تلقائيًا",
+      "ضغط النسخ",
+      "تشفير النسخ",
+      "الاحتفاظ بعدة حالات مؤرخة للملف لاستعادة أى منها"
+     ],
+     "answer": 3,
+     "explain": "الإصدارات تتيح الرجوع لحالة سابقة، وتحمى من الفساد الصامت (Versioned Backups).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "ما الفرق بين صورة النظام (System Image) والنسخ الاحتياطى للملفات؟",
+     "options": [
+      "صورة النظام تشمل نظام التشغيل والبرامج والإعدادات كاملة",
+      "لا فرق بينهما",
+      "النسخ الاحتياطى يشمل النظام فقط",
+      "صورة النظام للملفات فقط"
+     ],
+     "answer": 0,
+     "explain": "صورة النظام تتيح استعادة الجهاز بحالته الكاملة، والنسخ الملفى يعيد البيانات فقط (System Image vs File Backup).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "ما الملفات التى يجب أن تكون ضمن النسخ الاحتياطى فى العمل المكتبى؟",
+     "options": [
+      "ملفات النظام المؤقتة فقط",
+      "ملفات العمل والبيانات والإعدادات المهمة",
+      "البرامج القابلة لإعادة التثبيت فقط",
+      "سجل التصفح"
+     ],
+     "answer": 1,
+     "explain": "الأولوية للبيانات التى لا يمكن إعادة إنتاجها: المستندات والجداول والإعدادات (Backup Scope).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "لماذا يُشفَّر القرص الخارجى الذى يحمل النسخ الاحتياطية؟",
+     "options": [
+      "لأنه يمنع الاستعادة",
+      "لأنه يصبح أسرع",
+      "لأنه عرضة للفقد أو السرقة فيجب حماية محتواه",
+      "لأنه يزيد السعة"
+     ],
+     "answer": 2,
+     "explain": "التشفير يحمى البيانات إذا فُقد الوسيط أو سُرق (Encrypted Backup Media).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما المقصود بفترة الاحتفاظ بالنسخ (Retention)؟",
+     "options": [
+      "سرعة الاستعادة",
+      "عمر القرص",
+      "مدة النسخ نفسه",
+      "المدة التى تُحفظ فيها النسخ قبل الاستبدال أو الحذف"
+     ],
+     "answer": 3,
+     "explain": "سياسة الاحتفاظ تحدد كم نسخة وكم مدة تُبقى وفق المتطلبات (Retention Policy).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "ما أفضل إجراء عند اكتشاف فقدان ملف مهم؟",
+     "options": [
+      "إيقاف العمل على الجهاز والاستعادة من أحدث نسخة سليمة",
+      "تغيير اسم المجلد",
+      "حذف بقية الملفات",
+      "إعادة تشغيل الجهاز عدة مرات"
+     ],
+     "answer": 0,
+     "explain": "الإيقاف يقلل الكتابة على القرص، والاستعادة من نسخة سليمة هى المسار الآمن (Recovery Procedure).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "ما فائدة وحدة إمداد الطاقة غير المنقطعة (UPS)؟",
+     "options": [
+      "زيادة سرعة الإنترنت",
+      "توفير طاقة مؤقتة عند انقطاع الكهرباء لإكمال العمل وإغلاق الجهاز بأمان",
+      "تبريد الجهاز",
+      "حماية من الفيروسات"
+     ],
+     "answer": 1,
+     "explain": "UPS يمنح وقتًا لإتمام الحفظ والإغلاق الآمن ويقلل تلف الملفات (Uninterruptible Power Supply).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "كيف يُقلل حفظ الملف أثناء العمل من مخاطر فقدان البيانات؟",
+     "options": [
+      "بمنع النسخ الاحتياطى",
+      "بزيادة سرعة القرص",
+      "بإنشاء نسخة محدثة يمكن الرجوع إليها بعد أى انقطاع",
+      "بمنع إغلاق الجهاز"
+     ],
+     "answer": 2,
+     "explain": "الحفظ الدورى يقلل الفاقد عند الانقطاع المفاجئ (Save Habit).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما الذى يجب توثيقه فى خطة الاستعادة؟",
+     "options": [
+      "أسماء البرامج فقط",
+      "سعر الأجهزة",
+      "عدد الموظفين",
+      "مواضع النسخ وخطوات الاستعادة والمسؤولين"
+     ],
+     "answer": 3,
+     "explain": "التوثيق يجعل الاستعادة ممكنة تحت الضغط دون الاعتماد على الذاكرة (Recovery Documentation).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "ما خطر الاعتماد على نسخة واحدة فى موقع واحد؟",
+     "options": [
+      "فقدان البيانات كاملة عند حريق أو سرقة أو عطل",
+      "زيادة التكلفة فقط",
+      "بطء الشبكة",
+      "زيادة استهلاك الكهرباء"
+     ],
+     "answer": 0,
+     "explain": "النسخة الوحيدة فى موقع واحد معرضة للفقد الكلى مع الحدث نفسه (Single Point of Failure).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    },
+    {
+     "q": "كيف تُحفظ نسخة احتياطية موثوقة للملفات أثناء العمل اليومى؟",
+     "options": [
+      "إرسال الملف لنفسك بالبريد فقط",
+      "حفظ تلقائى دورى إلى موقع مختلف مع مراجعة النتائج",
+      "نسخ الملفات يدويًا مرة شهريًا فقط",
+      "الاعتماد على الذاكرة"
+     ],
+     "answer": 1,
+     "explain": "الأتمتة مع المراجعة تضمن الانتظام وتكشف الأعطال (Automated Backup).",
+     "source": "NIST SP 800-34 — Contingency planning and backup guidance · csrc.nist.gov"
+    }
+   ]
+  },
+  {
+   "id": "typing-16",
+   "title": "العمل عن بُعد وأدوات التعاون",
+   "questions": [
+    {
+     "q": "ما ميزة التحرير المشترك للمستندات السحابية؟",
+     "options": [
+      "حذف الإصدارات",
+      "إلغاء الحاجة للإنترنت",
+      "تعديل عدة أشخاص المستند نفسه فى الوقت نفسه مع حفظ التغييرات",
+      "منع التعديل نهائيًا"
+     ],
+     "answer": 2,
+     "explain": "التحرير المتزامن يعرض التغييرات فورًا ويقلل إرسال النسخ بالبريد (Real-time Co-authoring).",
+     "source": "Microsoft Support — OneDrive and version history · support.microsoft.com"
+    },
+    {
+     "q": "ما وظيفة لوحة المهام (Kanban Board)؟",
+     "options": [
+      "جدولة الاجتماعات",
+      "تخزين الملفات",
+      "إدارة البريد",
+      "تتبّع المهام عبر مراحل مثل قيد التنفيذ ومكتملة"
+     ],
+     "answer": 3,
+     "explain": "اللوحة تُظهر حالة كل مهمة بصريًا وتكشف الاختناقات (Kanban).",
+     "source": "Atlassian — Kanban guide · atlassian.com/agile"
+    },
+    {
+     "q": "ما أفضل ممارسة فى اجتماعات الفيديو؟",
+     "options": [
+      "كتم الصوت عند عدم التحدث وتشغيله عند المشاركة",
+      "التحدث فى الوقت نفسه",
+      "إيقاف الكاميرا دائمًا",
+      "ترك الميكروفون مفتوحًا دائمًا"
+     ],
+     "answer": 0,
+     "explain": "كتم الصوت يقلل الضوضاء ويحسن جودة الاجتماع (Meeting Etiquette).",
+     "source": "Microsoft Support — OneDrive and version history · support.microsoft.com"
+    },
+    {
+     "q": "ما الخطر عند مشاركة الشاشة أثناء اجتماع؟",
+     "options": [
+      "انخفاض الصوت",
+      "ظهور إشعارات أو ملفات خاصة أمام المشاركين",
+      "تعطل الكاميرا",
+      "زيادة استهلاك الإنترنت فقط"
+     ],
+     "answer": 1,
+     "explain": "يُغلق ما لا يلزم قبل المشاركة، ويُشارَك نافذة محددة بدل الشاشة كلها (Screen Sharing Risk).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "لماذا تُستخدم الرسائل غير المتزامنة (Async) فى فرق العمل عن بُعد؟",
+     "options": [
+      "لأنها تمنع التوثيق",
+      "لأنها أسرع دائمًا",
+      "لأنها تتيح الرد فى أوقات مختلفة دون إيقاف الآخرين",
+      "لأنها تلغى الاجتماعات"
+     ],
+     "answer": 2,
+     "explain": "التواصل غير المتزامن يحترم فروق التوقيت والتركيز ويترك أثرًا مكتوبًا (Async Communication).",
+     "source": "Atlassian — Remote work guide · atlassian.com"
+    },
+    {
+     "q": "ما أفضل مكان لكتابة قرارات الاجتماع؟",
+     "options": [
+      "فى رسالة صوتية",
+      "فى ذاكرة الحاضرين",
+      "على ورقة غير محفوظة",
+      "ملف ملاحظات مشترك يمكن الرجوع إليه"
+     ],
+     "answer": 3,
+     "explain": "التوثيق المكتوب المتاح للفريق يمنع إعادة النقاش ويحفظ القرار (Meeting Notes).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "متى يكون البريد الإلكترونى أنسب من الدردشة السريعة؟",
+     "options": [
+      "عندما يحتاج الموضوع إلى تفصيل وسجل رسمى",
+      "عندما تكون الرسالة كلمة واحدة",
+      "عندما يكون الرد عاجلًا جدًا",
+      "عندما يكون الموضوع شخصيًا"
+     ],
+     "answer": 0,
+     "explain": "البريد يحفظ سجلًا منظمًا للمواضيع الرسمية، والدردشة للتواصل السريع (Channel Choice).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما فائدة ضبط جدول التوافر (Availability Calendar) فى العمل عن بُعد؟",
+     "options": [
+      "حذف المواعيد",
+      "إعلام الفريق بأوقات العمل والإجازات",
+      "إخفاء المهام",
+      "منع الاجتماعات"
+     ],
+     "answer": 1,
+     "explain": "الجدول المشترك يقلل التنسيق اليدوى ويحترم أوقات الآخرين (Availability).",
+     "source": "Microsoft Support — OneDrive and version history · support.microsoft.com"
+    },
+    {
+     "q": "ما أفضل ممارسة عند مشاركة مجلد مع فريق؟",
+     "options": [
+      "منع البحث",
+      "تسمية الملفات بأسماء شخصية",
+      "تسمية موحدة وتقسيم واضح وصلاحيات مناسبة",
+      "فتح الصلاحيات للجميع دائمًا"
+     ],
+     "answer": 2,
+     "explain": "التسمية والتقسيم والصلاحيات تجعل التعاون ممكنًا دون فوضى (Shared Folder Hygiene).",
+     "source": "Microsoft Support — OneDrive and version history · support.microsoft.com"
+    },
+    {
+     "q": "لماذا تُعد فروق التوقيت عاملًا مهمًا فى العمل عن بُعد؟",
+     "options": [
+      "لأنها تؤثر فى الأجهزة",
+      "لأنها تغيّر لغة العمل",
+      "لأنها تمنع البريد",
+      "لأنها تؤثر فى مواعيد الاجتماعات وزمن الاستجابة"
+     ],
+     "answer": 3,
+     "explain": "التنسيق عبر المناطق الزمنية يمنع الاجتماعات فى ساعات غير مناسبة (Time Zone Coordination).",
+     "source": "IANA Time Zone Database · iana.org/time-zones"
+    },
+    {
+     "q": "ما المقصود بالتنبيهات (Notifications) وكيف تُدار؟",
+     "options": [
+      "إشعارات التطبيقات، وتُضبط لتقليل المقاطعات أثناء التركيز",
+      "ملفات مؤقتة",
+      "أوامر النظام",
+      "رسائل البريد فقط"
+     ],
+     "answer": 0,
+     "explain": "ضبط التنبيهات يقلل الانقطاع ويحمى فترات التركيز (Notification Management).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما أفضل إعداد لمكتب منزلى من حيث الإضاءة؟",
+     "options": [
+      "ضوء موجّه للعين",
+      "إضاءة كافية بلا انعكاس على الشاشة",
+      "إضاءة خلفية قوية فقط",
+      "العمل فى الظلام"
+     ],
+     "answer": 1,
+     "explain": "الإضاءة المتوازنة تقلل إجهاد العين، ويُوضع المكتب عموديًا على النافذة لتجنب الانعكاس (Home Office Lighting).",
+     "source": "NIOSH — Ergonomics and musculoskeletal disorders · cdc.gov/niosh"
+    },
+    {
+     "q": "ما الخطر الأمنى عند استخدام شبكة Wi-Fi عامة للعمل؟",
+     "options": [
+      "بطء النسخ",
+      "تلف الملفات",
+      "احتمال اعتراض الاتصال أو التجسس",
+      "زيادة استهلاك البطارية فقط"
+     ],
+     "answer": 2,
+     "explain": "الشبكات العامة تحتاج حذرًا: تجنب البيانات الحساسة أو استخدم اتصالًا موثوقًا مشفرًا (Public Wi-Fi Risk).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما وظيفة «تحديث الحالة» (Status Update) الأسبوعى؟",
+     "options": [
+      "زيادة عدد الاجتماعات",
+      "طلب إجازة",
+      "تقييم الرواتب",
+      "إعلام الفريق بما أُنجز وما يعوق العمل وما هو قادم"
+     ],
+     "answer": 3,
+     "explain": "التحديث المنتظم يقلل المفاجآت ويُظهر المعوقات مبكرًا (Status Reporting).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل تصرف عند عدم وضوح المهمة المطلوبة عن بُعد؟",
+     "options": [
+      "طرح أسئلة محددة وتوثيق الفهم قبل البدء",
+      "تأجيل المهمة دون إبلاغ",
+      "طلب إعادة المهمة لشخص آخر",
+      "البدء بتخمين ثم الاعتذار"
+     ],
+     "answer": 0,
+     "explain": "توضيح المتطلبات مسبقًا أرخص من إعادة العمل (Clarification).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    }
+   ]
+  },
+  {
+   "id": "typing-17",
+   "title": "المواعيد والتسليم وأخلاقيات العمل",
+   "questions": [
+    {
+     "q": "ما أفضل ممارسة عند تحديد موعد تسليم؟",
+     "options": [
+      "تغيير الموعد بعد الاتفاق",
+      "إضافة هامش أمان للمخاطر غير المتوقعة",
+      "تحديد أقصر وقت ممكن دائمًا",
+      "الوعد دون تقدير"
+     ],
+     "answer": 1,
+     "explain": "هامش الأمان يحمى من التأخير غير المتوقع ويحافظ على الثقة (Buffer Time).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما التصرف الصحيح عند توقع تأخر التسليم؟",
+     "options": [
+      "إخفاء التأخير",
+      "الانتظار حتى الموعد ثم الاعتذار",
+      "إبلاغ صاحب العمل مبكرًا مع سبب وموعد بديل",
+      "تسليم عمل ناقص دون إبلاغ"
+     ],
+     "answer": 2,
+     "explain": "الإبلاغ المبكر يتيح إعادة التخطيط ويقلل الضرر (Early Escalation).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا يجب توثيق القرارات فى العمل؟",
+     "options": [
+      "لتقليل الاتصالات",
+      "لزيادة عدد الملفات",
+      "لأنه مطلوب شكليًا",
+      "لتوفير مرجع عند الاختلاف أو تغيّر الفريق"
+     ],
+     "answer": 3,
+     "explain": "التوثيق يحفظ سياق القرار ويمنع تكرار النقاش (Decision Record).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بتضخم النطاق (Scope Creep)؟",
+     "options": [
+      "إضافة متطلبات غير متفق عليها تدريجيًا فتتوسع المهمة",
+      "زيادة الفريق",
+      "تقليص المهمة",
+      "تغيير الموعد"
+     ],
+     "answer": 0,
+     "explain": "الإضافات الصغيرة المتكررة تُخرج العمل عن الاتفاق الأصلى وتُربك الجدول (Scope Creep).",
+     "source": "PMI — A Guide to the Project Management Body of Knowledge (PMBOK)"
+    },
+    {
+     "q": "ما أفضل تصرف عند طلب مهمة إضافية تفوق الوقت المتاح؟",
+     "options": [
+      "قبول كل شىء ثم التأخر",
+      "مناقشة الأولويات وإعادة التفاوض على المواعيد",
+      "رفض الطلب بلا نقاش",
+      "تنفيذ جزء وإخفاء الباقى"
+     ],
+     "answer": 1,
+     "explain": "الشفافية فى الأولويات تحمى جودة التسليم والعلاقة المهنية (Priority Negotiation).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بملاحظات التسليم (Handover Notes)؟",
+     "options": [
+      "سجل حضور",
+      "تقرير مالى",
+      "ملف يوضح حالة العمل والخطوات المتبقية لمن يكمل المهمة",
+      "خطاب رسمى"
+     ],
+     "answer": 2,
+     "explain": "ملاحظات التسليم تقلل وقت الانتقال وتمنع فقدان السياق (Handover).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "كيف تُحفظ سرية بيانات العملاء؟",
+     "options": [
+      "بمشاركتها مع الزملاء كافة",
+      "بحفظها على حسابات شخصية",
+      "بنشرها للتوثيق",
+      "بعدم مشاركتها خارج نطاق العمل المصرح به"
+     ],
+     "answer": 3,
+     "explain": "سرية بيانات العملاء التزام مهنى وأساس ثقة، وتُشارك بحسب الصلاحية فقط (Confidentiality).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    },
+    {
+     "q": "ما المقصود بالانتحال (Plagiarism) فى العمل الكتابى؟",
+     "options": [
+      "نسب عمل الآخرين إلى النفس دون إسناد",
+      "إعادة الصياغة مع الإسناد",
+      "استخدام مصدر مع ذكر اسمه",
+      "الاقتباس المباشر الموثق"
+     ],
+     "answer": 0,
+     "explain": "نقل النص أو الفكرة دون إسناد يعد انتحالًا ويضر بالمصداقية (Plagiarism).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل طريقة لإدارة الوقت عند تعدد المهام؟",
+     "options": [
+      "تنفيذ كل المهام فى الوقت نفسه",
+      "ترتيب المهام بالأهمية والموعد النهائى والتركيز على مهمة واحدة",
+      "تأجيل كل شىء ليوم واحد",
+      "البدء بأسهل المهام دائمًا"
+     ],
+     "answer": 1,
+     "explain": "ترتيب الأولويات وتقليل تعدد المهام يحسنان الإنتاجية والجودة (Prioritisation).",
+     "source": "MindTools — Eisenhower priority matrix · mindtools.com"
+    },
+    {
+     "q": "كيف يُتعامل مع ملاحظات المراجعة على العمل؟",
+     "options": [
+      "تجاهلها",
+      "رفضها دائمًا",
+      "بفهم الملاحظة والتحقق منها وتطبيق ما يلزم",
+      "تطبيقها دون قراءة"
+     ],
+     "answer": 2,
+     "explain": "الملاحظات وسيلة تحسين، ويُفصل فيها بين ما يخص الجودة وما يخص التفضيل (Feedback Loop).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بتتبع الوقت (Time Tracking) فى العمل الحر؟",
+     "options": [
+      "قياس سرعة الإنترنت",
+      "حساب أيام الإجازة",
+      "تسجيل الحضور فقط",
+      "تسجيل الساعات الفعلية لكل مهمة"
+     ],
+     "answer": 3,
+     "explain": "التتبع يوضح توزيع الجهد ويساعد فى التسعير والتخطيط (Time Tracking).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما التصرف الصحيح عند اكتشاف خطأ فى عمل سُلّم بالفعل؟",
+     "options": [
+      "الإبلاغ عنه فورًا مع تصحيح مقترح",
+      "إخفاؤه",
+      "حذف الأدلة",
+      "الانتظار حتى يكتشفه العميل"
+     ],
+     "answer": 0,
+     "explain": "الإبلاغ والتصحيح السريعان يحفظان الثقة أكثر من إخفاء الخطأ (Ownership).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما أهمية الالتزام بمواعيد الاجتماعات فى العمل عن بُعد؟",
+     "options": [
+      "تلغي الحاجة للتوثيق",
+      "تحترم وقت الآخرين وتحفظ مصداقية الفريق",
+      "تزيد عدد الاجتماعات",
+      "تقلل الحاجة للبريد"
+     ],
+     "answer": 1,
+     "explain": "الالتزام بالوقت مؤشر احتراف أساسى فى الفرق الموزعة (Punctuality).",
+     "source": "Purdue OWL — Professional and business writing · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بمسار التصعيد (Escalation Path)؟",
+     "options": [
+      "خطة الإجازات",
+      "جدول التدريب",
+      "تسلسل من يُبلَّغ عند تعذر حل المشكلة على المستوى الأول",
+      "سلم الرواتب"
+     ],
+     "answer": 2,
+     "explain": "معرفة المسار تمنع تعليق العمل عند تجاوز صلاحية المسؤول المباشر (Escalation).",
+     "source": "PMI — A Guide to the Project Management Body of Knowledge (PMBOK)"
+    },
+    {
+     "q": "ما أفضل ممارسة عند العمل ببيانات عميل حساسة على جهاز مشترك؟",
+     "options": [
+      "حفظ الملفات على سطح المكتب",
+      "مشاركة كلمة المرور",
+      "تعطيل القفل التلقائى",
+      "استخدام حساب مخصص وإنهاء الجلسة بعد الاستخدام"
+     ],
+     "answer": 3,
+     "explain": "عزل الحساب وإنهاء الجلسة يقللان خطر الاطلاع غير المصرح به (Access Hygiene).",
+     "source": "NIST SP 800-53 — Security and privacy controls · csrc.nist.gov"
+    }
+   ]
+  },
+  {
+   "id": "typing-18",
+   "title": "إعدادات الشاشة وبيئة العمل الرقمية",
+   "questions": [
+    {
+     "q": "أين يُفضَّل أن يكون أعلى الشاشة بالنسبة للعين؟",
+     "options": [
+      "فى مستوى العين تقريبًا أو أدنى قليلًا",
+      "أعلى بكثير من مستوى العين",
+      "على الجانب تمامًا",
+      "أسفل المكتب"
+     ],
+     "answer": 0,
+     "explain": "ضبط أعلى الشاشة قرب مستوى العين يقلل إجهاد الرقبة والكتف (Monitor Height).",
+     "source": "NIOSH — Ergonomics and musculoskeletal disorders · cdc.gov/niosh"
+    },
+    {
+     "q": "ما المقصود بقاعدة 20-20-20 لإجهاد العين؟",
+     "options": [
+      "كل 20 ساعة خذ 20 دقيقة",
+      "كل 20 دقيقة انظر إلى مسافة 20 قدمًا لمدة 20 ثانية",
+      "20 سم مسافة من الشاشة",
+      "20 دقيقة عمل و20 راحة"
+     ],
+     "answer": 1,
+     "explain": "القاعدة تقلل إجهاد العين الناتج عن التركيز القريب المستمر (20-20-20 Rule).",
+     "source": "American Optometric Association — Computer vision syndrome · aoa.org"
+    },
+    {
+     "q": "ما فائدة تكبير عرض الصفحة (Zoom) فى برامج التحرير؟",
+     "options": [
+      "حذف التنسيق",
+      "تغيير اللغة",
+      "قراءة أوضح دون تغيير حجم الخط الفعلى فى المستند",
+      "تغيير حجم الملف"
+     ],
+     "answer": 2,
+     "explain": "التكبير يعرض النص أكبر على الشاشة فقط، ويظل حجمه فى الملف كما هو (View Zoom).",
+     "source": "Microsoft Support — Word view and display settings · support.microsoft.com/word"
+    },
+    {
+     "q": "لماذا تُستخدم شاشتان فى بعض أعمال الإدخال والمراجعة؟",
+     "options": [
+      "لزيادة سرعة المعالج",
+      "لتحسين الصوت",
+      "لتوفير الكهرباء",
+      "لعرض المصدر والمستند معًا وتقليل التبديل بين النوافذ"
+     ],
+     "answer": 3,
+     "explain": "تعدد الشاشات يقلل التبديل ويحسن الإنتاجية فى المهام المقارنة (Dual Monitor).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما وظيفة مفتاح Print Screen فى ويندوز؟",
+     "options": [
+      "نسخ صورة الشاشة إلى الحافظة",
+      "طباعة المستند",
+      "إغلاق النافذة",
+      "حفظ الملف"
+     ],
+     "answer": 0,
+     "explain": "Print Screen يلتقط الشاشة إلى الحافظة، ويمكن قصها ولصقها فى برنامج (Screenshot).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما فائدة أداة القص (Snipping Tool) فى ويندوز؟",
+     "options": [
+      "تغيير دقة الشاشة",
+      "قص جزء محدد من الشاشة وحفظه كصورة",
+      "ضغط المجلدات",
+      "حذف الملفات"
+     ],
+     "answer": 1,
+     "explain": "الأداة تلتقط منطقة محددة وتتيح التعليق عليها وحفظها (Screen Capture).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "كيف يؤثر معدل تكرار المفاتيح (Key Repeat Rate) فى الإدخال؟",
+     "options": [
+      "يؤثر فى حجم الخط",
+      "يضبط سطوع الشاشة",
+      "يحدد سرعة تكرار الحرف عند استمرار الضغط عليه",
+      "يغيّر لغة الإدخال"
+     ],
+     "answer": 2,
+     "explain": "ضبط معدل التكرار يقلل الأخطاء الناتجة عن الضغط المطول (Keyboard Settings).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما فائدة الوضع الداكن (Dark Mode) فى بيئة إضاءة منخفضة؟",
+     "options": [
+      "تقليل حجم الملفات",
+      "تحسين دقة الصورة",
+      "زيادة سطوع الشاشة",
+      "تقليل الوهج وإجهاد العين فى الإضاءة الخافتة"
+     ],
+     "answer": 3,
+     "explain": "التباين المناسب مع إضاءة الغرفة يقلل الإجهاد، والوضع الداكن يفيد فى الإضاءة المنخفضة (Dark Mode).",
+     "source": "American Optometric Association — Computer vision syndrome · aoa.org"
+    },
+    {
+     "q": "ما المقصود بحجم الخط المفضل للقراءة على الشاشة؟",
+     "options": [
+      "الحجم الذى يُقرأ بوضوح دون تقريب الوجه من الشاشة",
+      "أكبر حجم ممكن دائمًا",
+      "أصغر حجم ممكن",
+      "لا يهم"
+     ],
+     "answer": 0,
+     "explain": "الحجم المناسب يقلل إجهاد العين ويحافظ على مسافة صحية من الشاشة (Text Size).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما وظيفة إعدادات تسهيل الوصول (Accessibility) فى النظام؟",
+     "options": [
+      "تشفير الملفات",
+      "تكييف العرض والإدخال لاحتياجات بصرية أو حركية",
+      "إدارة البريد",
+      "زيادة سرعة الإنترنت"
+     ],
+     "answer": 1,
+     "explain": "الإعدادات تشمل التكبير وقارئ الشاشة ولوحة المفاتيح على الشاشة وغيرها (Accessibility).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "لماذا يُنصح بضبط موضع لوحة المفاتيح والفأرة على مستوى المرفق؟",
+     "options": [
+      "لتوفير مساحة المكتب",
+      "لزيادة سرعة الكتابة فقط",
+      "لتقليل إجهاد الرسغ والكتف",
+      "لتحسين جودة الشاشة"
+     ],
+     "answer": 2,
+     "explain": "الوضع المحايد للرسغ والمرفق يقلل اضطرابات الإجهاد المتكرر (Neutral Posture).",
+     "source": "NIOSH — Ergonomics and musculoskeletal disorders · cdc.gov/niosh"
+    },
+    {
+     "q": "ما فائدة استخدام اختصار Alt+Tab عند العمل على شاشتين أو نوافذ متعددة؟",
+     "options": [
+      "إغلاق النوافذ",
+      "تكبير الخط",
+      "تدوير الشاشة",
+      "التبديل السريع بين النوافذ دون استخدام الفأرة"
+     ],
+     "answer": 3,
+     "explain": "التبديل بالكيبورد أسرع ويقلل حركة اليد بين الفأرة والكيبورد (Window Switching).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما المقصود بدقة الشاشة (Resolution)؟",
+     "options": [
+      "عدد النقاط الأفقية والرأسية التى تعرضها الشاشة",
+      "حجم الشاشة بالبوصة",
+      "سطوع الشاشة",
+      "معدل تحديث الشاشة"
+     ],
+     "answer": 0,
+     "explain": "الدقة تحدد كمية المعلومات المعروضة ووضوح النص (Screen Resolution).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "لماذا تُحفظ إعدادات العرض المفضلة فى ملف تعريف أو إعداد محفوظ؟",
+     "options": [
+      "لزيادة حجم النظام",
+      "لاستعادتها عند تغيير الجهاز أو إعادة التثبيت",
+      "لتغيير اللغة",
+      "لمنع التحديثات"
+     ],
+     "answer": 1,
+     "explain": "حفظ الإعدادات يوفر وقت إعادة الضبط ويحافظ على بيئة عمل مريحة (Profile Settings).",
+     "source": "Microsoft Support — File Explorer and keyboard shortcuts · support.microsoft.com/windows"
+    },
+    {
+     "q": "ما أفضل ممارسة عند العمل لساعات طويلة أمام الشاشة؟",
+     "options": [
+      "تقليل شرب الماء",
+      "الجلوس بلا حركة",
+      "التبديل بين الوقوف والجلوس وفترات راحة قصيرة منتظمة",
+      "العمل دون إضاءة"
+     ],
+     "answer": 2,
+     "explain": "الحركة الدورية تقلل آلام الظهر والرقبة وتحسن التركيز (Movement Breaks).",
+     "source": "NIOSH — Ergonomics and musculoskeletal disorders · cdc.gov/niosh"
+    }
+   ]
   }
  ],
  "desc": "تمارين واختبارات سرعة ودقة الطباعة وإدخال البيانات.",

@@ -2838,6 +2838,936 @@
      "source": "Purdue OWL – Writing the Basic Business Letter"
     }
    ]
+  },
+  {
+   "id": "english-14",
+   "title": "النموذج الرابع عشر: أخطاء شائعة ١",
+   "questions": [
+    {
+     "q": "أي جملة صحيحة: أعيش هنا منذ 2020؟",
+     "options": [
+      "I have lived here since 2020.",
+      "I lived here since 2020.",
+      "I am living here since 2020.",
+      "I live here since 2020."
+     ],
+     "answer": 0,
+     "explain": "since مع مدة مستمرة حتى الآن تحتاج المضارع التام. أما المضارع المستمر فلا يُستخدم مع since بهذه الصورة.",
+     "source": "Cambridge Dictionary – Grammar: Present perfect"
+    },
+    {
+     "q": "أي جملة صحيحة في تصريف الفعل مع he في المضارع البسيط؟",
+     "options": [
+      "He doesn't works here.",
+      "He doesn't work here.",
+      "He don't work here.",
+      "He not work here."
+     ],
+     "answer": 1,
+     "explain": "مع he وshe وit نستخدم doesn't ثم الفعل في المصدر بلا s. الخطأ الشائع جمع doesn't مع works.",
+     "source": "Cambridge Dictionary – Grammar: Present simple"
+    },
+    {
+     "q": "أي جملة صحيحة في الماضي المنفي؟",
+     "options": [
+      "I not went to the meeting.",
+      "I didn't went to the meeting.",
+      "I didn't go to the meeting.",
+      "I don't went to the meeting."
+     ],
+     "answer": 2,
+     "explain": "بعد didn't يأتي الفعل في المصدر، لأن did تحمل زمن الماضي. لذلك go لا went.",
+     "source": "Cambridge Dictionary – Grammar: Past simple"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام كلمة equipment؟",
+     "options": [
+      "We need a new equipments.",
+      "We need new equipments.",
+      "We need new equipmentes.",
+      "We need new equipment."
+     ],
+     "answer": 3,
+     "explain": "equipment اسم غير معدود فلا يُجمع ولا يأخذ a. وللإشارة إلى قطعة واحدة نقول a piece of equipment.",
+     "source": "Cambridge Dictionary – Grammar: Countable and uncountable nouns"
+    },
+    {
+     "q": "كيف تقول: عمري 30 سنة؟",
+     "options": [
+      "I am 30 years old.",
+      "I have 30 years.",
+      "My age has 30 years.",
+      "I have 30 years old."
+     ],
+     "answer": 0,
+     "explain": "العمر يُعبَّر عنه بفعل be لا have في الإنجليزية. والخطأ I have 30 years منقول حرفياً من العربية.",
+     "source": "Cambridge Dictionary – Grammar: Age"
+    },
+    {
+     "q": "كيف تطلب إضاءة الغرفة؟",
+     "options": [
+      "Could you make the light?",
+      "Could you turn on the light?",
+      "Could you do the light?",
+      "Could you open the light?"
+     ],
+     "answer": 1,
+     "explain": "turn on تُستخدم مع الأجهزة والإضاءة. وopen للباب والنافذة لا للكهرباء.",
+     "source": "Cambridge Dictionary – turn on"
+    },
+    {
+     "q": "أي جملة صحيحة للتعبير عن الملل؟",
+     "options": [
+      "I am bore in this meeting.",
+      "I have boring in this meeting.",
+      "I am bored in this meeting.",
+      "I am boring in this meeting."
+     ],
+     "answer": 2,
+     "explain": "bored تصف شعورك أنت، وboring تصف الشيء الذي يسبب الملل. فقول I am boring يعني أنك شخص ممل.",
+     "source": "Cambridge Dictionary – Grammar: -ed and -ing adjectives"
+    },
+    {
+     "q": "أي سؤال صحيح؟",
+     "options": [
+      "How many year of experience you have?",
+      "How much years of experience do you have?",
+      "How much year experience do you have?",
+      "How many years of experience do you have?"
+     ],
+     "answer": 3,
+     "explain": "years جمع معدود فيأخذ many، وmuch للاسماء غير المعدودة. وترتيب السؤال يحتاج do you have.",
+     "source": "Cambridge Dictionary – Grammar: Much or many"
+    },
+    {
+     "q": "أي جملة صحيحة في التعبير عن ارتكاب خطأ؟",
+     "options": [
+      "I made a mistake in the report.",
+      "I did a mistake in the report.",
+      "I did a fault in the report.",
+      "I made a fault in the report."
+     ],
+     "answer": 0,
+     "explain": "التعبير الصحيح make a mistake. أما do فتأتي مع المهام مثل do the analysis.",
+     "source": "Cambridge Dictionary – Grammar: Do or make"
+    },
+    {
+     "q": "أي جملة صحيحة مع ظرف زمني ماضٍ مثل yesterday؟",
+     "options": [
+      "Yesterday I have seen the report.",
+      "Yesterday I saw the report.",
+      "Yesterday I am seeing the report.",
+      "Yesterday I had see the report."
+     ],
+     "answer": 1,
+     "explain": "yesterday زمن منتهٍ ومحدد، فيأخذ الماضي البسيط. والمضارع التام لا يُستخدم مع زمن ماضٍ محدد.",
+     "source": "Cambridge Dictionary – Grammar: Past simple or present perfect"
+    },
+    {
+     "q": "كيف تقول: سآخذ صورة؟",
+     "options": [
+      "I will catch a photo.",
+      "I will do a photo.",
+      "I will take a photo.",
+      "I will make a photo."
+     ],
+     "answer": 2,
+     "explain": "take a photo هي الصيغة الصحيحة. وmake تأتي مع أشياء تُصنع مثل make a plan.",
+     "source": "Cambridge Dictionary – take"
+    },
+    {
+     "q": "أي جملة صحيحة: أنا معتاد على العمل في الورديات الليلية؟",
+     "options": [
+      "I used to working night shifts.",
+      "I am use to work night shifts.",
+      "I am used to work night shifts.",
+      "I am used to working night shifts."
+     ],
+     "answer": 3,
+     "explain": "be used to + فعل بـ-ing تعني معتاد على. أما used to + المصدر فتعني عادة سابقة توقفت.",
+     "source": "Cambridge Dictionary – Grammar: Used to"
+    },
+    {
+     "q": "أي جملة صحيحة في التعبير عن عقد اجتماع؟",
+     "options": [
+      "I will hold a meeting tomorrow.",
+      "I will do a meeting tomorrow.",
+      "I will take a meeting tomorrow.",
+      "I will make a meeting tomorrow."
+     ],
+     "answer": 0,
+     "explain": "hold a meeting أو have a meeting هما الصيغتان الشائعتان. أما do a meeting فغير طبيعية في الإنجليزية.",
+     "source": "Oxford Learner's Dictionaries – hold"
+    },
+    {
+     "q": "أي جملة صحيحة في التعبير عن الزواج بشخص؟",
+     "options": [
+      "She is married for an engineer.",
+      "She is married to an engineer.",
+      "She married with an engineer.",
+      "She is married with an engineer."
+     ],
+     "answer": 1,
+     "explain": "الصيغة الصحيحة married to someone. والخطأ married with منقول حرفياً من العربية.",
+     "source": "Oxford Learner's Dictionaries – married"
+    },
+    {
+     "q": "أي جملة صحيحة: أعمل هنا منذ 2020؟",
+     "options": [
+      "I have worked here from 2020.",
+      "I work here from 2020.",
+      "I have been working here since 2020.",
+      "I am working here from 2020."
+     ],
+     "answer": 2,
+     "explain": "المدة المستمرة من نقطة في الماضي تحتاج المضارع التام المستمر مع since. أما from فتُستخدم مع فترة منتهية مثل from 2018 to 2020.",
+     "source": "Cambridge Dictionary – Grammar: Present perfect continuous"
+    }
+   ]
+  },
+  {
+   "id": "english-15",
+   "title": "النموذج الخامس عشر: أخطاء شائعة ٢",
+   "questions": [
+    {
+     "q": "أي ترتيب صحيح للكلمات؟",
+     "options": [
+      "I like this job very much.",
+      "I very much like this job.",
+      "I like this very much job.",
+      "I like very much this job."
+     ],
+     "answer": 0,
+     "explain": "very much تأتي في نهاية الجملة عادة، لا بين الفعل والمفعول. وهذا خطأ شائع عند النقل من العربية.",
+     "source": "Cambridge Dictionary – Grammar: Word order"
+    },
+    {
+     "q": "أي صيغة صحيحة للتعبير عن في الوقت نفسه؟",
+     "options": [
+      "on the same time",
+      "at the same time",
+      "with the same time",
+      "in the same time"
+     ],
+     "answer": 1,
+     "explain": "الصيغة الثابتة at the same time. وحرف الجر هنا لا يتبع قاعدة عامة بل تعبير محفوظ.",
+     "source": "Oxford Learner's Dictionaries – time"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام consist of؟",
+     "options": [
+      "The team is consisted of five engineers.",
+      "The team consists in five engineers.",
+      "The team consists of five engineers.",
+      "The team consists from five engineers."
+     ],
+     "answer": 2,
+     "explain": "consist of تعني يتكون من. وconsist فعل لازم لا يُستخدم في المبني للمجهول.",
+     "source": "Oxford Learner's Dictionaries – consist"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام despite؟",
+     "options": [
+      "Despite the delay was, we delivered on time.",
+      "Despite of the delay, we delivered on time.",
+      "Despite that the delay, we delivered on time.",
+      "Despite the delay, we delivered on time."
+     ],
+     "answer": 3,
+     "explain": "despite تأتي بلا of، وبعدها اسم أو فعل بـ-ing. أما in spite of فتحتاج of.",
+     "source": "Cambridge Dictionary – Grammar: Although or though"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام although؟",
+     "options": [
+      "Although it was late, we finished the report.",
+      "Although it was late, but we finished the report.",
+      "Although it was late, however we finished the report.",
+      "Although it was late, so we finished the report."
+     ],
+     "answer": 0,
+     "explain": "although تربط الجملتين بنفسها فلا تحتاج but أو however. وإضافة but بعدها خطأ شائع.",
+     "source": "Cambridge Dictionary – Grammar: Although or though"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام because؟",
+     "options": [
+      "Because the data was missing, so we delayed the report.",
+      "Because the data was missing, we delayed the report.",
+      "Because the data was missing, therefore so we delayed.",
+      "Because of the data was missing, we delayed."
+     ],
+     "answer": 1,
+     "explain": "because تربط السبب بالنتيجة فلا حاجة لـso. أما because of فتأتي بعدها عبارة اسمية لا جملة كاملة.",
+     "source": "Cambridge Dictionary – Grammar: Because or because of"
+    },
+    {
+     "q": "أي صيغة صحيحة للمقارنة؟",
+     "options": [
+      "more good",
+      "more better",
+      "better",
+      "most better"
+     ],
+     "answer": 2,
+     "explain": "good صفة شاذة: better للمقارنة وbest للتفضيل. ولا تُجمع more مع better.",
+     "source": "Cambridge Dictionary – Grammar: Comparative and superlative adjectives"
+    },
+    {
+     "q": "أي جملة صحيحة في التعبير عن الجميع؟",
+     "options": [
+      "All every people need training.",
+      "Every people need training.",
+      "Every peoples need training.",
+      "Everyone needs training."
+     ],
+     "answer": 3,
+     "explain": "every تأتي مع اسم مفرد، وpeople جمع بالفعل. للدلالة على الجميع نقول everyone أو all people.",
+     "source": "Cambridge Dictionary – Grammar: Every"
+    },
+    {
+     "q": "أي صيغة صحيحة للتعبير عن معظم الوقت؟",
+     "options": [
+      "most of the time",
+      "the most time",
+      "the most of the time",
+      "most of times"
+     ],
+     "answer": 0,
+     "explain": "most of the time صحيحة بلا the قبل most. وthe most تُستخدم في التفضيل مثل the most efficient method.",
+     "source": "Cambridge Dictionary – Grammar: Most"
+    },
+    {
+     "q": "أي صيغة صحيحة للتعبير عن في الوقت الحاضر؟",
+     "options": [
+      "on nowadays",
+      "nowadays",
+      "at nowadays",
+      "in nowadays"
+     ],
+     "answer": 1,
+     "explain": "nowadays ظرف بمعنى في الوقت الحاضر ولا يحتاج حرف جر. وإضافة in قبلها خطأ شائع.",
+     "source": "Cambridge Dictionary – nowadays"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام الفعل suggest؟",
+     "options": [
+      "He suggested me a solution.",
+      "He suggested me about a solution.",
+      "He suggested a solution to me.",
+      "He suggested to me a solution yesterday."
+     ],
+     "answer": 2,
+     "explain": "suggest لا تأخذ مفعولين مثل give. الصيغة suggest something to someone أو suggest that we do something.",
+     "source": "Oxford Learner's Dictionaries – suggest"
+    },
+    {
+     "q": "أي جملة صحيحة في التعبير عن البحث عن وظيفة؟",
+     "options": [
+      "I am looking for works.",
+      "I am looking for a work.",
+      "I am looking a job.",
+      "I am looking for a job."
+     ],
+     "answer": 3,
+     "explain": "job اسم معدود يُستخدم للوظيفة الواحدة، وwork غير معدود بمعنى العمل عموماً. وlook for تحتاج for.",
+     "source": "Oxford Learner's Dictionaries – job"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام الفعل listen؟",
+     "options": [
+      "Listen to me, please.",
+      "Listen for me, please.",
+      "Hear to me, please.",
+      "Listen me, please."
+     ],
+     "answer": 0,
+     "explain": "listen فعل يحتاج to قبل المفعول. أما hear فلا تحتاج to لكنها تعني السماع بلا قصد.",
+     "source": "Oxford Learner's Dictionaries – listen"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام الفعل inform؟",
+     "options": [
+      "I will inform you to the result.",
+      "I will inform you about the result.",
+      "I will inform to you about the result.",
+      "I will inform about you the result."
+     ],
+     "answer": 1,
+     "explain": "inform فعل متعدٍ يأخذ المفعول مباشرة: inform someone about something. ولا تحتاج to.",
+     "source": "Oxford Learner's Dictionaries – inform"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام الفعل prefer؟",
+     "options": [
+      "I prefer coffee than tea.",
+      "I prefer coffee over than tea.",
+      "I prefer coffee to tea.",
+      "I prefer coffee more than tea."
+     ],
+     "answer": 2,
+     "explain": "prefer something to something هي الصيغة القياسية. وتُستخدم rather than أو would rather في تراكيب أخرى.",
+     "source": "Oxford Learner's Dictionaries – prefer"
+    }
+   ]
+  },
+  {
+   "id": "english-16",
+   "title": "النموذج السادس عشر: كتابة التقارير",
+   "questions": [
+    {
+     "q": "ما وظيفة الملخص التنفيذي (Executive Summary)؟",
+     "options": [
+      "تلخيص النتائج والتوصيات لمن يقرأ القرار فقط",
+      "تقديم الشكر",
+      "سرد المنهجية بالتفصيل",
+      "قائمة المصادر"
+     ],
+     "answer": 0,
+     "explain": "الملخص التنفيذي يقدم النتيجة والتوصية في صفحة واحدة ليقرأها صاحب القرار. والتفاصيل تأتي في الأقسام التالية.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "ما الفرق بين النتائج (Findings) والتوصيات (Recommendations)؟",
+     "options": [
+      "الاثنان متطابقان",
+      "النتائج تصف ما وجدته البيانات، والتوصيات تقترح ما يجب فعله",
+      "النتائج تقترح الإجراء",
+      "التوصيات تصف البيانات"
+     ],
+     "answer": 1,
+     "explain": "النتائج موضوعية ومبنية على البيانات، والتوصيات حكم مهني مبني عليها. وخلط الاثنين يجعل التقرير غير واضح.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "ما النبرة الأنسب في تقرير مهني؟",
+     "options": [
+      "عامية",
+      "عاطفية ومقنعة",
+      "موضوعية ومباشرة بلا مبالغة",
+      "متفلسفة"
+     ],
+     "answer": 2,
+     "explain": "التقرير يهدف إلى نقل معلومة دقيقة. والموضوعية تعني وصف ما تقوله البيانات مع ذكر حدودها لا إثبات رأي مسبق.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "ما البنية المعتادة للتقرير المهني؟",
+     "options": [
+      "سرد حر",
+      "قائمة أسماء",
+      "رسوم فقط",
+      "مقدمة وطريقة ونتائج واستنتاجات وتوصيات"
+     ],
+     "answer": 3,
+     "explain": "البنية تجيب على أسئلة القارئ بالترتيب: لماذا هذا التقرير، كيف أُجري، ماذا وجدنا، ماذا يعني، وما العمل المقترح.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "ما فائدة العناوين الفرعية في التقرير؟",
+     "options": [
+      "تساعد القارئ على التنقل والعثور على الجزء المطلوب",
+      "تزيد الطول",
+      "تغير النتائج",
+      "تلغي الحاجة للملخص"
+     ],
+     "answer": 0,
+     "explain": "العناوين تبني خريطة للتقرير وتسمح بالقراءة الانتقائية. ويُفضل أن تكون وصفية لا عامة.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "متى تُستخدم القوائم النقطية؟",
+     "options": [
+      "لكتابة فقرات تحليلية طويلة",
+      "لعرض عناصر متوازية أو خطوات قصيرة",
+      "لذكر المصادر",
+      "للتعريف بالكاتب"
+     ],
+     "answer": 1,
+     "explain": "القوائم تناسب العناصر المتوازية مثل التوصيات أو الخطوات. أما التحليل المتصل فيحتاج فقرات واضحة.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "لماذا يُهم توحيد الوحدات والأرقام في التقرير؟",
+     "options": [
+      "لا أهمية",
+      "لأنه يقلل عدد الصفحات",
+      "لأن الخلط بين الجنيه والدولار أو الألف والمليون يسبب قراراً خاطئاً",
+      "لأنه يحسن الشكل فقط"
+     ],
+     "answer": 2,
+     "explain": "التقرير الذي يخلط الوحدات أو الصيغ يفقد مصداقيته. والأفضل ذكر الوحدة في كل جدول ورسم وفي العنوان عند الحاجة.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "لماذا يُذكر قسم القيود (Limitations) في التقرير؟",
+     "options": [
+      "لإضعاف التقرير",
+      "لتقليل عدد التوصيات",
+      "لإخفاء الأخطاء",
+      "لتوضيح ما لا تغطيه البيانات والنتائج"
+     ],
+     "answer": 3,
+     "explain": "ذكر القيود يحدد حدود الاستنتاج ويحمي القارئ من تعميم خاطئ. وهو علامة نزاهة مهنية لا ضعف.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "ما صفة التوصية الجيدة؟",
+     "options": [
+      "محددة وقابلة للتنفيذ ومرتبطة بالنتائج",
+      "عامة وطموحة",
+      "طويلة",
+      "بلا مسؤول"
+     ],
+     "answer": 0,
+     "explain": "التوصية الجيدة تقول ما يجب فعله ومن ينفذه ومتى، وتستند إلى نتيجة في التقرير. والتوصية العامة لا تُنفذ.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "ما وظيفة الملحق (Appendix)؟",
+     "options": [
+      "تقديم النتائج الرئيسية",
+      "حفظ التفاصيل والجداول الكبيرة بعيداً عن متن التقرير",
+      "ذكر الشكر",
+      "كتابة التوصيات"
+     ],
+     "answer": 1,
+     "explain": "الملحق يحتوي بيانات تفصيلية أو استعلامات أو مخرجات كاملة، ليظل المتن مركزاً على النتيجة.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "لماذا يُذكر تاريخ الإصدار ورقم النسخة؟",
+     "options": [
+      "لا سبب",
+      "لتحسين الشكل",
+      "لتمييز النسخ ومنع العمل على نسخة قديمة",
+      "لزيادة الطول"
+     ],
+     "answer": 2,
+     "explain": "رقم النسخة والتاريخ يمنعان الالتباس عند وجود أكثر من إصدار، خصوصاً في التقارير التي تُحدث دورياً.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "ما المقصود باللغة الواضحة (Plain Language)؟",
+     "options": [
+      "تجنب الأرقام",
+      "استخدام مصطلحات تقنية كثيرة",
+      "إطالة الجمل",
+      "استخدام كلمات بسيطة وجمل قصيرة تنقل المعنى بدقة"
+     ],
+     "answer": 3,
+     "explain": "الوضوح يخدم القارئ. والجمل القصيرة والكلمات المألوفة تجعل التقرير مفهوماً لغير المتخصص دون فقدان الدقة.",
+     "source": "Purdue OWL – Conciseness in writing"
+    },
+    {
+     "q": "كيف تُكتب تسمية الرسم البياني في التقرير؟",
+     "options": [
+      "بعنوان يوضح ما يعرضه والفترة والمصدر",
+      "بكلمة Chart فقط",
+      "بلا عنوان",
+      "برقم فقط"
+     ],
+     "answer": 0,
+     "explain": "التسمية تجعل الرسم مفهوماً بلا الحاجة لقراءة النص. وتذكر الموضوع والفترة والوحدة ومصدر البيانات.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "لماذا تُذكر المصادر في التقرير؟",
+     "options": [
+      "لتحسين الشكل",
+      "لتمكين القارئ من التحقق ودعم المصداقية",
+      "لا حاجة",
+      "لزيادة عدد الصفحات"
+     ],
+     "answer": 1,
+     "explain": "المصدر يسمح بالتحقق من الأرقام ويحمي التقرير عند النقاش. ويُذكر اسم المصدر وتاريخ الحصول على البيانات.",
+     "source": "Purdue OWL – Writing reports"
+    },
+    {
+     "q": "كيف يُحدد طول التقرير المناسب؟",
+     "options": [
+      "بعدد الرسوم",
+      "بالحد الأقصى دائماً",
+      "بحسب القارئ والغرض، مع إبقاء المتن مركزاً على ما يخدم القرار",
+      "بعدد الصفحات المطلوب من الكاتب"
+     ],
+     "answer": 2,
+     "explain": "التقرير الطويل بلا داعٍ يقلل القراءة. والأفضل أن يحصل القارئ على الجواب بسرعة، وأن تُنقل التفاصيل إلى الملحق.",
+     "source": "Purdue OWL – Conciseness in writing"
+    }
+   ]
+  },
+  {
+   "id": "english-17",
+   "title": "النموذج السابع عشر: مفردات التفاوض والإقناع",
+   "questions": [
+    {
+     "q": "ما معنى leverage في التفاوض؟",
+     "options": [
+      "نقطة قوة أو ورقة تستخدمها لتحسين موقفك",
+      "خسارة محققة",
+      "تأجيل القرار",
+      "زيادة السعر"
+     ],
+     "answer": 0,
+     "explain": "leverage هي ما يمنحك قوة تفاوضية مثل بديل جاهز أو خبرة نادرة. وتُستخدم أيضاً كفعل بمعنى استغلال ميزة.",
+     "source": "Cambridge Business English Dictionary – leverage"
+    },
+    {
+     "q": "ما معنى trade-off؟",
+     "options": [
+      "صفقة رابحة",
+      "مقايضة بين ميزتين لا يمكن الحصول عليهما معاً",
+      "خصم",
+      "تأخير"
+     ],
+     "answer": 1,
+     "explain": "trade-off يعني التضحية بشيء مقابل شيء آخر، مثل السرعة مقابل الجودة. وذكر المقايضة بوضوح يمنع توقعات غير واقعية.",
+     "source": "Cambridge Business English Dictionary – trade-off"
+    },
+    {
+     "q": "ما معنى counter-offer؟",
+     "options": [
+      "إلغاء العقد",
+      "فاتورة",
+      "عرض مقابل تقدمه رداً على عرض الطرف الآخر",
+      "قبول نهائي"
+     ],
+     "answer": 2,
+     "explain": "العرض المقابل هو رد تفاوضي: تعديل السعر أو النطاق أو الموعد. ويُفضل أن يكون مبنياً على سبب واضح.",
+     "source": "Cambridge Business English Dictionary – counter-offer"
+    },
+    {
+     "q": "ما معنى concession في التفاوض؟",
+     "options": [
+      "رفض العرض",
+      "زيادة السعر",
+      "إنهاء النقاش",
+      "تنازل تقدمه مقابل شيء في المقابل"
+     ],
+     "answer": 3,
+     "explain": "التنازل يجب أن يكون متبادلاً. والتنازل بلا مقابل يضعف موقفك ويعوّد الطرف الآخر على المطالبة أكثر.",
+     "source": "Cambridge Business English Dictionary – concession"
+    },
+    {
+     "q": "ما معنى bottom line؟",
+     "options": [
+      "الحد النهائي أو النتيجة الأساسية التي لا يمكن التنازل عنها",
+      "سطر الفاتورة الأخير",
+      "مدة العقد",
+      "أعلى سعر ممكن"
+     ],
+     "answer": 0,
+     "explain": "bottom line تعني النتيجة الجوهرية أو الحد الذي لا تنزل تحته. ومعرفتها مسبقاً تحمي قرارك في التفاوض.",
+     "source": "Cambridge Business English Dictionary – bottom line"
+    },
+    {
+     "q": "ما المقصود بحل win-win؟",
+     "options": [
+      "زيادة سعر",
+      "اتفاق يحقق مصلحة الطرفين",
+      "فوز طرف وخسارة الآخر",
+      "تأجيل الاتفاق"
+     ],
+     "answer": 1,
+     "explain": "الحل الرابح للطرفين يبني علاقة طويلة الأمد، لكنه لا يعني التنازل عن قيمتك. يعني إيجاد صيغة تحقق مصلحة حقيقية لكل طرف.",
+     "source": "Harvard Business Review – Negotiation basics"
+    },
+    {
+     "q": "ما معنى common ground؟",
+     "options": [
+      "خلاف أساسي",
+      "أرض مشتركة فعلياً",
+      "نقاط اتفاق مشتركة يمكن البناء عليها",
+      "شرط جزائي"
+     ],
+     "answer": 2,
+     "explain": "البدء بنقاط الاتفاق يسهل الوصول إلى حل، ويقلل التوتر في النقاط الخلافية. وهي استراتيجية تفاوض شائعة.",
+     "source": "Harvard Business Review – Negotiation basics"
+    },
+    {
+     "q": "ما معنى compromise؟",
+     "options": [
+      "رفض التفاوض",
+      "قبول كل الشروط",
+      "زيادة المطالب",
+      "تسوية يتنازل فيها كل طرف عن جزء"
+     ],
+     "answer": 3,
+     "explain": "التسوية تحل الخلاف بمنتصف مقبول للطرفين، لكنها قد لا تكون الأفضل إذا كانت مصلحة الطرفين تسمح بحل أوسع.",
+     "source": "Cambridge Business English Dictionary – compromise"
+    },
+    {
+     "q": "ما معنى justify في سياق التفاوض؟",
+     "options": [
+      "تبرير الطلب بأدلة أو أسباب",
+      "رفض الطلب",
+      "تكرار الطلب",
+      "تأجيل الطلب"
+     ],
+     "answer": 0,
+     "explain": "الطلب المبرر بأدلة مثل نطاق العمل أو بيانات السوق أقوى من رقم مجرد. والتبرير يسهل على الطرف الآخر الموافقة.",
+     "source": "Cambridge Dictionary – justify"
+    },
+    {
+     "q": "ما معنى prioritize في إدارة العمل؟",
+     "options": [
+      "تفويض كل شيء",
+      "ترتيب المهام حسب الأهمية والإلحاح",
+      "تأجيل كل المهام",
+      "تنفيذ كل المهام معاً"
+     ],
+     "answer": 1,
+     "explain": "الترتيب حسب الأثر والموعد يحمي وقتك. والتنفيذ المتوازي لكل المهام يبطئ الكل ويقلل الجودة.",
+     "source": "Harvard Business Review – Prioritization"
+    },
+    {
+     "q": "ما معنى align في سياق العمل؟",
+     "options": [
+      "تغيير الفريق",
+      "زيادة الميزانية",
+      "التوافق على هدف أو خطة بين الأطراف",
+      "إلغاء الخطة"
+     ],
+     "answer": 2,
+     "explain": "align تعني توافق الفريق أو الإدارة على نفس الهدف والتوقعات. والتوافق المبكر يمنع إعادة العمل لاحقاً.",
+     "source": "Cambridge Business English Dictionary – align"
+    },
+    {
+     "q": "ما معنى commitment في العمل؟",
+     "options": [
+      "نية غير محددة",
+      "طلب إضافي",
+      "اجتماع",
+      "التزام بموعد أو نتيجة محددة"
+     ],
+     "answer": 3,
+     "explain": "الالتزام يجب أن يكون محدداً: ماذا ومتى. والالتزامات الغامضة تتحول إلى توقعات مختلفة بين الأطراف.",
+     "source": "Cambridge Business English Dictionary – commitment"
+    },
+    {
+     "q": "ما معنى mutual benefit؟",
+     "options": [
+      "مصلحة مشتركة للطرفين",
+      "مصلحة طرف واحد",
+      "شرط قانوني",
+      "خسارة مشتركة"
+     ],
+     "answer": 0,
+     "explain": "المنفعة المتبادلة أساس العلاقة التجارية المستمرة، وتُذكر صريحة في الاتفاق: ما يحصل عليه كل طرف مقابل التزامه.",
+     "source": "Harvard Business Review – Negotiation basics"
+    },
+    {
+     "q": "ما معنى best alternative (BATNA) في التفاوض؟",
+     "options": [
+      "أفضل موظف في الفريق",
+      "أفضل بديل متاح لك إذا فشل التفاوض",
+      "أطول مدة عقد",
+      "أعلى سعر ممكن"
+     ],
+     "answer": 1,
+     "explain": "معرفة بديلك الحقيقي تحدد قوة موقفك ونقطة انسحابك. ووجود بديل جيد يمنعك من قبول شروط سيئة.",
+     "source": "Harvard Business Review – Negotiation basics"
+    },
+    {
+     "q": "ما معنى goodwill في سياق الأعمال؟",
+     "options": [
+      "خصم نقدي",
+      "غرامة تأخير",
+      "سمعة طيبة وقيمة علاقة تبنيها مع العملاء",
+      "فاتورة معلقة"
+     ],
+     "answer": 2,
+     "explain": "السمعة الطيبة أصل حقيقي يجلب عملاء متكررين وتوصيات. وتُبنى بالوفاء بالالتزامات والشفافية عند الأخطاء.",
+     "source": "Cambridge Business English Dictionary – goodwill"
+    }
+   ]
+  },
+  {
+   "id": "english-18",
+   "title": "النموذج الثامن عشر: لغة المحادثات السريعة",
+   "questions": [
+    {
+     "q": "ماذا تعني heads-up في رسالة عمل؟",
+     "options": [
+      "تنبيه مسبق بمعلومة أو مشكلة قادمة",
+      "إغلاق المحادثة",
+      "طلب اجتماع",
+      "تحية صباحية"
+     ],
+     "answer": 0,
+     "explain": "heads-up تنبيه مبكر يمنح الطرف الآخر وقتاً للاستعداد. وهي مفيدة قبل التغييرات أو التأخير المحتمل.",
+     "source": "Cambridge Dictionary – heads-up"
+    },
+    {
+     "q": "ماذا تعني loop in؟",
+     "options": [
+      "إغلاق الموضوع",
+      "إشراك شخص في المحادثة أو الموضوع",
+      "إخراج شخص من المحادثة",
+      "تأجيل الرد"
+     ],
+     "answer": 1,
+     "explain": "loop someone in تعني إضافته إلى المراسلات أو النقاش لأنه يحتاج معرفة أو قراراً. والعكس هو keep out of the loop.",
+     "source": "Cambridge Dictionary – loop in"
+    },
+    {
+     "q": "ماذا تعني ping me؟",
+     "options": [
+      "احذف الرسالة",
+      "أرسل لي ملفاً",
+      "أرسل لي رسالة سريعة عند الحاجة",
+      "اتصل بي هاتفياً فقط"
+     ],
+     "answer": 2,
+     "explain": "ping me تعني تواصل معي برسالة قصيرة. وتُستخدم في فرق العمل السريع بدل البريد الرسمي.",
+     "source": "Cambridge Dictionary – ping"
+    },
+    {
+     "q": "ماذا تعني take it offline؟",
+     "options": [
+      "نكتبه في التقرير",
+      "ننشره للجميع",
+      "نلغي الموضوع",
+      "نناقش الموضوع لاحقاً وبشكل منفصل"
+     ],
+     "answer": 3,
+     "explain": "take it offline تعني تأجيل النقاش إلى محادثة منفصلة حتى لا يستهلك وقت الاجتماع. ويُفضل تحديد من سيتابع.",
+     "source": "Cambridge Dictionary – offline"
+    },
+    {
+     "q": "ماذا يعني ETA في رسالة عمل؟",
+     "options": [
+      "الوقت المتوقع للوصول أو الإنجاز",
+      "رقم الفاتورة",
+      "اسم المشروع",
+      "نوع الملف"
+     ],
+     "answer": 0,
+     "explain": "ETA اختصار Estimated Time of Arrival، ويُستخدم أيضاً للوقت المتوقع لتسليم مهمة. ويُفضل ذكر وقت محدد لا كلمة قريباً.",
+     "source": "Cambridge Business English Dictionary – ETA"
+    },
+    {
+     "q": "ماذا تعني FYI؟",
+     "options": [
+      "للتوقيع",
+      "للعلم فقط، دون طلب إجراء",
+      "للتنفيذ الفوري",
+      "للإلغاء"
+     ],
+     "answer": 1,
+     "explain": "FYI تعني للمعلومة. وإذا كان مطلوباً إجراء فيجب كتابته صريحاً لأن FYI تعني عادة لا إجراء.",
+     "source": "Cambridge Business English Dictionary – FYI"
+    },
+    {
+     "q": "ماذا تعني circle back؟",
+     "options": [
+      "إغلاق الموضوع نهائياً",
+      "إلغاء الاجتماع",
+      "العودة إلى الموضوع لاحقاً",
+      "تغيير الموضوع"
+     ],
+     "answer": 2,
+     "explain": "circle back تعني الرجوع للموضوع في وقت لاحق. ويُفضل تحديد وقت أو سبب للعودة حتى لا يُنسى.",
+     "source": "Cambridge Dictionary – circle back"
+    },
+    {
+     "q": "ماذا تعني sync في سياق العمل؟",
+     "options": [
+      "نسخ الملفات",
+      "حذف المهام",
+      "إرسال فاتورة",
+      "اجتماع قصير أو تحديث للتزامن بين الأطراف"
+     ],
+     "answer": 3,
+     "explain": "sync اختصار synchronization، وتُستخدم للاجتماع السريع أو التحديث القصير الذي يوحد المعلومات بين الفريق.",
+     "source": "Cambridge Business English Dictionary – sync"
+    },
+    {
+     "q": "ماذا تعني blocking issue؟",
+     "options": [
+      "مشكلة توقف العمل وتحتاج حلاً عاجلاً",
+      "اقتراح تحسين",
+      "سؤال عام",
+      "مشكلة بسيطة"
+     ],
+     "answer": 0,
+     "explain": "المشكلة العائقة تمنع استكمال المهمة، وتُرفع فوراً لمن يمكنه الحل. ويُفضل ذكر ما تحتاجه بالتحديد.",
+     "source": "Cambridge Business English Dictionary – blocker"
+    },
+    {
+     "q": "كيف تُصاغ جملة quick question بشكل مهني؟",
+     "options": [
+      "Quick question, answer now.",
+      "Quick question: should the report include the July figures?",
+      "I have a question, it is long.",
+      "Question, quick."
+     ],
+     "answer": 1,
+     "explain": "السؤال السريع يُكتب كاملاً ومحدداً في سطر واحد. وإضافة التفاصيل تجعل الرد ممكناً من أول مرة.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "ماذا تعني thanks for flagging؟",
+     "options": [
+      "شكراً على الملف",
+      "شكراً على الدفع",
+      "شكراً لتنبيهي إلى الأمر",
+      "شكراً على الاجتماع"
+     ],
+     "answer": 2,
+     "explain": "flagging تعني الإشارة إلى مشكلة أو ملاحظة. والشكر هنا يشجع الإبلاغ المبكر عن المشكلات.",
+     "source": "Cambridge Dictionary – flag"
+    },
+    {
+     "q": "ماذا تعني action item؟",
+     "options": [
+      "بند في الفاتورة",
+      "سؤال مفتوح",
+      "ملف مرفق",
+      "مهمة محددة يجب تنفيذها بعد اجتماع أو نقاش"
+     ],
+     "answer": 3,
+     "explain": "بند التنفيذ يحتاج مسؤولاً وموعداً. وبدون ذلك يبقى النقاش بلا نتيجة ملموسة.",
+     "source": "Harvard Business Review – Running effective meetings"
+    },
+    {
+     "q": "ماذا تعني on my radar؟",
+     "options": [
+      "الموضوع في متابعتي وسأهتم به",
+      "الموضوع منتهٍ",
+      "الموضوع مرفوض",
+      "الموضوع ليس من مسؤوليتي"
+     ],
+     "answer": 0,
+     "explain": "on my radar تعني أنك على علم بالموضوع وتتابعه. ويُفضل إضافة موعد للتحديث حتى تكون المتابعة مؤكدة.",
+     "source": "Cambridge Dictionary – radar"
+    },
+    {
+     "q": "لماذا يُنصح بالحذر في استخدام ASAP؟",
+     "options": [
+      "لأنه غير مفهوم",
+      "لأنه قد يبدو أمراً أو ضغطاً غير واضح الموعد",
+      "لأنه رسمي جداً",
+      "لأنه خطأ إملائي"
+     ],
+     "answer": 1,
+     "explain": "ASAP لا تحدد موعداً وقد تُقرأ كضغط. والأفضل ذكر موعد فعلي أو أولوية واضحة مع السبب.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "ماذا تعني let me know؟",
+     "options": [
+      "أرسل لي ملفاً",
+      "ألغِ الطلب",
+      "أخبرني برأيك أو قرارك",
+      "انتظرني"
+     ],
+     "answer": 2,
+     "explain": "let me know صيغة مهذبة لطلب الرد. ويُفضل إضافة موعد للرد حتى لا يبقى الطلب معلقاً.",
+     "source": "Cambridge Dictionary – let"
+    }
+   ]
   }
  ],
  "desc": "قواعد عملية، بريد ومحادثة مهنية، ومفردات المقابلات — الشرح بالعربية.",
