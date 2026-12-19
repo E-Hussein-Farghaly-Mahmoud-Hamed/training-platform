@@ -561,6 +561,1854 @@
      "source": "Purdue OWL — Grammar · owl.purdue.edu/owl/general_writing/grammar/index.html"
     }
    ]
+  },
+  {
+   "id": "grammar-4",
+   "title": "أزمنة الإنجليزية المتقدمة",
+   "questions": [
+    {
+     "q": "By the time we arrived, the meeting ___.",
+     "options": [
+      "had started",
+      "started",
+      "has started",
+      "was starting"
+     ],
+     "answer": 0,
+     "explain": "الماضى التام (Past Perfect) يُستخدم لحدث سبق حدثًا ماضيًا آخر؛ الاجتماع بدأ قبل وصولنا.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "She ___ TV when the phone rang.",
+     "options": [
+      "watched",
+      "was watching",
+      "watches",
+      "has watched"
+     ],
+     "answer": 1,
+     "explain": "الماضى المستمر (Past Continuous) يصف حدثًا ممتدًا قاطعه حدث ماضٍ قصير.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "He ___ for the same company for ten years and is still there.",
+     "options": [
+      "worked",
+      "works",
+      "has been working",
+      "is working"
+     ],
+     "answer": 2,
+     "explain": "المضارع التام المستمر (Present Perfect Continuous) يربط فعلًا بدأ فى الماضى وما زال مستمرًا مع التركيز على المدة.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Next year, I ___ in this job for a decade.",
+     "options": [
+      "will work",
+      "will be working",
+      "have worked",
+      "will have been working"
+     ],
+     "answer": 3,
+     "explain": "المستقبل التام المستمر (Future Perfect Continuous) يصف مدة تستمر حتى نقطة فى المستقبل.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "When I was a child, I ___ swim across the pool.",
+     "options": [
+      "could",
+      "must",
+      "may",
+      "can"
+     ],
+     "answer": 0,
+     "explain": "could تعبّر عن القدرة فى الماضى، وcan للحاضر (Past Ability).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "Look at those clouds! It ___ rain.",
+     "options": [
+      "would",
+      "is going to",
+      "will",
+      "shall"
+     ],
+     "answer": 1,
+     "explain": "be going to تُستخدم للتنبؤ المبنى على دليل مرئى حاضر، بخلاف will للتنبؤ أو القرار اللحظى.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "While she ___ the report, the power went out.",
+     "options": [
+      "writes",
+      "had written",
+      "was writing",
+      "has written"
+     ],
+     "answer": 2,
+     "explain": "while يتبعها ماضٍ مستمر للتعبير عن حدث ممتد قاطعه حدث آخر (Past Continuous with while).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "He said he ___ finished the task the day before.",
+     "options": [
+      "was",
+      "have",
+      "has",
+      "had"
+     ],
+     "answer": 3,
+     "explain": "فى الكلام المنقول (Reported Speech) يُحوَّل الماضى التام إلى الماضى التام نفسه، والمضارع التام إلى ماضٍ تام.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "I ___ my keys, so I couldn't open the door.",
+     "options": [
+      "had lost",
+      "lost",
+      "have lost",
+      "lose"
+     ],
+     "answer": 0,
+     "explain": "الماضى التام يوضح أن فقدان المفاتيح سبق عدم القدرة على فتح الباب (Past Perfect for Prior Action).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "It's the first time I ___ such a large project.",
+     "options": [
+      "handled",
+      "have handled",
+      "handle",
+      "had handled"
+     ],
+     "answer": 1,
+     "explain": "بعد «It's the first time» يُستخدم المضارع التام (Present Perfect) للتعبير عن تجربة حتى الآن.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "She ___ in London for two years before she moved to Cairo.",
+     "options": [
+      "has lived",
+      "lives",
+      "had lived",
+      "lived"
+     ],
+     "answer": 2,
+     "explain": "الماضى التام يصف مدة سبقت حدثًا ماضيًا آخر (الانتقال إلى القاهرة).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "As soon as he ___ the email, he replied.",
+     "options": [
+      "reads",
+      "has read",
+      "is reading",
+      "had read"
+     ],
+     "answer": 3,
+     "explain": "الماضى التام يوضح ترتيب الحدثين: القراءة أولًا ثم الرد (Sequencing with Past Perfect).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "They ___ dinner when we arrived.",
+     "options": [
+      "were having",
+      "have had",
+      "had",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "الماضى المستمر يصف ما كان جاريًا لحظة الوصول (Action in Progress).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "I'll call you when I ___ home.",
+     "options": [
+      "am getting",
+      "get",
+      "got",
+      "will get"
+     ],
+     "answer": 1,
+     "explain": "فى جملة زمنية مستقبلية (Time Clause) يُستخدم المضارع البسيط بعد when ولا يُستخدم will.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "This time tomorrow, we ___ over the Mediterranean.",
+     "options": [
+      "have flown",
+      "fly",
+      "will be flying",
+      "will fly"
+     ],
+     "answer": 2,
+     "explain": "المستقبل المستمر (Future Continuous) يصف فعلًا سيكون جاريًا فى لحظة مستقبلية محددة.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-5",
+   "title": "حروف الجر والروابط الإنجليزية",
+   "questions": [
+    {
+     "q": "She was born ___ 1990.",
+     "options": [
+      "at",
+      "by",
+      "on",
+      "in"
+     ],
+     "answer": 3,
+     "explain": "مع السنوات والأشهر نستخدم in، ومع الأيام on، ومع الساعات at (Prepositions of Time).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "The meeting is ___ Monday morning.",
+     "options": [
+      "on",
+      "at",
+      "in",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "مع الأيام والتواريخ نستخدم on، حتى مع أجزاء اليوم المرتبطة بيوم محدد (on Monday morning).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "We will meet ___ 9 o'clock.",
+     "options": [
+      "on",
+      "at",
+      "for",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "مع الساعات نستخدم at (at 9 o'clock).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "He has been waiting ___ two hours.",
+     "options": [
+      "during",
+      "since",
+      "for",
+      "from"
+     ],
+     "answer": 2,
+     "explain": "for تُستخدم مع المدة الزمنية (two hours)، وsince مع نقطة بداية (since 2019).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "The project was completed ___ time.",
+     "options": [
+      "by",
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 3,
+     "explain": "on time تعنى فى الموعد المحدد، أما in time فتعنى قبل فوات الوقت.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "___ the heavy rain, the match continued.",
+     "options": [
+      "Despite",
+      "Although",
+      "However",
+      "Because"
+     ],
+     "answer": 0,
+     "explain": "Despite يتبعها اسم أو عبارة اسمية، أما Although فيتبعها جملة كاملة (Concession).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "He passed the exam ___ he was ill.",
+     "options": [
+      "despite",
+      "although",
+      "however",
+      "because of"
+     ],
+     "answer": 1,
+     "explain": "although يربط جملة كاملة ويعبر عن التناقض، وdespite يتبعها اسم.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "I stayed at home ___ I was tired.",
+     "options": [
+      "so",
+      "despite",
+      "because",
+      "although"
+     ],
+     "answer": 2,
+     "explain": "because تعبر عن السبب وتتبعها جملة كاملة (Reason Clause).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "She studies hard ___ she can pass the exam.",
+     "options": [
+      "unless",
+      "although",
+      "because",
+      "so that"
+     ],
+     "answer": 3,
+     "explain": "so that تعبر عن الهدف وتتبعها جملة، وغالبًا مع can أو could (Purpose Clause).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "___ you finish early, call me.",
+     "options": [
+      "If",
+      "Despite",
+      "Although",
+      "Unless"
+     ],
+     "answer": 0,
+     "explain": "If تعبر عن شرط، وUnless تعنى «إن لم» أى شرطًا منفيًا.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "Neither Ahmed ___ Sara attended the meeting.",
+     "options": [
+      "or",
+      "nor",
+      "but",
+      "and"
+     ],
+     "answer": 1,
+     "explain": "neither تُقترن بـ nor (neither … nor)، وeither تُقترن بـ or.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "He is responsible ___ the team.",
+     "options": [
+      "with",
+      "of",
+      "for",
+      "to"
+     ],
+     "answer": 2,
+     "explain": "responsible for تعنى مسؤول عن شىء، أما responsible to فتعنى مسؤول أمام شخص.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "The report consists ___ five sections.",
+     "options": [
+      "from",
+      "in",
+      "with",
+      "of"
+     ],
+     "answer": 3,
+     "explain": "consist of تعنى يتكوّن من، وهى صيغة ثابتة (Fixed Preposition).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "We arrived ___ the airport at noon.",
+     "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "مع الأماكن المحددة النقاط مثل المطار نستخدم at، ومع المدن والدول in.",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "She is interested ___ data analysis.",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "interested in هى الصيغة الثابتة للتعبير عن الاهتمام بمجال.",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-6",
+   "title": "المشتقات والمصادر فى العربية",
+   "questions": [
+    {
+     "q": "ما اسم الفاعل من الفعل «كتب»؟",
+     "options": [
+      "مكتوب",
+      "مكتب",
+      "كاتب",
+      "كتابة"
+     ],
+     "answer": 2,
+     "explain": "اسم الفاعل من الثلاثى يأتى على وزن «فاعل»: كتب → كاتب (Active Participle).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما اسم المفعول من الفعل «كتب»؟",
+     "options": [
+      "كاتب",
+      "كتابة",
+      "مكتب",
+      "مكتوب"
+     ],
+     "answer": 3,
+     "explain": "اسم المفعول من الثلاثى يأتى على وزن «مفعول»: كتب → مكتوب (Passive Participle).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المصدر من الفعل «استخدم»؟",
+     "options": [
+      "استخدام",
+      "مستخدم",
+      "مستخدم به",
+      "استخدان"
+     ],
+     "answer": 0,
+     "explain": "مصدر الفعل الخماسى والسداسى يأتى على وزن ماضيه بزيادة ألف قبل آخره: استخدم → استخدام (Verbal Noun).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما اسم المكان من الفعل «جلس»؟",
+     "options": [
+      "جليس",
+      "مجلس",
+      "جالس",
+      "جلوس"
+     ],
+     "answer": 1,
+     "explain": "اسم المكان من الثلاثى يأتى غالبًا على وزن «مفعَل»: جلس → مجلس (Noun of Place).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما اسم الآلة من الفعل «فتح»؟",
+     "options": [
+      "فتّاح",
+      "مفتوح",
+      "مفتاح",
+      "فاتح"
+     ],
+     "answer": 2,
+     "explain": "اسم الآلة من الثلاثى يأتى على أوزان منها «مفعال»: فتح → مفتاح (Noun of Instrument).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما صيغة المبالغة من الفعل «عَلِمَ» الدالة على كثرة العلم؟",
+     "options": [
+      "معلّم",
+      "معلوم",
+      "عالم",
+      "علّامة"
+     ],
+     "answer": 3,
+     "explain": "صيغ المبالغة أوزان منها «فعّالة»: عَلِمَ → علّامة، لمن يكثر منه العلم (Intensive Form).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما اسم الفاعل من الفعل «قال»؟",
+     "options": [
+      "قائل",
+      "مقال",
+      "مقول",
+      "قول"
+     ],
+     "answer": 0,
+     "explain": "اسم الفاعل من الأجوف (قال) يأتى على وزن «فاعل» مع قلب الألف همزة: قال → قائل.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما اسم المفعول من الفعل «قال»؟",
+     "options": [
+      "قول",
+      "مقول",
+      "مقالة",
+      "قائل"
+     ],
+     "answer": 1,
+     "explain": "اسم المفعول من الثلاثى على وزن «مفعول»: قال → مقول (Passive Participle).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المصدر من الفعل «انطلق»؟",
+     "options": [
+      "طلاق",
+      "انطلقان",
+      "انطلاق",
+      "منطلق"
+     ],
+     "answer": 2,
+     "explain": "مصدر الخماسى والسداسى على وزن ماضيه بزيادة ألف قبل آخره: انطلق → انطلاق.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "فى جملة «أريد أن تنجح»، ما نوع «أن تنجح»؟",
+     "options": [
+      "اسم فاعل",
+      "جملة فعلية لا محل لها",
+      "مصدر صريح",
+      "مصدر مؤول"
+     ],
+     "answer": 3,
+     "explain": "«أن» مع الفعل المضارع تؤول بمصدر (نجاحُك)، ويُعرب هنا مفعولًا به (Clausal Noun).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما اسم المفعول من الفعل «اختار»؟",
+     "options": [
+      "مختار",
+      "خائر",
+      "اختيار",
+      "مختير"
+     ],
+     "answer": 0,
+     "explain": "اسم المفعول من الأجوف غير الثلاثى يأتى على وزن «مُفتعَل»: اختار → مختار.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما اسم الفاعل من الفعل «صام»؟",
+     "options": [
+      "صيام",
+      "صائم",
+      "مصوم",
+      "صوّام"
+     ],
+     "answer": 1,
+     "explain": "اسم الفاعل من الأجوف على وزن «فاعل» مع قلب الألف همزة: صام → صائم.",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى الكلمات التالية اسم مكان؟",
+     "options": [
+      "سجود",
+      "ساجد",
+      "مسجد",
+      "مسجود"
+     ],
+     "answer": 2,
+     "explain": "«مسجد» اسم مكان من سجد على وزن «مفعِل»، أما سجود فمصدر وساجد اسم فاعل.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما المصدر من الفعل «تعلّم»؟",
+     "options": [
+      "تعليم",
+      "علامة",
+      "متعلم",
+      "تعلُّم"
+     ],
+     "answer": 3,
+     "explain": "مصدر الخماسى على وزن ماضيه: تعلّم → تعلُّم (Form V Verbal Noun).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى مما يلى ليس من المشتقات؟",
+     "options": [
+      "حرف الجر",
+      "اسم المفعول",
+      "اسم الفاعل",
+      "صيغة المبالغة"
+     ],
+     "answer": 0,
+     "explain": "المشتقات تُشتق من الفعل (فاعل، مفعول، مكان، آلة، مبالغة)، وحرف الجر كلمة مبنية لا مشتقة (Particle).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-7",
+   "title": "المبني للمجهول فى العربية والإنجليزية",
+   "questions": [
+    {
+     "q": "كيف يُبنى الفعل الماضى للمجهول فى العربية؟",
+     "options": [
+      "بزيادة ألف قبل آخره",
+      "بضم أوله وكسر ما قبل آخره",
+      "بإضافة تاء فى أوله",
+      "بفتح أوله وضم آخره"
+     ],
+     "answer": 1,
+     "explain": "الفعل الماضى المبنى للمجهول يُضم أوله ويُكسر ما قبل آخره: كَتَبَ → كُتِبَ (Arabic Passive).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى جملة «فُتح البابُ»، ما إعراب «البابُ»؟",
+     "options": [
+      "مبتدأ مرفوع",
+      "فاعل مرفوع",
+      "نائب فاعل مرفوع",
+      "مفعول به منصوب"
+     ],
+     "answer": 2,
+     "explain": "عند حذف الفاعل وبناء الفعل للمجهول يحل المفعول به محله ويُسمى نائب فاعل مرفوعًا.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "فى جملة «يُدرَّس الدرسُ»، ما إعراب «الدرسُ»؟",
+     "options": [
+      "فاعل مرفوع",
+      "خبر مقدم",
+      "مفعول به منصوب",
+      "نائب فاعل مرفوع"
+     ],
+     "answer": 3,
+     "explain": "الفعل المضارع المبنى للمجهول يُضم أوله ويُفتح ما قبل آخره، وما بعده نائب فاعل مرفوع.",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "The report ___ by the team last week.",
+     "options": [
+      "was written",
+      "has wrote",
+      "wrote",
+      "is writing"
+     ],
+     "answer": 0,
+     "explain": "المبنى للمجهول فى الماضى البسيط: was/were + التصريف الثالث (Past Simple Passive).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "The bridge ___ at the moment.",
+     "options": [
+      "has repaired",
+      "is being repaired",
+      "was repairing",
+      "repairs"
+     ],
+     "answer": 1,
+     "explain": "المضارع المستمر المبنى للمجهول: is/are being + التصريف الثالث (Present Continuous Passive).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "The results ___ tomorrow.",
+     "options": [
+      "announce",
+      "will announce",
+      "will be announced",
+      "are announcing"
+     ],
+     "answer": 2,
+     "explain": "المستقبل المبنى للمجهول: will be + التصريف الثالث (Future Passive).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "The email ___ already ___ to all staff.",
+     "options": [
+      "is … sending",
+      "was … send",
+      "has … sent",
+      "has … been sent"
+     ],
+     "answer": 3,
+     "explain": "المضارع التام المبنى للمجهول: has/have been + التصريف الثالث (Present Perfect Passive).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما الفرق الأساسى بين المبني للمعلوم والمبني للمجهول؟",
+     "options": [
+      "المعلوم يذكر الفاعل، والمجهول يحذفه أو يجعله غير معروف",
+      "لا فرق فى المعنى والإعراب",
+      "المعلوم يستخدم مع الماضى فقط",
+      "المجهول أطول دائمًا"
+     ],
+     "answer": 0,
+     "explain": "فى المعلوم يُنسب الفعل إلى فاعله صريحًا، وفى المجهول يُحذف الفاعل ويحل المفعول به محله (Voice).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "متى يُفضّل استخدام المبني للمجهول فى الكتابة العلمية؟",
+     "options": [
+      "عندما نريد إخفاء المسؤولية",
+      "عندما يكون الفاعل غير معروف أو غير مهم مقارنة بالحدث",
+      "دائمًا فى كل الجمل",
+      "عندما يكون الفاعل شخصًا معروفًا"
+     ],
+     "answer": 1,
+     "explain": "المجهول يبرز الحدث أو النتيجة حين لا يهم من قام به، ويُستخدم بحذر لأنه قد يخفي المسؤولية (Scientific Register).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "حوّل إلى المجهول: «The engineer tested the system.»",
+     "options": [
+      "The system tested the engineer.",
+      "The system is testing the engineer.",
+      "The system was tested by the engineer.",
+      "The engineer was tested the system."
+     ],
+     "answer": 2,
+     "explain": "المفعول به يصبح مبتدأ، والفعل فى الماضى البسيط المجهول was + التصريف الثالث، والفاعل يُضاف بـ by إن لزم (Passive Transformation).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "كيف يُبنى الفعل المضارع للمجهول فى العربية؟",
+     "options": [
+      "بإضافة ياء فى آخره",
+      "بكسر أوله وضم آخره",
+      "بزيادة ميم فى أوله",
+      "بضم أوله وفتح ما قبل آخره"
+     ],
+     "answer": 3,
+     "explain": "المضارع المبنى للمجهول يُضم أوله ويُفتح ما قبل آخره: يَكتُب → يُكتَب.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "متى يصح بناء الفعل اللازم للمجهول فى العربية؟",
+     "options": [
+      "إذا اتصل به جار ومجرور أو ظرف، نحو «جُلِسَ عليه»",
+      "لا يصح أبدًا",
+      "إذا كان فى المضارع فقط",
+      "دائمًا بلا شرط"
+     ],
+     "answer": 0,
+     "explain": "الفعل اللازم لا مفعول به له، فيُبنى للمجهول مع جار ومجرور أو ظرف يقوم مقام نائب الفاعل.",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "The problem ___ solved yet.",
+     "options": [
+      "wasn't being",
+      "hasn't been",
+      "hasn't",
+      "isn't been"
+     ],
+     "answer": 1,
+     "explain": "النفى فى المضارع التام المجهول: hasn't/haven't been + التصريف الثالث (Negative Passive).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل التالية مبنية للمجهول؟",
+     "options": [
+      "They will approve the plan.",
+      "The committee is meeting now.",
+      "The plan was approved unanimously.",
+      "The committee approved the plan."
+     ],
+     "answer": 2,
+     "explain": "الجملة التى لا تذكر فاعلًا ويأتى فعلها بصيغة be + التصريف الثالث هى المبنية للمجهول (Passive Voice).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا قد يُقلل المبني للمجهول من وضوح المسؤولية فى تقارير العمل؟",
+     "options": [
+      "لأنه يطول الجملة",
+      "لأنه يستخدم الفعل الماضى",
+      "لأنه يمنع استخدام الأسماء",
+      "لأنه يخفى من قام بالفعل فيصعب تتبع المسؤول"
+     ],
+     "answer": 3,
+     "explain": "حذف الفاعل يجعل الجملة غامضة المسؤولية، لذا يُفضَّل المعلوم عندما يهم تحديد المسؤول (Accountability in Writing).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    }
+   ]
+  },
+  {
+   "id": "grammar-8",
+   "title": "الكتابة الرسمية والترقيم المتقدم",
+   "questions": [
+    {
+     "q": "ما علامة الترقيم المناسبة للفصل بين جملتين مستقلتين بينهما علاقة وثيقة فى الإنجليزية؟",
+     "options": [
+      "الفاصلة المنقوطة (Semicolon)",
+      "علامة التعجب",
+      "الفاصلة العادية",
+      "الشرطة"
+     ],
+     "answer": 0,
+     "explain": "الفاصلة المنقوطة تربط جملتين مستقلتين بدون رابط صريح (Semicolon).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "ما الاستخدام الصحيح للنقطتين الرأسيتين (Colon) فى الإنجليزية؟",
+     "options": [
+      "فى نهاية كل فقرة",
+      "بعد جملة تامة لتقديم تفصيل أو قائمة",
+      "بعد الفعل مباشرة",
+      "بدلًا من الفاصلة"
+     ],
+     "answer": 1,
+     "explain": "النقطتان تُقدمان تفسيرًا أو قائمة أو مثالًا بعد جملة تامة (Colon Usage).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "أى الصيغتين صحيحة فى: «___ a good idea»؟",
+     "options": [
+      "Its",
+      "It is'",
+      "It's",
+      "Its'"
+     ],
+     "answer": 2,
+     "explain": "It's اختصار It is، أما its فتعنى ملكية بلا فاصلة عليا (Apostrophe Rules).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "فى العربية، ما علامة الفصل الصحيحة بين عناصر الجملة أو الجمل القصيرة؟",
+     "options": [
+      "الفاصلة الإنجليزية (,)",
+      "الفاصلة المنقوطة (;)",
+      "الشرطة المائلة (/) ",
+      "الفاصلة العربية (،)"
+     ],
+     "answer": 3,
+     "explain": "الفاصلة العربية «،» هى المعيار فى الطباعة العربية، وتُكتب ملتصقة بالكلمة السابقة (Arabic Comma).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    },
+    {
+     "q": "أى الكلمات التالية مكتوبة كتابة صحيحة؟",
+     "options": [
+      "اجتماع",
+      "إجتماع",
+      "إجتماعاً",
+      "إجتماعات"
+     ],
+     "answer": 0,
+     "explain": "«اجتماع» مصدر خماسى من «اجتمع»، وهمزته همزة وصل تُكتب ألفًا بلا همزة (Hamzat Wasl).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    },
+    {
+     "q": "لماذا يُنصح بالجمل القصيرة فى الكتابة الرسمية؟",
+     "options": [
+      "لأنها تزيد عدد الكلمات",
+      "لأنها أوضح وأقل عرضة للبس فى المعنى",
+      "لأنها تُلزم باستخدام المجهول",
+      "لأنها تبدو أكثر عمقًا"
+     ],
+     "answer": 1,
+     "explain": "الجملة القصيرة تحمل فكرة واحدة، فتسهل القراءة والدقة (Plain Language).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "أى مما يلى علامة على أسلوب غير رسمى فى بريد عمل؟",
+     "options": [
+      "تحديد الطلب فى الفقرة الأولى",
+      "استخدام التحية الرسمية",
+      "استخدام العامية والاختصارات مثل «ثانكس»",
+      "كتابة الموضوع بوضوح"
+     ],
+     "answer": 2,
+     "explain": "العامية والاختصارات الدارجة تناسب المحادثات السريعة لا المراسلات الرسمية (Register).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "ما البديل الرسمى الأنسب لكلمة «عشان» فى تقرير؟",
+     "options": [
+      "بص",
+      "عشان كده",
+      "علشان خاطر",
+      "بسبب / لأن"
+     ],
+     "answer": 3,
+     "explain": "«لأن» أو «بسبب» تحافظ على المستوى الرسمى، والعامية تُستبعد من التقارير (Formal Register).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    },
+    {
+     "q": "فى الكتابة الرسمية الإنجليزية، كيف يُكتب عدد فى بداية الجملة؟",
+     "options": [
+      "بالحروف",
+      "بالأرقام كما هو",
+      "بصيغة كسرية",
+      "بين قوسين"
+     ],
+     "answer": 0,
+     "explain": "الأعداد فى بداية الجملة تُكتب بالحروف لتجنب الالتباس، أو تُعاد صياغة الجملة (Numbers in Formal Writing).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل استخدام لعلامتى التنصيص فى النص العربى الرسمى؟",
+     "options": [
+      "تركها للعناوين فقط",
+      "استخدام «...» أو \"...\" مع الاتساق فى الاختيار",
+      "استخدامها لكل كلمة مهمة",
+      "استخدام الأقواس بدلًا منها"
+     ],
+     "answer": 1,
+     "explain": "التنصيص يحدد الاقتباس الحرفى أو المصطلح، والاتساق فى الشكل أهم من نوع العلامة (Quotation Marks).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    },
+    {
+     "q": "فى بريد رسمى، أين تُكتب جملة الطلب الأساسية؟",
+     "options": [
+      "فى آخر سطر بعد التوقيع",
+      "فى سطر الموضوع فقط",
+      "فى الفقرة الأولى بعد التحية",
+      "فى المرفقات فقط"
+     ],
+     "answer": 2,
+     "explain": "الطلب فى البداية يحترم وقت القارئ ويقلل احتمالات سوء الفهم (Email Structure).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالتكرار الحشوى (Redundancy) فى الكتابة الرسمية؟",
+     "options": [
+      "إعادة الفكرة بشرح أوضح",
+      "ترتيب الأفكار",
+      "تلخيص النص",
+      "تكرار المعنى نفسه بألفاظ مختلفة بلا فائدة"
+     ],
+     "answer": 3,
+     "explain": "التكرار الحشوى يطيل النص ويضعف وضوحه، ويُعالج بحذف المترادفات الزائدة (Redundancy).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "أى الصياغتين أوضح فى تقرير عمل: «تم إنجاز العمل بواسطة الفريق» أم «أنجز الفريق العمل»؟",
+     "options": [
+      "الثانية أوضح وأقصر",
+      "الأولى أوضح",
+      "متساويتان",
+      "الأولى أصح نحويًا فقط"
+     ],
+     "answer": 0,
+     "explain": "المبنى للمعلوم أقصر وأوضح فى تحديد من أنجز العمل (Active Voice for Clarity).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "ما علامة الترقيم التى تُستخدم لإدراج معلومة إضافية أو توضيح داخل الجملة؟",
+     "options": [
+      "الفاصلة المنقوطة",
+      "الأقواس",
+      "علامة التعجب",
+      "النقطتان"
+     ],
+     "answer": 1,
+     "explain": "الأقواس تحتوى معلومة ثانوية لا تؤثر فى بنية الجملة الأساسية (Parentheses).",
+     "source": "Purdue OWL — Punctuation and grammar resources · owl.purdue.edu"
+    },
+    {
+     "q": "أى مما يلى يُعد خطأً فى الكتابة الرسمية العربية؟",
+     "options": [
+      "استخدام النقطتين الرأسيتين قبل القائمة",
+      "الالتزام بعلامات الترقيم",
+      "إهمال مسافة بعد علامة الترقيم",
+      "استخدام الفاصلة العربية"
+     ],
+     "answer": 2,
+     "explain": "إهمال المسافة بعد علامة الترقيم يجعل النص ملتصقًا ويصعب قراءته، والمسافة تلزم بعد العلامة (Spacing).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    }
+   ]
+  },
+  {
+   "id": "grammar-9",
+   "title": "الأفعال: الصحيح والمعتل والإعلال",
+   "questions": [
+    {
+     "q": "ما نوع الفعل «وعد» من حيث الصحة والاعتلال؟",
+     "options": [
+      "مثال (أوله حرف علة)",
+      "ناقص",
+      "صحيح سالم",
+      "أجوف"
+     ],
+     "answer": 0,
+     "explain": "الفعل المثال ما كانت فاؤه حرف علة، و«وعد» أوله واو (Assimilated Verb).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما نوع الفعل «قال»؟",
+     "options": [
+      "صحيح مهموز",
+      "أجوف (وسطه حرف علة)",
+      "مضعف",
+      "ناقص"
+     ],
+     "answer": 1,
+     "explain": "الفعل الأجوف ما كانت عينه حرف علة، وأصل «قال» قَوَلَ فقلبت الواو ألفًا (Hollow Verb).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما نوع الفعل «دعا»؟",
+     "options": [
+      "أجوف",
+      "مثال",
+      "ناقص (آخره حرف علة)",
+      "صحيح سالم"
+     ],
+     "answer": 2,
+     "explain": "الفعل الناقص ما كانت لامه حرف علة، و«دعا» أصلها دَعَوَ (Defective Verb).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما نوع الفعل «شدّ»؟",
+     "options": [
+      "أجوف",
+      "مهموز",
+      "ناقص",
+      "مضعف (تضعيف العين واللام)"
+     ],
+     "answer": 3,
+     "explain": "المضعف ما تكرر أحد أصوله، وأصل «شدّ» شَدَدَ فدخل التضعيف (Doubled Verb).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أى الأفعال التالية صحيح سالم؟",
+     "options": [
+      "كتب",
+      "رمى",
+      "وعد",
+      "قال"
+     ],
+     "answer": 0,
+     "explain": "«كتب» خلت أصوله من حروف العلة والهمزة والتضعيف، فهو صحيح سالم (Sound Verb).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى الفعل «باع»، ما أصل الألف؟",
+     "options": [
+      "لا أصل لها",
+      "ياء",
+      "واو",
+      "همزة"
+     ],
+     "answer": 1,
+     "explain": "أصل «باع» بَيَعَ، فقلبت الياء ألفًا لتحركها وانفتاح ما قبلها (Origin of the Alif).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما نوع الفعل «اجتمع»؟",
+     "options": [
+      "معتل مثال",
+      "معتل ناقص",
+      "صحيح سالم",
+      "معتل أجوف"
+     ],
+     "answer": 2,
+     "explain": "أصول «اجتمع» ج م ع وكلها صحيحة، فهو صحيح سالم وإن كان مزيدًا بحرفى زيادة (Sound, Augmented).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى الأفعال التالية لازم (لا ينصب مفعولًا به)؟",
+     "options": [
+      "فتح",
+      "كتب",
+      "قرأ",
+      "جلس"
+     ],
+     "answer": 3,
+     "explain": "«جلس» فعل لازم يكتفى بفاعله، أما فتح وكتب وقرأ فأفعال متعدية (Intransitive Verb).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما فعل الأمر من الفعل «كتب»؟",
+     "options": [
+      "اكتب",
+      "كاتب",
+      "يكتب",
+      "مكتوب"
+     ],
+     "answer": 0,
+     "explain": "فعل الأمر يُبنى من المضارع بعد حذف حرف المضارعة: يكتب ← اكتب (Imperative).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما الفعل المضارع من «قال»؟",
+     "options": [
+      "قائل",
+      "يقول",
+      "قال يقول",
+      "يقال"
+     ],
+     "answer": 1,
+     "explain": "مضارع «قال» هو «يقول» على وزن يفعل بعد رد الألف إلى أصلها الواو (Present Tense).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما الفعل الماضى من «يسير»؟",
+     "options": [
+      "مسار",
+      "يسر",
+      "سار",
+      "سير"
+     ],
+     "answer": 2,
+     "explain": "ماضى «يسير» هو «سار» من أصل س ي ر، والألف منقلبة عن الياء (Past Tense).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما نوع الفعل «استخرج»؟",
+     "options": [
+      "مضعف",
+      "معتل مثال",
+      "معتل ناقص",
+      "صحيح سالم مزيد بحرفين"
+     ],
+     "answer": 3,
+     "explain": "أصوله خ ج ر صحيحة، وزيد فيه السين والتاء والألف، فهو صحيح سالم مزيد بحرفين (Augmented Sound Verb).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما الفعل المعتل الناقص؟",
+     "options": [
+      "ما كان آخره حرف علة",
+      "ما كان مضعفًا",
+      "ما كان أوله حرف علة",
+      "ما كان وسطه حرف علة"
+     ],
+     "answer": 0,
+     "explain": "الناقص ما كانت لامه (آخره) حرف علة مثل دعا ورمى ورضى (Defective).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «رمى الولدُ الكرةَ»، ما نوع «رمى» من حيث التعدى؟",
+     "options": [
+      "لازم",
+      "متعدٍ",
+      "مبنى للمجهول",
+      "فعل أمر"
+     ],
+     "answer": 1,
+     "explain": "«رمى» نصب مفعولًا به («الكرة») فهو متعدٍ (Transitive).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما وزن الفعل «استخدم»؟",
+     "options": [
+      "فَعَلَ",
+      "تفعّل",
+      "استفعل",
+      "افتعل"
+     ],
+     "answer": 2,
+     "explain": "«استخدم» على وزن استفعل بزيادة السين والتاء والألف (Verb Form X).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-10",
+   "title": "الأساليب: الاستفهام والنفى والشرط",
+   "questions": [
+    {
+     "q": "ما أداة الاستفهام الخاصة بالزمان؟",
+     "options": [
+      "كيف",
+      "من",
+      "أين",
+      "متى"
+     ],
+     "answer": 3,
+     "explain": "«متى» للسؤال عن الزمان، و«أين» للمكان و«من» للعاقل (Interrogative).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما أداة الاستفهام الخاصة بالمكان؟",
+     "options": [
+      "أين",
+      "هل",
+      "متى",
+      "ما"
+     ],
+     "answer": 0,
+     "explain": "«أين» للسؤال عن المكان (Interrogative of Place).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما أداة الاستفهام التى تُستخدم للسؤال عن العاقل؟",
+     "options": [
+      "كم",
+      "من",
+      "ما",
+      "ماذا"
+     ],
+     "answer": 1,
+     "explain": "«من» للعاقل، و«ما» لغير العاقل غالبًا (Interrogative Pronoun).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما وظيفة «هل» فى الاستفهام؟",
+     "options": [
+      "السؤال عن سبب",
+      "السؤال عن عدد",
+      "السؤال الذى يُجاب بنعم أو لا",
+      "السؤال عن زمان"
+     ],
+     "answer": 2,
+     "explain": "«هل» حرف استفهام يُطلب به التصديق (Yes/No Question).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ماذا تفعل «لم» بالفعل المضارع؟",
+     "options": [
+      "تنصبه",
+      "ترفعه",
+      "تجزمه وتنفى المستقبل",
+      "تجزمه وتنفى الحدث فى الماضى"
+     ],
+     "answer": 3,
+     "explain": "«لم» حرف جزم ونفى يقلب معنى المضارع إلى الماضى المنفى: لم يكتب (Negation of the Past).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ماذا تفعل «لن» بالفعل المضارع؟",
+     "options": [
+      "تنصبه وتنفى الحدث فى المستقبل",
+      "تجزمه",
+      "ترفعه",
+      "لا تؤثر فيه"
+     ],
+     "answer": 0,
+     "explain": "«لن» حرف نصب ونفى يفيد نفى المستقبل: لن أكتب (Future Negation).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "فى «لا تكتب على الجدار»، ما نوع «لا»؟",
+     "options": [
+      "استفهامية",
+      "ناهية جازمة",
+      "زائدة",
+      "نافية"
+     ],
+     "answer": 1,
+     "explain": "«لا» الناهية تجزم المضارع وتفيد النهى عن الفعل (Prohibitive).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى أداة تُستخدم للتمنى؟",
+     "options": [
+      "لعل",
+      "لكن",
+      "ليت",
+      "إن"
+     ],
+     "answer": 2,
+     "explain": "«ليت» للتمنى، و«لعل» للترجى (Hope and Wish).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما الأداة التى تفيد الترجى (توقع أمر محبوب)؟",
+     "options": [
+      "ليت",
+      "لا",
+      "لم",
+      "لعل"
+     ],
+     "answer": 3,
+     "explain": "«لعل» تفيد الترجى، وتنصب المبتدأ وترفع الخبر مثل أخوات إن (Apprehension).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «إن تجتهد تنجح»، ما نوع «إن»؟",
+     "options": [
+      "شرطية جازمة",
+      "توكيدية",
+      "زائدة",
+      "نافية"
+     ],
+     "answer": 0,
+     "explain": "«إن» الشرطية تجزم فعل الشرط وجوابه: تجتهدْ، تنجحْ (Conditional Particle).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما الفرق بين أسلوب الأمر والنهى؟",
+     "options": [
+      "الأمر للماضى والنهى للمضارع فقط",
+      "الأمر طلب الفعل والنهى طلب تركه",
+      "لا فرق بينهما",
+      "النهى للاستفهام"
+     ],
+     "answer": 1,
+     "explain": "الأمر طلب إتيان الفعل (اكتب)، والنهى طلب الكف عنه (لا تكتب) (Command and Prohibition).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «ما أجمل السماء!»، ما نوع الأسلوب؟",
+     "options": [
+      "استفهام",
+      "شرط",
+      "تعجب",
+      "نهى"
+     ],
+     "answer": 2,
+     "explain": "صيغة «ما أفعل» من صيغ التعجب القياسية (Exclamation).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "فى «نعم الطالبُ المجتهد»، ما نوع الأسلوب؟",
+     "options": [
+      "ذم",
+      "قسم",
+      "تعجب",
+      "مدح"
+     ],
+     "answer": 3,
+     "explain": "«نعم» فعل مدح، و«بئس» فعل ذم (Praise and Blame).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «واللهِ لأجتهدنّ»، ما نوع الأسلوب؟",
+     "options": [
+      "قسم",
+      "شرط",
+      "استفهام",
+      "تمنى"
+     ],
+     "answer": 0,
+     "explain": "«والله» أسلوب قسم، وجوابه يؤكد باللام والنون (Oath).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى أسلوب الشرط؟",
+     "options": [
+      "إن تدرس فنجحت",
+      "إن تدرس تنجح",
+      "إن تدرس ستنجح دائمًا",
+      "إن درست ستنجح"
+     ],
+     "answer": 1,
+     "explain": "الأصل أن يُجزم فعل الشرط والجواب: إن تدرسْ تنجحْ، والجواب المقترن بالفاء له حكم آخر (Conditional Sentence).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-11",
+   "title": "الضمائر والأسماء الموصولة والإشارة",
+   "questions": [
+    {
+     "q": "ما ضمير المتكلم المفرد؟",
+     "options": [
+      "هو",
+      "نحن",
+      "أنا",
+      "أنت"
+     ],
+     "answer": 2,
+     "explain": "«أنا» للمتكلم المفرد، و«نحن» للمتكلم الجمع (First Person Pronoun).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما ضمير المخاطب المفرد المذكر؟",
+     "options": [
+      "هو",
+      "هم",
+      "أنا",
+      "أنتَ"
+     ],
+     "answer": 3,
+     "explain": "«أنتَ» للمخاطب المفرد المذكر، و«أنتِ» للمؤنث (Second Person).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "فى «كتابه جديد»، ما الضمير المتصل؟",
+     "options": [
+      "الهاء",
+      "الواو",
+      "الكاف",
+      "التاء"
+     ],
+     "answer": 0,
+     "explain": "الهاء ضمير متصل فى محل جر بالإضافة يعود على الغائب (Attached Pronoun).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما اسم الإشارة للمفرد المؤنث القريب؟",
+     "options": [
+      "أولئك",
+      "هذه",
+      "ذلك",
+      "هذا"
+     ],
+     "answer": 1,
+     "explain": "«هذه» للمفرد المؤنث القريب، و«تلك» للبعيد (Demonstrative).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما الاسم الموصول للجمع المذكر؟",
+     "options": [
+      "اللاتى",
+      "التى",
+      "الذين",
+      "الذى"
+     ],
+     "answer": 2,
+     "explain": "«الذين» للجمع المذكر، و«اللاتى/اللائى» لجمع المؤنث (Relative Pronoun).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما الاسم الموصول للمفرد المؤنث؟",
+     "options": [
+      "الذين",
+      "اللذان",
+      "الذى",
+      "التى"
+     ],
+     "answer": 3,
+     "explain": "«التى» للمفرد المؤنث، و«اللتان» للمثنى المؤنث (Relative Pronoun).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أكمل: The man ___ called you is my boss.",
+     "options": [
+      "who",
+      "which",
+      "whom",
+      "whose"
+     ],
+     "answer": 0,
+     "explain": "who تُستخدم للعاقل فى محل الفاعل، وwhich لغير العاقل (Relative Pronoun).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أكمل: The book ___ I bought yesterday is useful.",
+     "options": [
+      "where",
+      "which",
+      "who",
+      "whose"
+     ],
+     "answer": 1,
+     "explain": "which تعود على غير العاقل، ويمكن حذفها لأنها مفعول به (Relative Pronoun).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أكمل: The student ___ bag was stolen reported it.",
+     "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "whose تفيد الملكية وتأتى قبل الاسم المملوك (Possessive Relative).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أكمل: She finished the report ___.",
+     "options": [
+      "she",
+      "her",
+      "hers",
+      "herself"
+     ],
+     "answer": 3,
+     "explain": "الضمير الانعكاسى herself يعود على الفاعل نفسه (Reflexive Pronoun).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما ضمير الغائب المؤنث المفرد؟",
+     "options": [
+      "هى",
+      "هنّ",
+      "هما",
+      "هو"
+     ],
+     "answer": 0,
+     "explain": "«هى» للغائب المفرد المؤنث (Third Person Feminine).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «أكتبُ الدرسَ»، ما الضمير المستتر؟",
+     "options": [
+      "أنت",
+      "أنا",
+      "هو",
+      "نحن"
+     ],
+     "answer": 1,
+     "explain": "الفاعل ضمير مستتر تقديره «أنا» لأن الفعل للمتكلم المفرد (Hidden Pronoun).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "فى «جاء الذى نجح»، ما إعراب «الذى»؟",
+     "options": [
+      "مفعول به منصوب",
+      "نعت مجرور",
+      "اسم موصول مبنى فى محل رفع فاعل",
+      "مبتدأ مرفوع"
+     ],
+     "answer": 2,
+     "explain": "الاسم الموصول مبنى، ويُعرب بحسب موقعه، وهنا فاعل «جاء» (Relative Clause).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أكمل: I remember the day ___ we first met.",
+     "options": [
+      "whose",
+      "who",
+      "which",
+      "when"
+     ],
+     "answer": 3,
+     "explain": "when تُستخدم للزمان، وwhere للمكان (Relative Adverb).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما اسم الإشارة للجمع البعيد؟",
+     "options": [
+      "أولئك",
+      "هؤلاء",
+      "تلك",
+      "هذا"
+     ],
+     "answer": 0,
+     "explain": "«أولئك» للجمع البعيد، و«هؤلاء» للجمع القريب (Demonstrative Plural).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-12",
+   "title": "العدد والمعدود والمطابقة",
+   "questions": [
+    {
+     "q": "كيف يُستعمل العدد من 3 إلى 10 مع المعدود؟",
+     "options": [
+      "يطابقه فى التذكير والتأنيث",
+      "يخالفه فى التذكير والتأنيث",
+      "لا يتأثر",
+      "يأتى بصيغة واحدة دائمًا"
+     ],
+     "answer": 1,
+     "explain": "الأعداد من 3 إلى 10 تخالف المعدود: ثلاثة كتب، ثلاث طالبات (Number Agreement).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى العبارات صحيحة؟",
+     "options": [
+      "خمس طالبًا",
+      "خمسة طالبة",
+      "خمس طالبات",
+      "خمسة طالبات"
+     ],
+     "answer": 2,
+     "explain": "«طالبات» مؤنث فيأتى العدد بصيغة المذكر «خمس»، لأن العدد يخالف المعدود من 3 إلى 10.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أى العبارات صحيحة مع العدد 3 والمعدود «كتب»؟",
+     "options": [
+      "ثلاث كتب",
+      "ثلاث كتابًا",
+      "ثلاثة كتاب",
+      "ثلاثة كتب"
+     ],
+     "answer": 3,
+     "explain": "«كتب» مذكر فيأتى العدد مؤنثًا: ثلاثة كتب، والمعدود جمع مجرور بالإضافة.",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "كيف يأتى العدد 11 و12 مع المعدود؟",
+     "options": [
+      "يطابق جزآه المعدود",
+      "يخالف أوله ويطابق ثانيه",
+      "يخالف جزآه المعدود",
+      "لا قاعدة له"
+     ],
+     "answer": 0,
+     "explain": "أحد عشر كتابًا، إحدى عشرة طالبة: الجزآن يطابقان المعدود (Eleven and Twelve).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أى العبارات صحيحة مع العدد 13 والمعدود «كتاب»؟",
+     "options": [
+      "ثلاث عشر كتابًا",
+      "ثلاثة عشر كتابًا",
+      "ثلاثة عشر كتب",
+      "ثلاث عشرة كتابًا"
+     ],
+     "answer": 1,
+     "explain": "فى الأعداد من 13 إلى 19 يخالف الجزء الأول المعدود ويطابق الجزء الثانى: ثلاثة عشر كتابًا.",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "كيف تُستعمل ألفاظ العقود (20، 30، … 90)؟",
+     "options": [
+      "تطابق المعدود دائمًا",
+      "تخالف المعدود دائمًا",
+      "لا تتغير صورتها مع المذكر والمؤنث",
+      "تتغير بحسب المعدود"
+     ],
+     "answer": 2,
+     "explain": "عشرون كتابًا وعشرون طالبة: لفظ العقود لا يتغير (Tens).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما حكم المعدود بعد الأعداد من 3 إلى 10؟",
+     "options": [
+      "مثنى مرفوع",
+      "جمع مرفوع",
+      "مفرد منصوب",
+      "جمع مجرور بالإضافة"
+     ],
+     "answer": 3,
+     "explain": "ثلاثة كتبٍ: المعدود جمع مجرور بالإضافة بعد الأعداد من 3 إلى 10.",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما حكم المعدود بعد الأعداد من 11 إلى 99؟",
+     "options": [
+      "مفرد منصوب",
+      "جمع مجرور",
+      "مثنى",
+      "جمع مرفوع"
+     ],
+     "answer": 0,
+     "explain": "أحد عشر كتابًا، عشرون كتابًا: المعدود مفرد منصوب بعد الأعداد من 11 إلى 99.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أى العبارات صحيحة مع العدد 100؟",
+     "options": [
+      "مئة كتب",
+      "مئة كتاب",
+      "مائة كتب",
+      "مئة كتابًا"
+     ],
+     "answer": 1,
+     "explain": "«مئة» و«ألف» لا يتغيران، والمعدود بعدهما مفرد مجرور بالإضافة (Hundred and Thousand).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أكمل: Each of the students ___ a book.",
+     "options": [
+      "have",
+      "were",
+      "are",
+      "has"
+     ],
+     "answer": 3,
+     "explain": "Each مفرد فالفعل مفرد: has (Subject–Verb Agreement).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أكمل: The number of employees ___ increasing.",
+     "options": [
+      "is",
+      "have",
+      "were",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "«The number of» فاعلها مفرد فالفعل is، بخلاف «a number of» التى تأخذ فعلًا جمعًا (Number Agreement).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أكمل: A number of employees ___ absent today.",
+     "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+     ],
+     "answer": 1,
+     "explain": "«A number of» بمعنى «عدد من» تأخذ فعلًا جمعًا: are (Quantifier Agreement).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى العبارات صحيحة مع «كلا»؟",
+     "options": [
+      "كلا الطلاب حضر",
+      "كلا الطالب حضر",
+      "كلا الطالبين حضرا",
+      "كلا الطالبان حضرا"
+     ],
+     "answer": 2,
+     "explain": "«كلا» تأتى مضافة إلى اسم ظاهر مجرور: كلا الطالبين، وتُعرب مبتدأ (Both).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى الصيغ صحيحة للكسر «ثلاثة أرباع»؟",
+     "options": [
+      "ثلاث أربعة الفريق",
+      "ثلاثة أربع الفريق",
+      "ثلاث أرباع الفريق",
+      "ثلاثة أرباع الفريق"
+     ],
+     "answer": 3,
+     "explain": "الكسر 3/4 يُقال «ثلاثة أرباع» لأن «أرباعًا» جمع مذكر، فيأتى الجزء الأول «ثلاثة» مذكرًا (Fractions).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-13",
+   "title": "أدوات الربط والتماسك النصى",
+   "questions": [
+    {
+     "q": "ماذا تفيد الواو بين الجملتين؟",
+     "options": [
+      "الجمع المطلق دون ترتيب",
+      "الترتيب مع التعقيب",
+      "الاستدراك",
+      "التعليل"
+     ],
+     "answer": 0,
+     "explain": "الواو حرف عطف يفيد الجمع المطلق بين المعطوف والمعطوف عليه (Conjunction).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ماذا تفيد الفاء فى العطف؟",
+     "options": [
+      "التخيير",
+      "الترتيب مع التعقيب",
+      "النفى",
+      "الترتيب مع التراخى"
+     ],
+     "answer": 1,
+     "explain": "الفاء تفيد الترتيب مع التعقيب، أى بعد الأول بلا مهلة (Sequential Conjunction).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ماذا تفيد «ثم»؟",
+     "options": [
+      "التعليل",
+      "الاستدراك",
+      "الترتيب مع التراخى",
+      "الجمع المطلق"
+     ],
+     "answer": 2,
+     "explain": "«ثم» تفيد الترتيب مع التراخى الزمنى بين الحدثين (Later Sequence).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ماذا تفيد «لكن»؟",
+     "options": [
+      "الترتيب",
+      "التخيير",
+      "التعليل",
+      "الاستدراك بعد نفى أو تقرير"
+     ],
+     "answer": 3,
+     "explain": "«لكن» تستدرك ما بعدها على ما قبلها، وتنفى الحكم السابق أو تعدّله (Contrast).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ماذا تفيد «بل»؟",
+     "options": [
+      "الإضراب عن الحكم السابق",
+      "الجمع",
+      "الشرط",
+      "التعليل"
+     ],
+     "answer": 0,
+     "explain": "«بل» تُبطل الحكم السابق وتثبت ما بعدها (Correction).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ماذا تفيد «لأن»؟",
+     "options": [
+      "التخيير",
+      "التعليل",
+      "الترتيب",
+      "الاستدراك"
+     ],
+     "answer": 1,
+     "explain": "«لأن» تفيد التعليل وبيان السبب (Reason).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ماذا تفيد «حتى» فى «سِرتُ حتى وصلتُ»؟",
+     "options": [
+      "التعليل",
+      "التخيير",
+      "الغاية",
+      "النفى"
+     ],
+     "answer": 2,
+     "explain": "«حتى» تفيد الغاية أى انتهاء الحدث عند حد معين (Limit).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ماذا تفيد «أو» فى «خُذ الكتاب أو القلم»؟",
+     "options": [
+      "التعليل",
+      "الترتيب",
+      "التوكيد",
+      "التخيير"
+     ],
+     "answer": 3,
+     "explain": "«أو» تفيد التخيير أو الإباحة بين أمرين (Alternative).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "أى أداة إنجليزية تفيد التعارض بين جملتين؟",
+     "options": [
+      "however",
+      "for example",
+      "therefore",
+      "moreover"
+     ],
+     "answer": 0,
+     "explain": "however تفيد التعارض، وtherefore النتيجة، وmoreover الإضافة (Contrast Connector).",
+     "source": "Purdue OWL — Grammar and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "أى أداة إنجليزية تفيد النتيجة؟",
+     "options": [
+      "although",
+      "therefore",
+      "besides",
+      "however"
+     ],
+     "answer": 1,
+     "explain": "therefore تفيد النتيجة المنطقية، وalthough تفيد التنازل (Result Connector).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى أداة إنجليزية تفيد الإضافة؟",
+     "options": [
+      "whereas",
+      "instead",
+      "moreover",
+      "unless"
+     ],
+     "answer": 2,
+     "explain": "moreover تفيد إضافة معلومة مؤيدة، وwhereas تفيد المقابلة (Addition Connector).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى أداة إنجليزية تفيد المقابلة بين حالتين؟",
+     "options": [
+      "moreover",
+      "therefore",
+      "so",
+      "whereas"
+     ],
+     "answer": 3,
+     "explain": "whereas تقابل بين جملتين متعارضتين، وso تفيد النتيجة (Contrastive Conjunction).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ماذا تفيد «كى» فى «ذاكر كى تنجح»؟",
+     "options": [
+      "التعليل والهدف مع نصب المضارع",
+      "الاستدراك",
+      "النفى",
+      "الترتيب"
+     ],
+     "answer": 0,
+     "explain": "«كى» حرف مصدرى ونصب يفيد التعليل والهدف: كى تنجحَ (Purpose).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقصود بالتماسك النصى (Cohesion)؟",
+     "options": [
+      "عدد الفقرات",
+      "ربط الجمل بأدوات وضمائر وإحالات تجعل النص وحدة مترابطة",
+      "تنوع المفردات فقط",
+      "طول النص"
+     ],
+     "answer": 1,
+     "explain": "التماسك يتحقق بأدوات الربط والضمائر وإعادة ذكر المصطلحات والإحالة (Cohesion).",
+     "source": "Purdue OWL — Grammar and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما الخطأ فى استخدام «لكن» فى: «لكن الجو جميل» فى بداية الفقرة دون سياق سابق؟",
+     "options": [
+      "لا خطأ فيه",
+      "لأنها تفيد التخيير",
+      "لا سياق تستدرك عليه، فتُستخدم بعد حكم سابق",
+      "لأنها للتعليل"
+     ],
+     "answer": 2,
+     "explain": "الاستدراك يحتاج حكمًا سابقًا يُستدرك عليه، وإلا صار الربط معلقًا بلا مرجع (Dangling Connector).",
+     "source": "Purdue OWL — Grammar and mechanics · owl.purdue.edu"
+    }
+   ]
   }
  ],
  "desc": "قواعد عملية للعربية والإنجليزية بأمثلة وتصحيح الأخطاء الشائعة.",

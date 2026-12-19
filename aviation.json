@@ -561,6 +561,936 @@
      "source": "ICAO — Annex 2: Rules of the Air · icao.int"
     }
    ]
+  },
+  {
+   "id": "aviation-9",
+   "title": "أنواع الطائرات ومكوناتها",
+   "questions": [
+    {
+     "q": "ما الفرق الأساسى بين الطائرة ذات الجناح الثابت والطائرة ذات الجناح الدوار؟",
+     "options": [
+      "الثابتة تعتمد على سرعتها الأمامية لتوليد الرفع، والدوارة على دوران الشفرات",
+      "الثابتة لا تحتاج محركًا",
+      "الدوارة أسرع دائمًا",
+      "لا فرق بينهما"
+     ],
+     "answer": 0,
+     "explain": "جناح الطائرة الثابتة يولّد الرفع بحركة الهواء الناتجة عن سرعتها، أما المروحية فتدير شفراتها لتوليد الرفع (Fixed vs Rotary Wing).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة الجنى (Ailerons) فى الطائرة؟",
+     "options": [
+      "التحكم فى الاتجاه الأفقى",
+      "التحكم فى الدوران الجانبى حول المحور الطولى (Roll)",
+      "التحكم فى الصعود والهبوط",
+      "زيادة الدفع"
+     ],
+     "answer": 1,
+     "explain": "الجنى يحرّك الجناحين فى اتجاهين متعاكسين فيُحدث الميل الجانبى (Roll Control).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة الرافعة الأفقية (Elevator)؟",
+     "options": [
+      "التحكم فى الاتجاه (Yaw)",
+      "التحكم فى السرعة",
+      "رفع أو خفض مقدمة الطائرة (Pitch)",
+      "إحداث الدوران الجانبى"
+     ],
+     "answer": 2,
+     "explain": "الرافعة على الذيل الأفقى تتحكم فى زاوية الميل الرأسى للطائرة (Pitch Control).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة الدفة (Rudder)؟",
+     "options": [
+      "التحكم فى الرفع",
+      "التحكم فى الصعود",
+      "كبح الطائرة على المدرج",
+      "التحكم فى الاتجاه الأفقى حول المحور الرأسى (Yaw)"
+     ],
+     "answer": 3,
+     "explain": "الدفة على الذيل الرأسى تحرّف المقدمة يمينًا أو يسارًا حول المحور الرأسى (Yaw Control).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "أى مما يلى من أنواع محركات الطائرات؟",
+     "options": [
+      "المكبسى والتوربينى",
+      "الهيدروليكى",
+      "البخارى",
+      "الكهربائى فقط"
+     ],
+     "answer": 0,
+     "explain": "المحركات الشائعة: مكبسية (Piston) وتوربينية (Turboprop/Turbofan/Turboshaft)، وإلى جانبها محركات كهربائية حديثة صغيرة (Engine Types).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة التوربين فى المحرك النفاث؟",
+     "options": [
+      "ضغط الهواء فقط",
+      "إدارة الضاغط والمروحة بسحب طاقة من غازات العادم",
+      "تبريد المحرك",
+      "حرق الوقود"
+     ],
+     "answer": 1,
+     "explain": "غازات الاحتراق تدير التوربين الذى يدير الضاغط (والمروحة فى Turbofan)، فيستمر التشغيل (Turbine Function).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بمحرك Turbofan؟",
+     "options": [
+      "محرك كهربائى",
+      "محرك مكبسى",
+      "محرك نفاث بمروحة كبيرة تولّد معظم الدفع حول نواة نفاثة",
+      "محرك صاروخى"
+     ],
+     "answer": 2,
+     "explain": "معظم الدفع فى Turbofan يأتى من الهواء الذى تمرره المروحة حول النواة، وهو الأكثر استخدامًا فى الطائرات المدنية (High-bypass Turbofan).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة العتاد (Landing Gear)؟",
+     "options": [
+      "توليد الرفع",
+      "تبريد المحرك",
+      "توليد الكهرباء",
+      "دعم الطائرة على الأرض والسماح بالحركة والإقلاع والهبوط"
+     ],
+     "answer": 3,
+     "explain": "العتاد يحمل وزن الطائرة على الأرض ويُمتص الصدمات، وله أنواع ثابتة وقابلة للسحب (Landing Gear).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالطائرة الشراعية (Glider)؟",
+     "options": [
+      "طائرة تطير بلا محرك بالاستفادة من التيارات الهوائية",
+      "طائرة مائية",
+      "طائرة بلا أجنحة",
+      "طائرة بمحركين"
+     ],
+     "answer": 0,
+     "explain": "الشراعية تستمد الطاقة من الانحدار والتيارات الصاعدة، وتُقطر عادة للإقلاع (Sailplane).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة النظام الهيدروليكى فى الطائرة؟",
+     "options": [
+      "ضخ الوقود",
+      "تشغيل أسطح التحكم والعتاد والمكابح بقوة سائل مضغوط",
+      "توليد الكهرباء",
+      "تبريد الكابينة"
+     ],
+     "answer": 1,
+     "explain": "الضغط الهيدروليكى يحرّك مشغّلات العتاد والأسطح التى تحتاج قوة كبيرة (Hydraulic System).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما وظيفة المولّد (Generator/Alternator) فى الطائرة؟",
+     "options": [
+      "تبريد الكابينة",
+      "قياس الارتفاع",
+      "توليد الطاقة الكهربائية أثناء تشغيل المحرك",
+      "توليد الدفع"
+     ],
+     "answer": 2,
+     "explain": "المولّد يغذى الأنظمة الكهربائية ويشحن البطارية أثناء التشغيل (Electrical Generation).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما وظيفة وحدة الطاقة المساعدة (APU)؟",
+     "options": [
+      "توليد الرفع",
+      "قياس الضغط الجوى",
+      "زيادة سرعة الطائرة",
+      "توفير كهرباء وهواء مضغوط عند توقف المحركات الرئيسية"
+     ],
+     "answer": 3,
+     "explain": "APU محرك توربينى صغير يعمل على الأرض أو فى الجو لتشغيل الأنظمة وبدء المحركات (Auxiliary Power Unit).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة المروحة (Propeller) فى الطائرة المروحية؟",
+     "options": [
+      "تحويل دوران المحرك إلى قوة دفع",
+      "تثبيت الجناح",
+      "توليد الكهرباء",
+      "تبريد الزيت"
+     ],
+     "answer": 0,
+     "explain": "شفرات المروحة تسرّع كتلة الهواء للخلف فتنتج دفعًا (Propeller Thrust).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الفرق التشغيلى بين جناح عالى وجناح منخفض فى الطائرات الخفيفة؟",
+     "options": [
+      "الجناح المنخفض يحسن الرؤية دائمًا",
+      "الجناح العالى يحسن الرؤية والاستقرار ويقلل خطر اصطدام المروحة بالأرض",
+      "لا فرق بينهما",
+      "الجناح العالى يمنع الهبوط على المدرج"
+     ],
+     "answer": 1,
+     "explain": "الجناح العالى يرفع جسم الطائرة عن الأرض فيحسن الرؤية والسلامة الأرضية، والمنخفض يزيد الاستقرار والسرعة أحيانًا (Wing Configuration).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بنظام الوقود فى الطائرة؟",
+     "options": [
+      "نظام الاتصال",
+      "نظام الملاحة",
+      "خزانات ومضخات وأنابيب وخطوط تُوصّل الوقود للمحرك",
+      "نظام التبريد"
+     ],
+     "answer": 2,
+     "explain": "منظومة الوقود تخزن وتنقّى وتوصّل الوقود بالمعدل المطلوب لكل محرك (Fuel System).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    }
+   ]
+  },
+  {
+   "id": "aviation-10",
+   "title": "الوقود والتزود والحمل",
+   "questions": [
+    {
+     "q": "أى نوع وقود يُستخدم عادة فى الطائرات ذات المحركات المكبسية؟",
+     "options": [
+      "Jet A-1",
+      "الديزل",
+      "وقود الطهى",
+      "AVGAS 100LL"
+     ],
+     "answer": 3,
+     "explain": "AVGAS 100LL بنزين طيران منخفض الرصاص برقم أوكتان مناسب للمحركات المكبسية (Aviation Gasoline).",
+     "source": "FAA — Aviation fuel guidance (AVGAS 100LL) · faa.gov"
+    },
+    {
+     "q": "ما نوع الوقود المستخدم فى الطائرات النفاثة المدنية؟",
+     "options": [
+      "Jet A أو Jet A-1",
+      "AVGAS 100LL",
+      "الكيروسين المنزلى",
+      "بنزين 95"
+     ],
+     "answer": 0,
+     "explain": "وقود التوربينات المدنى Jet A (فى الولايات المتحدة) وJet A-1 (دوليًا) من نوع الكيروسين (Jet Fuel).",
+     "source": "IATA — Guidance on aviation fuel (Jet A/A-1) · iata.org"
+    },
+    {
+     "q": "لماذا يُستخدم Jet A-1 فى الأجواء الباردة أكثر من Jet A؟",
+     "options": [
+      "لأنه أرخص",
+      "لأن نقطة تجمده أقل",
+      "لأنه لا يحتاج فلترة",
+      "لأنه أخف"
+     ],
+     "answer": 1,
+     "explain": "Jet A-1 له نقطة تجمد أدنى (نحو −47°C) من Jet A (نحو −40°C)، فيناسب التشغيل البارد (Freeze Point).",
+     "source": "IATA — Guidance on aviation fuel (Jet A/A-1) · iata.org"
+    },
+    {
+     "q": "ما الخطر الأساسى من وجود ماء فى وقود الطائرة؟",
+     "options": [
+      "تلوين الوقود",
+      "زيادة الدفع",
+      "تجمّد الماء أو انقطاع الوقود عن المحرك",
+      "تحسين الاحتراق"
+     ],
+     "answer": 2,
+     "explain": "الماء يترسب ويتجمد فى الارتفاعات الباردة أو يصل للمحرك فيسبب اضطرابًا، لذا تُسحب عينات قبل الطيران (Fuel Contamination).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الإجراء الصحيح بعد التزود بالوقود قبل الرحلة؟",
+     "options": [
+      "الاعتماد على عدّاد المضخة فقط",
+      "إغلاق الخزانات دون فحص",
+      "تشغيل المحرك فورًا",
+      "التحقق من النوع والكمية وسحب عينة من كل خزان"
+     ],
+     "answer": 3,
+     "explain": "التحقق من النوع والكمية والعينة يكشف الخطأ أو التلوث قبل الإقلاع (Fuel Check).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالوقود غير القابل للاستخدام (Unusable Fuel)؟",
+     "options": [
+      "وقود يبقى فى الخزانات ولا يمكن للمحرك استخدامه",
+      "وقود ملوث",
+      "وقود احتياطى",
+      "وقود مخصص للإقلاع"
+     ],
+     "answer": 0,
+     "explain": "جزء من الوقود لا يصل للمحرك بسبب موضع فتحات السحب، ويُستبعد من حساب المدى (Unusable Fuel).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "لماذا يُحسب الوقود الاحتياطى قبل الرحلة؟",
+     "options": [
+      "لتقليل عدد التوقفات",
+      "لتغطية التأخير أو التحويل إلى مطار بديل",
+      "لأنه مطلوب للتوازن فقط",
+      "لزيادة وزن الطائرة"
+     ],
+     "answer": 1,
+     "explain": "الاحتياطى يضمن بديلًا عند تأخر الهبوط أو تغيّر المسار أو الطقس (Fuel Reserve).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "ما خطر التزود بوقود أكثر من الحاجة؟",
+     "options": [
+      "توفير الوقود",
+      "تحسين الاتزان دائمًا",
+      "زيادة الوزن وتقليل الأداء ومسافات الإقلاع",
+      "زيادة السرعة"
+     ],
+     "answer": 2,
+     "explain": "الوزن الزائد يرفع مسافة الإقلاع ويقلل معدل الصعود والمدى الفعلى (Over-fuelling).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة فلاتر الوقود؟",
+     "options": [
+      "قياس الكمية",
+      "تبريد الوقود",
+      "ضخ الوقود",
+      "حجز الشوائب والماء قبل وصول الوقود للمحرك"
+     ],
+     "answer": 3,
+     "explain": "الفلاتر تحمى المضخات والمحرك من الجسيمات والماء (Fuel Filters).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "لماذا يُمنع التدخين أو استخدام أجهزة قد تُحدث شرارة قرب التزود بالوقود؟",
+     "options": [
+      "لأن أبخرة الوقود قابلة للاشتعال",
+      "لأنها تُفسد العدّاد",
+      "لأنها تُغيّر نوع الوقود",
+      "لأنها تُبطئ التزود"
+     ],
+     "answer": 0,
+     "explain": "أبخرة الكيروسين والبنزين قابلة للاشتعال، وأى شرارة قد تسبب حريقًا (Fuel Vapour Hazard).",
+     "source": "NFPA — Aircraft fuelling safety · nfpa.org"
+    },
+    {
+     "q": "ما المقصود بتوازن الوقود بين الخزانات؟",
+     "options": [
+      "تسريع التزود",
+      "توزيع الوقود للحفاظ على مركز الثقل داخل حدوده",
+      "زيادة الكمية الكلية",
+      "تقليل الاحتكاك"
+     ],
+     "answer": 1,
+     "explain": "استهلاك الوقود من خزانات مختلفة يغيّر مركز الثقل، ويُدار وفق إجراءات الطائرة (Fuel Balance).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالوقود النهائى الاحتياطى (Final Reserve)؟",
+     "options": [
+      "وقود للطوارئ فقط عند الحريق",
+      "وقود للتدفئة",
+      "حد أدنى من الوقود يجب الوصول به إلى المطار",
+      "وقود للإقلاع"
+     ],
+     "answer": 2,
+     "explain": "المخزون النهائى حد أدنى يُخطط للوصول به، ويُستخدم فقط فى ظروف غير متوقعة (Final Reserve Fuel).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "ما المقصود بالتزود بالوقود جوًا؟",
+     "options": [
+      "تفريغ الوقود",
+      "التزود على المدرج",
+      "التزود من شاحنة",
+      "نقل الوقود من طائرة تزويد إلى طائرة أخرى أثناء الطيران"
+     ],
+     "answer": 3,
+     "explain": "التزود الجوى يُستخدم فى العمليات العسكرية وبعض المهام الخاصة لزيادة المدى (Aerial Refuelling).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "لماذا تُفحص جودة الوقود قبل الرحلة الأولى بعد التزود من مصدر جديد؟",
+     "options": [
+      "للتأكد من مطابقة النوع وخلوّه من التلوث والماء",
+      "لزيادة الكمية",
+      "لتقليل الوزن",
+      "لتحسين لونه"
+     ],
+     "answer": 0,
+     "explain": "الوقود غير المطابق أو الملوث قد يُعطّل المحرك، والفحص يمنع ذلك (Fuel Quality Control).",
+     "source": "IATA — Guidance on aviation fuel (Jet A/A-1) · iata.org"
+    },
+    {
+     "q": "ما وظيفة خزانات الوقود فى الأجنحة فى كثير من الطائرات؟",
+     "options": [
+      "توليد الكهرباء",
+      "تخزين الوقود مع الاستفادة من المساحة وتخفيف الأحمال على الهيكل",
+      "تبريد المحرك",
+      "زيادة الرفع"
+     ],
+     "answer": 1,
+     "explain": "خزانات الأجنحة تستغل الحجم المتاح، وتُدار بحيث لا يختل الاتزان (Wet Wing Tanks).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    }
+   ]
+  },
+  {
+   "id": "aviation-11",
+   "title": "الصيانة والصلاحية الجوية",
+   "questions": [
+    {
+     "q": "ما المقصود بشهادة الصلاحية الجوية (Airworthiness Certificate)؟",
+     "options": [
+      "تصريح تشغيل المطار",
+      "رخصة الطيار",
+      "وثيقة تؤكد أن الطائرة مطابقة لمتطلبات الصلاحية للطيران",
+      "شهادة تأمين"
+     ],
+     "answer": 2,
+     "explain": "الشهادة تصدرها سلطة الطيران المدنى وتؤكد أن الطائرة صالحة للطيران وفق معايير معتمدة (Airworthiness Certificate).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "من يصدر شهادة الصلاحية الجوية عادة؟",
+     "options": [
+      "المطار",
+      "المصنّع فقط",
+      "شركة الطيران",
+      "سلطة الطيران المدنى المختصة"
+     ],
+     "answer": 3,
+     "explain": "السلطة التنظيمية للطيران المدنى هى الجهة المخولة بإصدارها ومتابعتها (Civil Aviation Authority).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "ما المقصود بفحص A-check فى صيانة الطائرات؟",
+     "options": [
+      "فحص دورى منتظم خفيف نسبيًا",
+      "فحص عمرة كاملة للهيكل",
+      "فحص المحرك فقط",
+      "فحص وقود"
+     ],
+     "answer": 0,
+     "explain": "A-check فحص دورى يشمل بنودًا محددة فى الهيكل والأنظمة، ويُجرى على فترات قصيرة نسبيًا (Line Maintenance).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بفحص C أو D-check؟",
+     "options": [
+      "فحص سريع قبل الرحلة",
+      "فحص ثقيل شامل يتطلب تفكيكًا ووقتًا أطول",
+      "فحص الإطارات",
+      "فحص الوقود"
+     ],
+     "answer": 1,
+     "explain": "الفحوص الثقيلة (C/D) تتضمن فحصًا معمقًا وتفكيكًا جزئيًا أو كاملًا وتُجرى على فترات طويلة (Heavy Maintenance).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما وظيفة سجل الطائرة (Aircraft Logbook)؟",
+     "options": [
+      "تسجيل الركاب",
+      "حساب الوزن فقط",
+      "توثيق الرحلات والصيانة والعيوب والإجراءات",
+      "تسجيل الطقس"
+     ],
+     "answer": 2,
+     "explain": "السجل يوثّق تاريخ الطائرة الفنى والتشغيلى، وهو أساس متابعة الصلاحية (Aircraft Records).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بقائمة المعدات الدنيا (MEL)؟",
+     "options": [
+      "قائمة الوقود",
+      "قائمة قطع الغيار",
+      "قائمة الركاب",
+      "قائمة تحدد المعدات التى يمكن تعطّلها مع إجراءات تعويضية للطيران"
+     ],
+     "answer": 3,
+     "explain": "MEL تسمح بالتشغيل مع أعطال محددة بشروط وإجراءات بديلة، وتُعتمد تنظيميًا (Minimum Equipment List).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "ما المقصود بتعليمات الصلاحية الجوية (Airworthiness Directive)؟",
+     "options": [
+      "تعليمات إلزامية تُصدرها السلطة لمعالجة خلل أو خطر محدد",
+      "تصريح هبوط",
+      "شهادة تدريب",
+      "توصية اختيارية من المصنّع"
+     ],
+     "answer": 0,
+     "explain": "AD إلزامية ويجب تنفيذها فى المدة المحددة للحفاظ على الصلاحية (Airworthiness Directive).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "من يوقّع عادة على الإفراج عن الطائرة للخدمة بعد الصيانة؟",
+     "options": [
+      "شركة الوقود",
+      "مهندس صيانة مرخص معتمد",
+      "مدير المطار",
+      "قائد الطائرة فقط"
+     ],
+     "answer": 1,
+     "explain": "الإفراج للخدمة يتطلب توقيع شخص مرخص له بعد تنفيذ العمل والفحوص (Certifying Staff).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "ما المقصود بالصيانة الوقائية (Preventive Maintenance)؟",
+     "options": [
+      "عمرة كاملة للمحرك",
+      "إصلاح أضرار كبيرة",
+      "أعمال بسيطة محددة تهدف لمنع الأعطال مثل الفحص والتنظيف والتزييت",
+      "تغيير الهيكل"
+     ],
+     "answer": 2,
+     "explain": "الصيانة الوقائية أعمال محددة يسمح بتنفيذها وفق شروط، وتقلل احتمالات العطل (Preventive Maintenance).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "لماذا يجب استخدام قطع غيار معتمدة فى الطائرات؟",
+     "options": [
+      "لأنها تُحسّن الشكل",
+      "لأنها أسرع فى التركيب",
+      "لأنها أرخص فقط",
+      "لأن القطع غير المعتمدة قد لا تطابق مواصفات السلامة والأداء"
+     ],
+     "answer": 3,
+     "explain": "القطع المعتمدة (OEM/PMA المعتمدة) مضمونة المطابقة للمواصفات، وغيرها يهدد الصلاحية (Approved Parts).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما أهمية فحص ما قبل الرحلة (Pre-flight Inspection)؟",
+     "options": [
+      "كشف الأعطال أو الأحوال غير الطبيعية قبل الإقلاع",
+      "تحديد الركاب",
+      "حساب تكلفة الرحلة",
+      "تسجيل ساعات الطيران"
+     ],
+     "answer": 0,
+     "explain": "الفحص الميدانى قبل الرحلة يكشف التسريبات والتلف ومستويات السوائل والأسطح (Pre-flight Check).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالعمر التشغيلى قبل العمرة (Time Between Overhaul)؟",
+     "options": [
+      "عدد الرحلات اليومية",
+      "عدد ساعات التشغيل المسموح بها قبل عمرة المكوّن",
+      "وزن المكوّن",
+      "سعر المكوّن"
+     ],
+     "answer": 1,
+     "explain": "TBO يحدد الفترة الزمنية أو ساعات التشغيل قبل العمرة الشاملة (Overhaul Interval).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالتفتيش التنظيمى المفاجئ (Ramp Inspection)؟",
+     "options": [
+      "صيانة مجدولة",
+      "فحص وقود دورى",
+      "فحص مفاجئ للطائرة والوثائق من السلطة على أرض المطار",
+      "اختبار طيارين"
+     ],
+     "answer": 2,
+     "explain": "التفتيش الأرضى يتحقق من الوثائق والصلاحية والالتزام بالمعايير دون إشعار مسبق (Ramp Check).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "ما وظيفة نظام تسجيل الأعطال (Defect Reporting)؟",
+     "options": [
+      "حساب الوقود",
+      "تسجيل الركاب",
+      "إصدار التذاكر",
+      "تسجيل العيوب وإبلاغها لمتخذى القرار قبل الطيران التالى"
+     ],
+     "answer": 3,
+     "explain": "الإبلاغ عن العيوب يمنع تكرارها ويضمن معالجتها قبل استمرار التشغيل (Defect Reporting).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "لماذا تُجرى الصيانة وفق أدلة الصيانة المعتمدة من المصنّع؟",
+     "options": [
+      "لضمان الإجراءات والمواد والقياسات الصحيحة",
+      "لأنها أرخص",
+      "لتقليل عدد الفنيين",
+      "لأنها أسرع"
+     ],
+     "answer": 0,
+     "explain": "أدلة الصيانة (AMM) تحدد الخطوات والمواد والحدود المعتمدة، ومخالفتها تُبطل الصلاحية (Approved Maintenance Data).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    }
+   ]
+  },
+  {
+   "id": "aviation-12",
+   "title": "السلامة الأرضية وتشغيل المطار",
+   "questions": [
+    {
+     "q": "ما المقصود بـ FOD فى المطارات؟",
+     "options": [
+      "نوع من الوقود",
+      "الأجسام الغريبة على المدرج أو الممرات التى قد تُتلف الطائرة",
+      "رخصة أرضية",
+      "نظام ملاحة"
+     ],
+     "answer": 1,
+     "explain": "FOD اختصار Foreign Object Debris، ويشمل أى جسم غريب قد يُدخل للمحرك أو يُتلف الإطارات (Foreign Object Debris).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما الخطر الأكبر من دخول جسم غريب إلى محرك نفاث؟",
+     "options": [
+      "زيادة استهلاك الوقود فقط",
+      "تغيير لون العادم",
+      "تلف الشفرات وفقدان الدفع",
+      "ارتفاع حرارة الكابينة"
+     ],
+     "answer": 2,
+     "explain": "الجسم الغريب يُحدث تلفًا فى الشفرات قد يؤدى إلى اهتزاز وفقدان دفع (Foreign Object Damage).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بإزالة الجليد (De-icing)؟",
+     "options": [
+      "تسخين الكابينة",
+      "منع تكوّن الجليد مستقبلًا",
+      "تزييت الأسطح",
+      "إزالة الجليد والثلج المتراكم على سطح الطائرة قبل الطيران"
+     ],
+     "answer": 3,
+     "explain": "De-icing يزيل ما تراكم فعليًا باستخدام سوائل ساخنة، ويُجرى قبل الإقلاع (De-icing).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الفرق بين De-icing وAnti-icing؟",
+     "options": [
+      "الأول يزيل الجليد المتراكم، والثانى يمنع تكوّنه لفترة",
+      "لا فرق بينهما",
+      "الأول للمحرك والثانى للأجنحة",
+      "الأول للوقود والثانى للهيكل"
+     ],
+     "answer": 0,
+     "explain": "Anti-icing يُطبَّق بعد الإزالة ليبقى سطح الطائرة خاليًا من الجليد لفترة محدودة (Holdover Time).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة سدادات العجلات (Wheel Chocks)؟",
+     "options": [
+      "تثبيت الأجنحة",
+      "منع حركة الطائرة أو المركبات عند الوقوف",
+      "قياس الوزن",
+      "إضاءة الموقف"
+     ],
+     "answer": 1,
+     "explain": "السدادات تمنع انزلاق الطائرة عند إيقاف المحركات أو التزود (Wheel Chocks).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما وظيفة مشغّل الأرض (Marshaller)؟",
+     "options": [
+      "تزويد الوقود",
+      "مراقبة الجو",
+      "توجيه الطائرة على الأرض بإشارات يدوية معتمدة",
+      "تحميل الأمتعة"
+     ],
+     "answer": 2,
+     "explain": "المشغّل يوجّه الطيار إلى موقف الوقوف بإشارات موحدة (Marshalling Signals).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "لماذا يُمنع الاقتراب من مقدمة محرك يعمل أو من خلفه؟",
+     "options": [
+      "لأن الحرارة منخفضة",
+      "لأن المنطقة مخصصة للركاب",
+      "لأن المحرك يصدر ضوضاء فقط",
+      "خطر الشفط من الأمام والدفع الشديد من الخلف"
+     ],
+     "answer": 3,
+     "explain": "منطقة السحب أمام المحرك والدفع خلفه خطرة على الأشخاص والأجسام (Engine Hazard Zones).",
+     "source": "FAA — Aviation Maintenance Technician Handbook (FAA-H-8083-31) · faa.gov"
+    },
+    {
+     "q": "ما المقصود بمنطقة Jet Blast؟",
+     "options": [
+      "المنطقة خلف المحرك حيث يخرج الهواء عالى السرعة",
+      "منطقة انتظار الركاب",
+      "منطقة التزود بالوقود",
+      "منطقة صيانة"
+     ],
+     "answer": 0,
+     "explain": "الدفع النفاث قد يقلب المركبات والأشخاص، وتُحدد لها مسافات أمان (Jet Blast Area).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "لماذا تُؤرَّض الطائرة وشاحنة الوقود أثناء التزود؟",
+     "options": [
+      "لقياس الكمية",
+      "لمنع تراكم الشحنات الكهربائية الساكنة التى قد تُشعل الأبخرة",
+      "لتسريع التزود",
+      "لتبريد الوقود"
+     ],
+     "answer": 1,
+     "explain": "التأريض يصرّف الكهرباء الساكنة ويمنع الشرارة (Bonding and Grounding).",
+     "source": "NFPA — Aircraft fuelling safety · nfpa.org"
+    },
+    {
+     "q": "ما وظيفة إشارات الممر (Taxiway Markings) الصفراء؟",
+     "options": [
+      "تحديد مناطق التزود",
+      "تحديد مواقف السيارات",
+      "تحديد مسارات حركة الطائرات على الأرض",
+      "تحديد بداية المدرج"
+     ],
+     "answer": 2,
+     "explain": "الخطوط الصفراء تحدد محور الممر وحدوده (Taxiway Centreline and Edge).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "لماذا يجب تثبيت البضائع والأمتعة داخل الطائرة؟",
+     "options": [
+      "لتقليل استهلاك الوقود",
+      "لأنها تشغل مساحة",
+      "لتسهيل التفريغ فقط",
+      "لمنع حركتها وتأثيرها فى اتزان الطائرة وسلامة الركاب"
+     ],
+     "answer": 3,
+     "explain": "الأحمال غير المربوطة تتحرك أثناء المناورات أو الاهتزاز وتُخل بالاتزان (Cargo Securing).",
+     "source": "ICAO Annex 6 — Operation of Aircraft, Part I · icao.int"
+    },
+    {
+     "q": "ما الإجراء الصحيح عند تسرب وقود على أرض المطار؟",
+     "options": [
+      "إيقاف التزود والإبلاغ وتنظيف المنطقة بمواد ماصة معتمدة",
+      "غسله بالماء فى المصرف",
+      "تغطيته بالتراب",
+      "تركه يتبخر"
+     ],
+     "answer": 0,
+     "explain": "التسرب يحتاج إيقافًا وإبلاغًا ومعالجة آمنة لمنع الحريق والتلوث (Fuel Spill Response).",
+     "source": "NFPA — Aircraft fuelling safety · nfpa.org"
+    },
+    {
+     "q": "ما وظيفة خطة الطوارئ الأرضية فى المطار؟",
+     "options": [
+      "تحديد أسعار التذاكر",
+      "تحديد الإجراءات والمسؤوليات عند الحوادث أو الحرائق",
+      "تنظيم مواعيد الرحلات",
+      "حساب الوقود"
+     ],
+     "answer": 1,
+     "explain": "خطة الطوارئ تحدد أدوار الأجهزة والخدمات وموارد الاستجابة فى المطار (Airport Emergency Plan).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "لماذا تُنظَّف الممرات من الحصى والرمال باستمرار؟",
+     "options": [
+      "لأنها تزيد الوزن",
+      "لأنها تغيّر لون الأرض",
+      "لأنها قد تُدخل لمحركات الطائرات أو تُتلف إطاراتها",
+      "لأنها تمنع الإضاءة"
+     ],
+     "answer": 2,
+     "explain": "تنظيف الممرات يقلل مخاطر FOD التى تصيب المحركات والإطارات (Apron Cleaning).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بالمنطقة المحظورة (Restricted Area) فى المطار؟",
+     "options": [
+      "مواقف السيارات",
+      "منطقة انتظار الركاب",
+      "منطقة بيع التذاكر",
+      "منطقة لا يُسمح بدخولها إلا بتصريح لأغراض تشغيلية"
+     ],
+     "answer": 3,
+     "explain": "المناطق المحظورة تشمل المدرج والممرات والأبرون، والدخول إليها بتصريح أمنى (Restricted Areas).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    }
+   ]
+  },
+  {
+   "id": "aviation-13",
+   "title": "تاريخ الطيران",
+   "questions": [
+    {
+     "q": "من أول من طار بطائرة ذات محرك وأثبت تحكمًا مستمرًا؟",
+     "options": [
+      "الأخوان رايت",
+      "لويس بليريو",
+      "أوتو ليلينتال",
+      "تشارلز ليندبرغ"
+     ],
+     "answer": 0,
+     "explain": "الأخوان رايت طارا عام 1903 فى كيتى هوك بطائرة Flyer بتحكم فى المحاور الثلاثة (Wright Brothers).",
+     "source": "Smithsonian National Air and Space Museum — Aviation history · airandspace.si.edu"
+    },
+    {
+     "q": "فى أى عام كان أول طيران ناجح للأخوان رايت؟",
+     "options": [
+      "1898",
+      "1903",
+      "1912",
+      "1920"
+     ],
+     "answer": 1,
+     "explain": "17 ديسمبر 1903 فى كيتى هوك بولاية نورث كارولينا (First Powered Flight).",
+     "source": "Smithsonian National Air and Space Museum — Aviation history · airandspace.si.edu"
+    },
+    {
+     "q": "فى أى عام اعتُمدت اتفاقية شيكاغو التى أسست منظمة الطيران المدنى الدولى (ICAO)؟",
+     "options": [
+      "1919",
+      "1971",
+      "1944",
+      "1958"
+     ],
+     "answer": 2,
+     "explain": "اتفاقية شيكاغو للطيران المدنى الدولى وُقّعت عام 1944 وتأسست بموجبها ICAO (Chicago Convention).",
+     "source": "ICAO — History and Convention on International Civil Aviation (Chicago 1944) · icao.int"
+    },
+    {
+     "q": "من أول من عبر المحيط الأطلسى منفردًا بطائرة دون توقف؟",
+     "options": [
+      "هوارد هيوز",
+      "أميليا إيرهارت",
+      "أنطوان دو سانت إكزوبيرى",
+      "تشارلز ليندبرغ"
+     ],
+     "answer": 3,
+     "explain": "ليندبرغ عبر الأطلسى منفردًا عام 1927 فى رحلة Spirit of St. Louis (Transatlantic Solo).",
+     "source": "Smithsonian National Air and Space Museum — Aviation history · airandspace.si.edu"
+    },
+    {
+     "q": "ما أول طائرة نفاثة طارت فعليًا؟",
+     "options": [
+      "Heinkel He 178",
+      "Boeing 707",
+      "Me 262",
+      "Comet"
+     ],
+     "answer": 0,
+     "explain": "طارت He 178 الألمانية عام 1939 كأول طائرة بمحرك نفاث (First Jet Aircraft).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من أول من تجاوز سرعة الصوت فى طيران مستوٍ؟",
+     "options": [
+      "نيل أرمسترونج",
+      "تشاك ييغر",
+      "سكوت كروسمان",
+      "يورى جاجارين"
+     ],
+     "answer": 1,
+     "explain": "تشاك ييغر بطائرة Bell X-1 عام 1947 (Supersonic Flight).",
+     "source": "Smithsonian National Air and Space Museum — Aviation history · airandspace.si.edu"
+    },
+    {
+     "q": "ما اسم أول طائرة ركاب أسرع من الصوت فى الخدمة المدنية؟",
+     "options": [
+      "بوينج 747",
+      "إيرباص A300",
+      "كونكورد",
+      "تو 144"
+     ],
+     "answer": 2,
+     "explain": "كونكورد دخلت الخدمة عام 1976 بالتعاون البريطانى الفرنسى، وتوقفت عام 2003 (Concorde).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "فى أى عام طارت كونكورد لأول مرة؟",
+     "options": [
+      "1959",
+      "1985",
+      "1976",
+      "1969"
+     ],
+     "answer": 3,
+     "explain": "أول طيران لكونكورد عام 1969، ودخلت الخدمة التجارية عام 1976 (First Flight).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "فى أى عام تأسست شركة مصر للطيران (مصر إيروورك)؟",
+     "options": [
+      "1932",
+      "1946",
+      "1970",
+      "1956"
+     ],
+     "answer": 0,
+     "explain": "تأسست عام 1932 كأول شركة طيران فى مصر ومن أوائل شركات المنطقة (EgyptAir History).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من أول امرأة عبرت المحيط الأطلسى منفردة بطائرة؟",
+     "options": [
+      "فالنتينا تيريشكوفا",
+      "أميليا إيرهارت",
+      "بيسى كولمان",
+      "هارييت كوييمبى"
+     ],
+     "answer": 1,
+     "explain": "أميليا إيرهارت عبرت الأطلسى منفردة عام 1932 (Amelia Earhart).",
+     "source": "Smithsonian National Air and Space Museum — Aviation history · airandspace.si.edu"
+    },
+    {
+     "q": "من أول امرأة صعدت إلى الفضاء؟",
+     "options": [
+      "كريستا ماكوليف",
+      "سالى رايد",
+      "فالنتينا تيريشكوفا",
+      "ماى جيميسون"
+     ],
+     "answer": 2,
+     "explain": "فالنتينا تيريشكوفا عام 1963 على متن فوستوك 6 (First Woman in Space).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أول طائرة ركاب عريضة البدن (Wide-body)؟",
+     "options": [
+      "بوينج 737",
+      "دوغلاس DC-3",
+      "إيرباص A320",
+      "بوينج 747"
+     ],
+     "answer": 3,
+     "explain": "بوينج 747 أول طائرة عريضة البدن، وطارت تجاريًا عام 1970 (Jumbo Jet).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما المقصود بعصر الطائرات النفاثة فى الطيران المدنى؟",
+     "options": [
+      "الانتشار الواسع للمحركات التوربينية بعد الحرب العالمية الثانية",
+      "عصر الطائرات الشراعية",
+      "عصر المناطيد",
+      "عصر الطائرات المائية"
+     ],
+     "answer": 0,
+     "explain": "بدأ الانتشار مع Comet وBoeing 707 فى الخمسينيات، فزادت السرعة والمدى والسعة (Jet Age).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أهمية اتفاقية شيكاغو 1944 فى تنظيم الطيران؟",
+     "options": [
+      "حددت أسعار التذاكر",
+      "وضعت الإطار الدولى لقواعد الطيران المدنى وأنشأت ICAO",
+      "أنشأت شركات الطيران",
+      "منعت الطيران الليلى"
+     ],
+     "answer": 1,
+     "explain": "الاتفاقية نظمت الملاحة الجوية المدنية دوليًا وأسست ICAO كمنظمة متخصصة (Chicago Convention).",
+     "source": "ICAO — History and Convention on International Civil Aviation (Chicago 1944) · icao.int"
+    },
+    {
+     "q": "من أول من طار بمنطاد مملوء بالهيدروجين بنجاح؟",
+     "options": [
+      "الأخوان رايت",
+      "أوتو ليلينتال",
+      "جاك شارل",
+      "فرانشيسكو دى لانا"
+     ],
+     "answer": 2,
+     "explain": "جاك شارل طار بمنطاد هيدروجين عام 1783 بعد منطاد الأخوين مونتجولفييه بالهواء الساخن (Ballooning).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    }
+   ]
   }
  ],
  "desc": "مبادئ الطيران، الأرصاد الجوية، أداء الطائرة، وإجراءات السلامة.",

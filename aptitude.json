@@ -561,6 +561,1866 @@
      "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
     }
    ]
+  },
+  {
+   "id": "aptitude-4",
+   "title": "النسبة والتناسب والمقاييس",
+   "questions": [
+    {
+     "q": "فى مقياس رسم 1 سم يمثل 5 كم، ما المسافة الحقيقية التى يمثلها 8 سم على الخريطة؟",
+     "options": [
+      "40 كم",
+      "45 كم",
+      "35 كم",
+      "30 كم"
+     ],
+     "answer": 0,
+     "explain": "كل سنتيمتر يمثل 5 كم، فالمسافة = 8 × 5 = 40 كم (Scale).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا كان أ : ب = 3 : 4، وب : ج = 8 : 9، فما نسبة أ : ج؟",
+     "options": [
+      "1 : 2",
+      "2 : 3",
+      "3 : 4",
+      "4 : 5"
+     ],
+     "answer": 1,
+     "explain": "نضرب النسبتين: أ/ج = (3/4) × (8/9) = 24/36 = 2/3، أى 2 : 3 (Compound Ratio).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "قُسِم مبلغ 2400 جنيه بين ثلاثة شركاء بنسبة 2 : 3 : 5. ما نصيب صاحب النصيب الأكبر؟",
+     "options": [
+      "960 جنيهًا",
+      "720 جنيهًا",
+      "1200 جنيه",
+      "480 جنيهًا"
+     ],
+     "answer": 2,
+     "explain": "مجموع الأجزاء = 2 + 3 + 5 = 10، وقيمة الجزء = 2400 ÷ 10 = 240، ونصيب الأكبر = 5 × 240 = 1200 (Sharing in a Ratio).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "خُلط 4 لترات من عصير مركز مع 10 لترات ماء. ما نسبة العصير المركز إلى الخليط كله؟",
+     "options": [
+      "4 : 5",
+      "2 : 5",
+      "1 : 3",
+      "2 : 7"
+     ],
+     "answer": 3,
+     "explain": "حجم الخليط = 4 + 10 = 14 لترًا، فالنسبة = 4 : 14 = 2 : 7 (Ratio to the Whole).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "سعر 3 أقلام 27 جنيهًا. ما سعر 7 أقلام بالسعر نفسه؟",
+     "options": [
+      "63 جنيهًا",
+      "54 جنيهًا",
+      "72 جنيهًا",
+      "60 جنيهًا"
+     ],
+     "answer": 0,
+     "explain": "سعر القلم = 27 ÷ 3 = 9 جنيهات، وسعر 7 أقلام = 7 × 9 = 63 (Unit Rate).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "فى خريطة بمقياس 1 : 50000، مسافة 4 سم على الخريطة تعادل كم مترًا على الأرض؟",
+     "options": [
+      "5 كيلومترات",
+      "2000 متر",
+      "20 كيلومترًا",
+      "200 متر"
+     ],
+     "answer": 1,
+     "explain": "4 سم × 50000 = 200000 سم، وبالقسمة على 100 = 2000 متر (Map Scale).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "نسبة الطول إلى العرض فى مستطيل 3 : 2، ومحيطه 50 سم. ما طوله؟",
+     "options": [
+      "10 سم",
+      "25 سم",
+      "15 سم",
+      "20 سم"
+     ],
+     "answer": 2,
+     "explain": "ليكن الطول 3س والعرض 2س؛ المحيط = 2(3س + 2س) = 10س = 50، إذن س = 5 والطول = 15 سم (Ratio and Perimeter).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "إذا كان 3/4 من عدد يساوى 45، فما 2/3 من العدد نفسه؟",
+     "options": [
+      "30",
+      "36",
+      "45",
+      "40"
+     ],
+     "answer": 3,
+     "explain": "العدد = 45 ÷ (3/4) = 60، و2/3 × 60 = 40 (Fractions of a Number).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "تتناسب كمية الوقود مع المسافة تناسبًا طرديًا؛ استهلكت سيارة 24 لترًا لقطع 300 كم. كم لترًا تحتاج لقطع 500 كم؟",
+     "options": [
+      "40 لترًا",
+      "32 لترًا",
+      "44 لترًا",
+      "36 لترًا"
+     ],
+     "answer": 0,
+     "explain": "المعدل = 24 ÷ 300 = 0٫08 لتر/كم، والكمية = 500 × 0٫08 = 40 لترًا (Direct Proportion).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "وصفة تكفى 4 أشخاص وتحتاج 300 جرام أرز. كم جرامًا تكفى 10 أشخاص بالنسب نفسها؟",
+     "options": [
+      "900 جرام",
+      "750 جرامًا",
+      "650 جرامًا",
+      "600 جرام"
+     ],
+     "answer": 1,
+     "explain": "لكل شخص 300 ÷ 4 = 75 جرامًا، ولعشرة أشخاص = 750 جرامًا (Scaling a Recipe).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "عدد العمال يتناسب عكسيًا مع زمن إنجاز العمل؛ إذا أنجز 8 عمال العمل فى 9 أيام، فكم يومًا ينجزه 12 عاملًا بالمعدل نفسه؟",
+     "options": [
+      "8 أيام",
+      "12 يومًا",
+      "6 أيام",
+      "4 أيام"
+     ],
+     "answer": 2,
+     "explain": "العمل = 8 × 9 = 72 يوم-عامل، والزمن = 72 ÷ 12 = 6 أيام (Inverse Proportion).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى كوب شاى نسبة السكر إلى الشاى 1 : 9. ما نسبة السكر إلى المشروب كله؟",
+     "options": [
+      "9 : 10",
+      "1 : 8",
+      "1 : 9",
+      "1 : 10"
+     ],
+     "answer": 3,
+     "explain": "المشروب = 1 + 9 = 10 أجزاء، فنسبة السكر إليه = 1 : 10 (Part to Whole).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا كان سعر 4 كجم 68 جنيهًا، فما سعر 7 كجم بالسعر نفسه؟",
+     "options": [
+      "119 جنيهًا",
+      "102 جنيه",
+      "126 جنيهًا",
+      "136 جنيهًا"
+     ],
+     "answer": 0,
+     "explain": "سعر الكيلو = 68 ÷ 4 = 17 جنيهًا، وسعر 7 كجم = 7 × 17 = 119 جنيهًا (Unitary Method).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "قُسِم ربح 6000 جنيه بين شريكين بنسبة رأس المال 7 : 5. ما الفرق بين نصيبيهما؟",
+     "options": [
+      "1200 جنيه",
+      "1000 جنيه",
+      "500 جنيه",
+      "750 جنيهًا"
+     ],
+     "answer": 1,
+     "explain": "مجموع الأجزاء = 12، وقيمة الجزء = 6000 ÷ 12 = 500، والفرق = (7 − 5) × 500 = 1000 جنيه (Partnership Ratio).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى مجموعة نسبة الذكور إلى الإناث 4 : 3، وعدد الإناث 21. ما إجمالى عدد أفراد المجموعة؟",
+     "options": [
+      "56",
+      "42",
+      "49",
+      "35"
+     ],
+     "answer": 2,
+     "explain": "قيمة الجزء = 21 ÷ 3 = 7، فعدد الذكور = 4 × 7 = 28، والإجمالى = 28 + 21 = 49 (Ratio Total).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-5",
+   "title": "المعدلات والحركة النسبية",
+   "questions": [
+    {
+     "q": "قطاران يتحركان فى اتجاهين متعاكسين بسرعتين 60 و90 كم/س، والمسافة بينهما 300 كم. بعد كم ساعة يلتقيان؟",
+     "options": [
+      "2٫5 ساعة",
+      "1٫5 ساعة",
+      "3 ساعات",
+      "2 ساعتان"
+     ],
+     "answer": 3,
+     "explain": "السرعة النسبية = 60 + 90 = 150 كم/س، والزمن = 300 ÷ 150 = ساعتان (Relative Speed, Opposite Directions).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "قطاران يسيران فى الاتجاه نفسه بسرعتين 100 و70 كم/س، والمسافة بينهما 60 كم. بعد كم ساعة يلحق الأول بالثانى؟",
+     "options": [
+      "ساعتان",
+      "3 ساعات",
+      "ساعة واحدة",
+      "4 ساعات"
+     ],
+     "answer": 0,
+     "explain": "السرعة النسبية = 100 − 70 = 30 كم/س، والزمن = 60 ÷ 30 = ساعتان (Relative Speed, Same Direction).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "قطار طوله 300 متر يمر بعمود فى 15 ثانية. ما سرعته بالمتر لكل ثانية؟",
+     "options": [
+      "15 م/ث",
+      "20 م/ث",
+      "25 م/ث",
+      "30 م/ث"
+     ],
+     "answer": 1,
+     "explain": "المسافة التى يقطعها القطار ليمر بالعمود هى طوله فقط = 300 م، والسرعة = 300 ÷ 15 = 20 م/ث (Train Passing a Pole).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "قطار طوله 200 متر يمر بقطار آخر متوقف طوله 300 متر فى 25 ثانية. ما سرعته بالمتر لكل ثانية؟",
+     "options": [
+      "24 م/ث",
+      "15 م/ث",
+      "20 م/ث",
+      "18 م/ث"
+     ],
+     "answer": 2,
+     "explain": "المسافة = مجموع الطولين = 200 + 300 = 500 متر، والسرعة = 500 ÷ 25 = 20 م/ث (Train Passing a Train).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "تسير سيارة بسرعة 72 كم/س. ما هذه السرعة بالمتر لكل ثانية؟",
+     "options": [
+      "18 م/ث",
+      "25 م/ث",
+      "15 م/ث",
+      "20 م/ث"
+     ],
+     "answer": 3,
+     "explain": "للتحويل من كم/س إلى م/ث نقسم على 3٫6: 72 ÷ 3٫6 = 20 م/ث (Unit Conversion).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "تبحر سفينة 120 كم مع التيار فى 4 ساعات، وتعبر 80 كم عكس التيار فى 4 ساعات. ما سرعة التيار؟",
+     "options": [
+      "5 كم/س",
+      "3 كم/س",
+      "10 كم/س",
+      "4 كم/س"
+     ],
+     "answer": 0,
+     "explain": "السرعة مع التيار = 120 ÷ 4 = 30 كم/س، وعكسه = 80 ÷ 4 = 20 كم/س، وسرعة التيار = (30 − 20) ÷ 2 = 5 كم/س (Upstream and Downstream).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "عدّاء يقطع 100 متر فى 12 ثانية. ما متوسط سرعته بالكيلومتر لكل ساعة تقريبًا؟",
+     "options": [
+      "24 كم/س",
+      "30 كم/س",
+      "27 كم/س",
+      "36 كم/س"
+     ],
+     "answer": 1,
+     "explain": "السرعة = 100 ÷ 12 ≈ 8٫33 م/ث، وبالضرب فى 3٫6 ≈ 30 كم/س (Average Speed Conversion).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "دراجة تقطع 45 كم فى ساعة وربع. ما سرعتها المتوسطة؟",
+     "options": [
+      "45 كم/س",
+      "40 كم/س",
+      "36 كم/س",
+      "30 كم/س"
+     ],
+     "answer": 2,
+     "explain": "الزمن = 1٫25 ساعة، والسرعة = 45 ÷ 1٫25 = 36 كم/س (Average Speed).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "طائرة تقطع 900 كم فى ساعة ونصف. ما سرعتها المتوسطة؟",
+     "options": [
+      "500 كم/س",
+      "750 كم/س",
+      "450 كم/س",
+      "600 كم/س"
+     ],
+     "answer": 3,
+     "explain": "السرعة = المسافة ÷ الزمن = 900 ÷ 1٫5 = 600 كم/س (Groundspeed).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا كانت سرعة الضوء نحو 300 ألف كم/ث، فما المسافة التى يقطعها فى 4 ثوانٍ؟",
+     "options": [
+      "1٫2 مليون كم",
+      "750 ألف كم",
+      "12 مليون كم",
+      "3 ملايين كم"
+     ],
+     "answer": 0,
+     "explain": "المسافة = السرعة × الزمن = 300000 × 4 = 1200000 كم، أى 1٫2 مليون كم (Distance = Speed × Time).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "يسير شخص 6 كم فى ساعة ونصف. ما سرعته بالكيلومتر لكل ساعة؟",
+     "options": [
+      "6 كم/س",
+      "4 كم/س",
+      "5 كم/س",
+      "3 كم/س"
+     ],
+     "answer": 1,
+     "explain": "السرعة = 6 ÷ 1٫5 = 4 كم/س (Walking Speed).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "قطعت سيارة أول 120 كم فى ساعتين، ثم 180 كم فى 3 ساعات. ما سرعتها المتوسطة للرحلة كلها؟",
+     "options": [
+      "50 كم/س",
+      "55 كم/س",
+      "60 كم/س",
+      "70 كم/س"
+     ],
+     "answer": 2,
+     "explain": "إجمالى المسافة 300 كم وإجمالى الزمن 5 ساعات، فالسرعة المتوسطة = 300 ÷ 5 = 60 كم/س (Average Speed over Total Distance).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "مصعد يتحرك بسرعة 1٫5 متر/ث. كم مترًا يقطع فى 20 ثانية؟",
+     "options": [
+      "45 مترًا",
+      "25 مترًا",
+      "20 مترًا",
+      "30 مترًا"
+     ],
+     "answer": 3,
+     "explain": "المسافة = 1٫5 × 20 = 30 مترًا (Constant Speed).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "فى سباق تتابع قطع الفريق 400 متر فى 50 ثانية. ما متوسط سرعته بالمتر لكل ثانية؟",
+     "options": [
+      "8 م/ث",
+      "7 م/ث",
+      "6 م/ث",
+      "10 م/ث"
+     ],
+     "answer": 0,
+     "explain": "السرعة = 400 ÷ 50 = 8 م/ث (Relay Average Speed).",
+     "source": "Khan Academy — Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا سار قطار بسرعة 90 كم/س لمدة 20 دقيقة، فما المسافة التى يقطعها؟",
+     "options": [
+      "45 كم",
+      "30 كم",
+      "20 كم",
+      "25 كم"
+     ],
+     "answer": 1,
+     "explain": "20 دقيقة = 1/3 ساعة، والمسافة = 90 × 1/3 = 30 كم (Distance from Time).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-6",
+   "title": "قراءة الجداول والأشكال البيانية",
+   "questions": [
+    {
+     "q": "مبيعات أربعة أشهر كانت: يناير 120 وحدة، فبراير 150، مارس 90، أبريل 140. أى شهر سجّل أعلى مبيعات؟",
+     "options": [
+      "أبريل",
+      "مارس",
+      "فبراير",
+      "يناير"
+     ],
+     "answer": 2,
+     "explain": "أعلى قيمة فى الجدول هى 150 وحدة وهى مبيعات فبراير (Reading a Table).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "فى البيانات السابقة نفسها (120، 150، 90، 140)، ما متوسط المبيعات الشهرية؟",
+     "options": [
+      "120 وحدة",
+      "115 وحدة",
+      "130 وحدة",
+      "125 وحدة"
+     ],
+     "answer": 3,
+     "explain": "المجموع = 500 وحدة، والمتوسط = 500 ÷ 4 = 125 وحدة (Mean of a Data Set).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "فى البيانات السابقة نفسها، بكم تزيد مبيعات فبراير عن مبيعات مارس؟",
+     "options": [
+      "60 وحدة",
+      "70 وحدة",
+      "50 وحدة",
+      "40 وحدة"
+     ],
+     "answer": 0,
+     "explain": "الفرق = 150 − 90 = 60 وحدة (Difference Between Values).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "إذا ارتفعت مبيعات مايو بنسبة 10% فوق مبيعات أبريل (140 وحدة)، فما مبيعات مايو؟",
+     "options": [
+      "160 وحدة",
+      "154 وحدة",
+      "148 وحدة",
+      "144 وحدة"
+     ],
+     "answer": 1,
+     "explain": "الزيادة = 140 × 0٫1 = 14، ومبيعات مايو = 140 + 14 = 154 وحدة (Projection from a Table).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "فى قسم به 40 موظفًا تغيّب 10% منهم. كم عدد الحاضرين؟",
+     "options": [
+      "38 موظفًا",
+      "30 موظفًا",
+      "36 موظفًا",
+      "34 موظفًا"
+     ],
+     "answer": 2,
+     "explain": "الغائبون = 40 × 0٫1 = 4، والحاضرون = 40 − 4 = 36 (Attendance Rate).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "شركة حققت 200 ألف جنيه فى 2023 و250 ألف جنيه فى 2024. ما نسبة الزيادة؟",
+     "options": [
+      "30%",
+      "20%",
+      "50%",
+      "25%"
+     ],
+     "answer": 3,
+     "explain": "الزيادة = 50 ألفًا، ونسبتها إلى سنة الأساس = 50 ÷ 200 = 0٫25 = 25% (Percentage Change).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "تكاليف شهر: إيجار 4000، رواتب 10000، تشغيل 6000 جنيه. ما نسبة الرواتب من إجمالى التكاليف؟",
+     "options": [
+      "50%",
+      "60%",
+      "40%",
+      "45%"
+     ],
+     "answer": 0,
+     "explain": "الإجمالى = 20000 جنيه، ونسبة الرواتب = 10000 ÷ 20000 = 50% (Share of Total).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "فى التكاليف السابقة نفسها (إجمالى 20000)، ما نسبة الإيجار؟",
+     "options": [
+      "15%",
+      "20%",
+      "25%",
+      "30%"
+     ],
+     "answer": 1,
+     "explain": "نسبة الإيجار = 4000 ÷ 20000 = 0٫2 = 20% (Share of Total).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "مشروع بدأ فى 1 مارس وانتهى فى 30 أبريل. كم يومًا استغرق إذا كان مارس 31 يومًا وأبريل 30 يومًا؟",
+     "options": [
+      "59 يومًا",
+      "62 يومًا",
+      "61 يومًا",
+      "60 يومًا"
+     ],
+     "answer": 2,
+     "explain": "المدة = 31 يومًا من مارس + 30 يومًا من أبريل = 61 يومًا (Duration from Dates).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "موظف A أنجز 45 مهمة فى 5 أيام، وموظف B أنجز 60 مهمة فى 10 أيام. أيهما أعلى إنتاجية يوميًا؟",
+     "options": [
+      "B",
+      "متساويان",
+      "لا يمكن المقارنة من البيانات",
+      "A"
+     ],
+     "answer": 3,
+     "explain": "إنتاجية A = 45 ÷ 5 = 9 مهام يوميًا، وإنتاجية B = 60 ÷ 10 = 6 مهام يوميًا، فـ A أعلى (Normalising to a Common Base).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "من 250 متقدمًا نجح 200. ما نسبة النجاح؟",
+     "options": [
+      "80%",
+      "70%",
+      "85%",
+      "75%"
+     ],
+     "answer": 0,
+     "explain": "النسبة = 200 ÷ 250 = 0٫8 = 80% (Success Rate).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "فى مخطط دائرى للإنفاق: الطعام 40%، الإيجار 25%، النقل 20%، والباقى ادخار. ما نسبة الادخار؟",
+     "options": [
+      "20%",
+      "15%",
+      "25%",
+      "10%"
+     ],
+     "answer": 1,
+     "explain": "مجموع النسب المعروفة = 40 + 25 + 20 = 85%، والباقى للادخار = 100 − 85 = 15% (Pie Chart Completion).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "إذا كان إجمالى الدخل 8000 جنيه، فكم مبلغ الطعام وفق نسبة 40% فى المخطط السابق؟",
+     "options": [
+      "2800 جنيه",
+      "3000 جنيه",
+      "3200 جنيه",
+      "3600 جنيه"
+     ],
+     "answer": 2,
+     "explain": "مبلغ الطعام = 8000 × 0٫4 = 3200 جنيه (Reading a Pie Chart).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "جدول ربع سنوى: 12، 18، 24. ما نسبة الزيادة من الربع الأول إلى الربع الثالث؟",
+     "options": [
+      "50%",
+      "75%",
+      "125%",
+      "100%"
+     ],
+     "answer": 3,
+     "explain": "الزيادة = 24 − 12 = 12، ونسبتها إلى قيمة البداية = 12 ÷ 12 = 100% (Change over Two Periods).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "فى سجل حضور: 120 حاضرًا و30 غائبًا. ما نسبة الغياب من الإجمالى؟",
+     "options": [
+      "20%",
+      "30%",
+      "15%",
+      "25%"
+     ],
+     "answer": 0,
+     "explain": "الإجمالى = 150، ونسبة الغياب = 30 ÷ 150 = 0٫2 = 20% (Absence Rate).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-7",
+   "title": "الاحتمال والإحصاء الوصفى",
+   "questions": [
+    {
+     "q": "عند رمى عملة معدنية عادلة مرة واحدة، ما احتمال ظهور الصورة؟",
+     "options": [
+      "1",
+      "1/2",
+      "1/3",
+      "1/4"
+     ],
+     "answer": 1,
+     "explain": "النتائج الممكنة اثنتان متساويتان فى الاحتمال، فاحتمال كل منهما 1/2 (Probability of a Fair Coin).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "عند رمى حجر نرد عادل مرة واحدة، ما احتمال ظهور الرقم 6؟",
+     "options": [
+      "1/4",
+      "1/2",
+      "1/6",
+      "1/3"
+     ],
+     "answer": 2,
+     "explain": "النتائج الممكنة ست نتائج متساوية، والحدث المطلوب نتيجة واحدة، فالاحتمال 1/6 (Equally Likely Outcomes).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما متوسط الأعداد: 4، 6، 8، 10، 12؟",
+     "options": [
+      "9",
+      "7",
+      "6",
+      "8"
+     ],
+     "answer": 3,
+     "explain": "المجموع = 40، وعدد القيم 5، فالمتوسط = 40 ÷ 5 = 8 (Arithmetic Mean).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما وسيط الأعداد: 3، 7، 5، 9، 11؟",
+     "options": [
+      "7",
+      "11",
+      "5",
+      "9"
+     ],
+     "answer": 0,
+     "explain": "نرتّبها: 3، 5، 7، 9، 11؛ والقيمة الوسطى (الخامسة من خمس) هى 7 (Median).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما منوال الأعداد: 2، 3، 3، 5، 7؟",
+     "options": [
+      "2",
+      "3",
+      "7",
+      "5"
+     ],
+     "answer": 1,
+     "explain": "المنوال هو القيمة الأكثر تكرارًا، والرقم 3 تكرر مرتين (Mode).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "كيس فيه 4 كرات حمراء و6 زرقاء. ما احتمال سحب كرة حمراء عشوائيًا؟",
+     "options": [
+      "4/5",
+      "1/5",
+      "2/5",
+      "3/5"
+     ],
+     "answer": 2,
+     "explain": "الاحتمال = 4 ÷ 10 = 2/5 (Probability without Replacement, Single Draw).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "عند رمى حجر نرد عادل، ما احتمال ظهور رقم زوجى؟",
+     "options": [
+      "1/6",
+      "1/3",
+      "2/3",
+      "1/2"
+     ],
+     "answer": 3,
+     "explain": "الأرقام الزوجية 2 و4 و6 أى 3 نتائج من 6، فالاحتمال = 3/6 = 1/2 (Favourable Outcomes).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما مدى الأعداد: 5، 9، 2، 12؟",
+     "options": [
+      "10",
+      "12",
+      "7",
+      "9"
+     ],
+     "answer": 0,
+     "explain": "المدى = أكبر قيمة − أصغر قيمة = 12 − 2 = 10 (Range).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "إذا كان احتمال هطول المطر غدًا 30%، فما احتمال ألا تمطر؟",
+     "options": [
+      "100%",
+      "70%",
+      "50%",
+      "30%"
+     ],
+     "answer": 1,
+     "explain": "احتمال المكمّل = 100% − 30% = 70% (Complement Rule).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما مجموع احتمالات جميع النتائج الممكنة لتجربة عشوائية؟",
+     "options": [
+      "0",
+      "2",
+      "1",
+      "0٫5"
+     ],
+     "answer": 2,
+     "explain": "مجموع احتمالات فضاء العينة كله يساوى 1 دائمًا (Sum of Probabilities).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "عند رمى عملة عادلة مرتين، ما احتمال ظهور الصورة فى المرتين؟",
+     "options": [
+      "1/3",
+      "1/8",
+      "1/2",
+      "1/4"
+     ],
+     "answer": 3,
+     "explain": "الاحتمال = 1/2 × 1/2 = 1/4 لأن الرميتين مستقلتان (Independent Events).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "متوسط خمسة أعداد 12. ما مجموعها؟",
+     "options": [
+      "60",
+      "50",
+      "120",
+      "72"
+     ],
+     "answer": 0,
+     "explain": "المجموع = المتوسط × العدد = 12 × 5 = 60 (Mean and Sum).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "إذا أُضيف 5 إلى كل قيمة فى مجموعة بيانات، فماذا يحدث للمتوسط؟",
+     "options": [
+      "يقل 5",
+      "يزيد 5",
+      "يتضاعف",
+      "لا يتغير"
+     ],
+     "answer": 1,
+     "explain": "إضافة ثابت لكل القيم تضيف الثابت نفسه إلى المتوسط، فيزيد بمقدار 5 (Effect of Adding a Constant).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "عند اختيار عدد عشوائيًا من 1 إلى 6، ما احتمال أن يكون أكبر من 4؟",
+     "options": [
+      "1/2",
+      "2/3",
+      "1/3",
+      "1/6"
+     ],
+     "answer": 2,
+     "explain": "الأعداد الأكبر من 4 هى 5 و6 أى نتيجتان من 6، فالاحتمال = 2/6 = 1/3 (Counting Favourable Outcomes).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "عند سحب ورقة عشوائيًا من مجموعة 52 ورقة لعب، ما احتمال أن تكون آسًا (Ace)؟",
+     "options": [
+      "1/26",
+      "4/13",
+      "1/52",
+      "1/13"
+     ],
+     "answer": 3,
+     "explain": "فى المجموعة 4 أوراق آس، فالاحتمال = 4 ÷ 52 = 1/13 (Standard Deck Probability).",
+     "source": "Khan Academy — Probability and statistics · khanacademy.org/math/statistics-probability"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-8",
+   "title": "الهندسة والتفكير المكانى",
+   "questions": [
+    {
+     "q": "كم عدد أوجه المكعب؟",
+     "options": [
+      "6",
+      "8",
+      "12",
+      "4"
+     ],
+     "answer": 0,
+     "explain": "للمكعب 6 أوجه مربعة متطابقة، و12 حرفًا، و8 رؤوس (Cube Faces).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "ما مجموع قياسات الزوايا الداخلية للمثلث؟",
+     "options": [
+      "90 درجة",
+      "180 درجة",
+      "360 درجة",
+      "270 درجة"
+     ],
+     "answer": 1,
+     "explain": "مجموع زوايا أى مثلث فى الهندسة الإقليدية 180 درجة (Triangle Angle Sum).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "ما مساحة مستطيل طوله 8 سم وعرضه 5 سم؟",
+     "options": [
+      "26 سم²",
+      "80 سم²",
+      "40 سم²",
+      "45 سم²"
+     ],
+     "answer": 2,
+     "explain": "المساحة = الطول × العرض = 8 × 5 = 40 سم² (Area of a Rectangle).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "ما محيط مربع طول ضلعه 7 سم؟",
+     "options": [
+      "21 سم",
+      "14 سم",
+      "49 سم",
+      "28 سم"
+     ],
+     "answer": 3,
+     "explain": "المحيط = 4 × الضلع = 4 × 7 = 28 سم (Perimeter of a Square).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "ما حجم مكعب طول حرفه 4 سم؟",
+     "options": [
+      "64 سم³",
+      "48 سم³",
+      "16 سم³",
+      "32 سم³"
+     ],
+     "answer": 0,
+     "explain": "الحجم = الحرف³ = 4 × 4 × 4 = 64 سم³ (Volume of a Cube).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "كم عدد أحرف المنشور الثلاثى؟",
+     "options": [
+      "15",
+      "9",
+      "12",
+      "6"
+     ],
+     "answer": 1,
+     "explain": "المنشور الثلاثى له 3 أحرف للقاعدة السفلية ومثلها للعلوية و3 رأسية، فالمجموع 9 (Triangular Prism Edges).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "ما قياس الزاوية القائمة؟",
+     "options": [
+      "180 درجة",
+      "60 درجة",
+      "90 درجة",
+      "45 درجة"
+     ],
+     "answer": 2,
+     "explain": "الزاوية القائمة 90 درجة، وهى الزاوية بين ضلعين متعامدين (Right Angle).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "ما مساحة مثلث قاعدته 10 سم وارتفاعه 6 سم؟",
+     "options": [
+      "16 سم²",
+      "80 سم²",
+      "60 سم²",
+      "30 سم²"
+     ],
+     "answer": 3,
+     "explain": "المساحة = ½ × القاعدة × الارتفاع = ½ × 10 × 6 = 30 سم² (Area of a Triangle).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "طُويت ورقة مربعة نصفين ثم نصفين مرة أخرى، ثم ثُقب المربع الصغير الناتج ثقبًا واحدًا فى وسطه. كم ثقبًا يظهر عند فتح الورقة كاملة؟",
+     "options": [
+      "4 ثقوب",
+      "ثقبان",
+      "ثقب واحد",
+      "3 ثقوب"
+     ],
+     "answer": 0,
+     "explain": "كل طية تضاعف عدد الطبقات؛ طيتان تعنيان 4 طبقات، فيظهر ثقب واحد فى كل طبقة أى 4 ثقوب (Paper Folding).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "عصا طولها 2 متر تُلقى ظلًا طوله 3 أمتار، وفى الوقت نفسه تُلقى شجرة ظلًا طوله 12 مترًا. ما ارتفاع الشجرة؟",
+     "options": [
+      "9 أمتار",
+      "8 أمتار",
+      "12 مترًا",
+      "6 أمتار"
+     ],
+     "answer": 1,
+     "explain": "التناسب: 2/3 = س/12، إذن س = 2 × 12 ÷ 3 = 8 أمتار (Similar Triangles).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "كم مكعبًا صغيرًا يلزم لبناء مكعب كبير مكوّن من 3 × 3 × 3 مكعبات؟",
+     "options": [
+      "9",
+      "81",
+      "27",
+      "18"
+     ],
+     "answer": 2,
+     "explain": "العدد = 3 × 3 × 3 = 27 مكعبًا (Counting Unit Cubes).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "ما محيط دائرة نصف قطرها 7 سم باستخدام π ≈ 22/7؟",
+     "options": [
+      "49 سم",
+      "22 سم",
+      "35 سم",
+      "44 سم"
+     ],
+     "answer": 3,
+     "explain": "المحيط = 2 × π × نق = 2 × (22/7) × 7 = 44 سم (Circumference).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "كم ضلعًا للسداسى المنتظم؟",
+     "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+     ],
+     "answer": 0,
+     "explain": "السداسى مضلع له 6 أضلاع و6 زوايا (Hexagon).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "مربع مساحته 49 سم². ما طول ضلعه؟",
+     "options": [
+      "6 سم",
+      "7 سم",
+      "5 سم",
+      "9 سم"
+     ],
+     "answer": 1,
+     "explain": "الضلع = الجذر التربيعى للمساحة = 7 سم (Side from Area).",
+     "source": "Khan Academy — Basic geometry · khanacademy.org/math/basic-geo"
+    },
+    {
+     "q": "عند الساعة 3:00 تمامًا، ما قياس الزاوية بين عقربى الساعات والدقائق؟",
+     "options": [
+      "30 درجة",
+      "60 درجة",
+      "90 درجة",
+      "120 درجة"
+     ],
+     "answer": 2,
+     "explain": "عقرب الساعات على 3 وعقرب الدقائق على 12، والمسافة بينهما ربع الدائرة = 360 ÷ 4 = 90 درجة (Clock Angles).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-9",
+   "title": "المتوسطات المرجحة والخلائط",
+   "questions": [
+    {
+     "q": "متوسط درجات 20 طالبًا 70، وانضم إليهم 5 طلاب بمتوسط 80. ما المتوسط الجديد للجميع؟",
+     "options": [
+      "72",
+      "76",
+      "75",
+      "74"
+     ],
+     "answer": 0,
+     "explain": "المجموع = 20 × 70 + 5 × 80 = 1400 + 400 = 1800، والعدد 25، فالمتوسط = 1800 ÷ 25 = 72 (Weighted Average).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "خُلط 2 كجم بن بسعر 60 جنيهًا للكيلو مع 3 كجم بسعر 85 جنيهًا. ما سعر الكيلو من الخليط؟",
+     "options": [
+      "80 جنيهًا",
+      "75 جنيهًا",
+      "70 جنيهًا",
+      "78 جنيهًا"
+     ],
+     "answer": 1,
+     "explain": "التكلفة = 2 × 60 + 3 × 85 = 375 جنيهًا لـ 5 كجم، وسعر الكيلو = 375 ÷ 5 = 75 (Weighted Price).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "متوسط أعمار 10 أشخاص 30 سنة، ومجموع أعمار 6 منهم 168. ما متوسط أعمار الأربعة الباقين؟",
+     "options": [
+      "30 سنة",
+      "32 سنة",
+      "33 سنة",
+      "36 سنة"
+     ],
+     "answer": 2,
+     "explain": "المجموع الكلى = 300، والمتبقى للأربعة = 300 − 168 = 132، والمتوسط = 132 ÷ 4 = 33 (Subgroup Mean).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "مُزج 30 لترًا من عصير بنسبة سكر 20% مع 20 لترًا بنسبة 45%. ما نسبة السكر فى الخليط؟",
+     "options": [
+      "35%",
+      "28%",
+      "32%",
+      "30%"
+     ],
+     "answer": 3,
+     "explain": "السكر = 30 × 0.2 + 20 × 0.45 = 6 + 9 = 15 لترًا من 50، فالنسبة = 15 ÷ 50 = 30% (Mixture Concentration).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "متوسط سعر 3 سلع 120 جنيهًا، وبعد إضافة سلعة رابعة أصبح متوسط الأربع 130. ما سعر السلعة الرابعة؟",
+     "options": [
+      "160 جنيهًا",
+      "130 جنيهًا",
+      "140 جنيهًا",
+      "150 جنيهًا"
+     ],
+     "answer": 0,
+     "explain": "مجموع الأربع = 4 × 130 = 520، ومجموع الثلاث = 360، فالسعر = 520 − 360 = 160 (Finding the Missing Value).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "متوسط رواتب 8 موظفين 5000 جنيه، وبعد تعيين موظف جديد أصبح المتوسط 5200. ما راتب الموظف الجديد؟",
+     "options": [
+      "7000 جنيه",
+      "6800 جنيه",
+      "6600 جنيه",
+      "6200 جنيه"
+     ],
+     "answer": 1,
+     "explain": "المجموع الجديد = 9 × 5200 = 46800، والقديم = 8 × 5000 = 40000، فالراتب = 6800 (Weighted Mean).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "خُلطت مادة بسعر 12 جنيهًا للكيلو مع أخرى بسعر 18 جنيهًا بنسبة 3 : 1. ما سعر الكيلو من الخليط؟",
+     "options": [
+      "15 جنيهًا",
+      "14 جنيهًا",
+      "13.5 جنيه",
+      "16 جنيهًا"
+     ],
+     "answer": 2,
+     "explain": "لكل 4 كجم: 3 × 12 + 1 × 18 = 54 جنيهًا، وسعر الكيلو = 54 ÷ 4 = 13.5 (Alligation).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "متوسط 5 أعداد 12، واستُبدل أحد الأعداد بعدد أكبر منه بـ 10. ما المتوسط الجديد؟",
+     "options": [
+      "15",
+      "12",
+      "13",
+      "14"
+     ],
+     "answer": 3,
+     "explain": "زيادة 10 على المجموع ترفع المتوسط بمقدار 10 ÷ 5 = 2، فيصبح 14 (Effect of Changing One Value).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "خزان سعته 40 لترًا ونسبة الملح فيه 5%. كم لتر ماء نقيًا يجب إضافته لتصبح النسبة 2%؟",
+     "options": [
+      "60 لترًا",
+      "40 لترًا",
+      "80 لترًا",
+      "50 لترًا"
+     ],
+     "answer": 0,
+     "explain": "كمية الملح = 2 لتر ثابتة؛ ولتصبح 2% يلزم حجم كلى 2 ÷ 0.02 = 100 لتر، فنضيف 60 لترًا (Dilution).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "متوسط أعمار 6 أشخاص 25 سنة، وانسحب شخص عمره 30 سنة. ما متوسط أعمار الخمسة الباقين؟",
+     "options": [
+      "23 سنة",
+      "24 سنة",
+      "26 سنة",
+      "25 سنة"
+     ],
+     "answer": 1,
+     "explain": "المجموع = 150، وبعد الانسحاب = 120، والمتوسط = 120 ÷ 5 = 24 (Mean after Removal).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "خُلط 500 جرام من مسحوق نقاوته 90% مع 500 جرام نقاوته 70%. ما نسبة النقاء فى الخليط؟",
+     "options": [
+      "75%",
+      "78%",
+      "80%",
+      "85%"
+     ],
+     "answer": 2,
+     "explain": "الكمية النقية = 450 + 350 = 800 جرام من 1000، فالنسبة = 80% (Equal-Weight Mixture).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "متوسط 4 اختبارات 85، ويريد الطالب متوسطًا 88 بعد الاختبار الخامس. ما الدرجة التى يحتاجها؟",
+     "options": [
+      "98",
+      "102",
+      "95",
+      "100"
+     ],
+     "answer": 3,
+     "explain": "المجموع المطلوب = 5 × 88 = 440، والمجموع الحالى = 340، فالدرجة = 100 (Required Score).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "متوسط وزن 10 أشخاص 70 كجم، وانضم شخصان مجموعهما 140 كجم. ما المتوسط الجديد؟",
+     "options": [
+      "70 كجم",
+      "71 كجم",
+      "68 كجم",
+      "72 كجم"
+     ],
+     "answer": 0,
+     "explain": "المجموع = 700 + 140 = 840 لـ 12 شخصًا، والمتوسط = 70 كجم، أى لم يتغير (Weighted Average).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "خُلط محلولان تركيزهما 10% و20% بنسبة 2 : 3. ما تركيز الخليط؟",
+     "options": [
+      "14%",
+      "16%",
+      "15%",
+      "18%"
+     ],
+     "answer": 1,
+     "explain": "لكل 5 أجزاء: 2 × 10 + 3 × 20 = 80، والتركيز = 80 ÷ 5 = 16% (Mixing Concentrations).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "متوسط 7 أعداد 15، وبعد حذف أحدها أصبح متوسط الستة الباقين 16. ما العدد المحذوف؟",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": 2,
+     "explain": "المجموع الأول = 105، والثانى = 96، فالعدد المحذوف = 105 − 96 = 9 (Removed Value).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-10",
+   "title": "الأعداد والقسمة ومسائل الأعمار",
+   "questions": [
+    {
+     "q": "ما أكبر عدد يقسم 12 و18 و24 دون باقٍ؟",
+     "options": [
+      "2",
+      "12",
+      "3",
+      "6"
+     ],
+     "answer": 3,
+     "explain": "القاسم المشترك الأكبر هو 6، لأنه أكبر عدد يقبل الأعداد الثلاثة القسمة عليه (Greatest Common Divisor).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما أصغر عدد يقبل القسمة على 4 و6 و8 دون باقٍ؟",
+     "options": [
+      "24",
+      "12",
+      "18",
+      "48"
+     ],
+     "answer": 0,
+     "explain": "المضاعف المشترك الأصغر: 8 = 2³، 6 = 2×3، 4 = 2²، فالمضاعف = 2³ × 3 = 24 (Least Common Multiple).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "أى الأعداد التالية أولى؟",
+     "options": [
+      "33",
+      "31",
+      "27",
+      "21"
+     ],
+     "answer": 1,
+     "explain": "31 لا تقبل القسمة إلا على 1 ونفسها، أما 21 و27 و33 فلكل منها قواسم أخرى (Prime Number).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "ما باقى قسمة 47 على 5؟",
+     "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 2,
+     "explain": "47 = 9 × 5 + 2، فالباقى 2 (Remainder).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "أى عدد من الأعداد التالية يقبل القسمة على 9؟",
+     "options": [
+      "456",
+      "563",
+      "821",
+      "738"
+     ],
+     "answer": 3,
+     "explain": "عدد يقبل القسمة على 9 إذا كان مجموع أرقامه يقبل القسمة على 9؛ ومجموع أرقام 738 = 18 (Divisibility Rule for 9).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "مجموع أول 5 أعداد طبيعية (1 إلى 5) يساوى:",
+     "options": [
+      "15",
+      "10",
+      "25",
+      "20"
+     ],
+     "answer": 0,
+     "explain": "المجموع = 1 + 2 + 3 + 4 + 5 = 15 (Sum of First n Natural Numbers).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "حاصل جمع عدد فردى وعدد زوجى يكون دائمًا:",
+     "options": [
+      "عددًا زوجيًا",
+      "عددًا فرديًا",
+      "صفرًا",
+      "عددًا أوليًا"
+     ],
+     "answer": 1,
+     "explain": "الفردى = زوجى + 1، فمجموعه مع عدد زوجى يبقى فرديًا (Parity of Sums).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "عمر الأب ثلاثة أمثال عمر ابنه، ومجموع أعمارهما 48 سنة. ما عمر الابن؟",
+     "options": [
+      "14 سنة",
+      "10 سنوات",
+      "12 سنة",
+      "16 سنة"
+     ],
+     "answer": 2,
+     "explain": "ليكن عمر الابن س، فالأب 3س، و4س = 48، إذن س = 12 (Age Ratio Problem).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "عمر أحمد ضعف عمر سامى، ومجموع أعمارهما 36 سنة. ما عمر أحمد؟",
+     "options": [
+      "28 سنة",
+      "20 سنة",
+      "18 سنة",
+      "24 سنة"
+     ],
+     "answer": 3,
+     "explain": "س + 2س = 36، إذن س = 12 وهو عمر سامى، وعمر أحمد 24 (Age Equations).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كان عمر شخص قبل 4 سنوات 20 سنة. كم سيكون عمره بعد 3 سنوات؟",
+     "options": [
+      "27 سنة",
+      "23 سنة",
+      "30 سنة",
+      "25 سنة"
+     ],
+     "answer": 0,
+     "explain": "العمر الحالى = 24، وبعد 3 سنوات = 27 (Age Timeline).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "عمر الأم 40 سنة وعمر ابنتها 10 سنوات. بعد كم سنة تصبح الأم ضعف ابنتها؟",
+     "options": [
+      "10 سنوات",
+      "20 سنة",
+      "25 سنة",
+      "15 سنة"
+     ],
+     "answer": 1,
+     "explain": "40 + س = 2(10 + س) ← 40 + س = 20 + 2س ← س = 20 (Age Equation).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "عدد مكون من رقمين مجموعهما 9، وإذا عُكس ترتيبهما زاد العدد 27. ما العدد؟",
+     "options": [
+      "18",
+      "27",
+      "36",
+      "45"
+     ],
+     "answer": 2,
+     "explain": "ليكن العدد 10أ + ب، والعكس 10ب + أ؛ والفرق 9(ب − أ) = 27، إذن ب − أ = 3 مع أ + ب = 9، فب = 6 و أ = 3 والعدد 36 (Digit Problem).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ثلاثة أعداد طبيعية متتالية مجموعها 72. ما العدد الأوسط؟",
+     "options": [
+      "23",
+      "22",
+      "25",
+      "24"
+     ],
+     "answer": 3,
+     "explain": "ليكن الأوسط س: (س − 1) + س + (س + 1) = 72، إذن 3س = 72 و س = 24 (Consecutive Numbers).",
+     "source": "Khan Academy — Factors, multiples and divisibility · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا كان 3س + 5 = 20، فما قيمة 6س؟",
+     "options": [
+      "30",
+      "20",
+      "15",
+      "35"
+     ],
+     "answer": 0,
+     "explain": "3س = 15، إذن س = 5، و6س = 30 (Linear Equation).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما العدد الذى إذا أُضيف إلى 15 صار 40% من 100؟",
+     "options": [
+      "30",
+      "25",
+      "20",
+      "35"
+     ],
+     "answer": 1,
+     "explain": "40% من 100 = 40، والعدد = 40 − 15 = 25 (Missing Addend).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-11",
+   "title": "الاستدلال المنطقى المتقدم",
+   "questions": [
+    {
+     "q": "كل «أ» هو «ب»، ولا يوجد «ب» هو «ج». ما الاستنتاج الصحيح؟",
+     "options": [
+      "كل «أ» هو «ج»",
+      "بعض «أ» هو «ج»",
+      "لا يوجد «أ» هو «ج»",
+      "كل «ج» هو «أ»"
+     ],
+     "answer": 2,
+     "explain": "إذا كان كل أ داخلًا فى ب، وب منفصلًا تمامًا عن ج، فلا يمكن أن يكون أ من ج (Syllogism).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "«بعض المهندسين رياضيون». ما الاستنتاج الصحيح بالضرورة؟",
+     "options": [
+      "لا مهندس رياضى",
+      "كل الرياضيين مهندسون",
+      "كل المهندسين رياضيون",
+      "بعض الرياضيين مهندسون"
+     ],
+     "answer": 3,
+     "explain": "إذا صدق أن بعض المهندسين رياضيين، صدق بالضرورة أن بعض الرياضيين مهندسين، لأن العلاقة تبادلية فى الجزئية (Conversion).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أحمد أطول من سامى، وطارق أطول من أحمد. من الأقصر؟",
+     "options": [
+      "سامى",
+      "طارق",
+      "أحمد",
+      "لا يمكن التحديد"
+     ],
+     "answer": 0,
+     "explain": "الترتيب: طارق > أحمد > سامى، فالأقصر سامى (Ordering).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كل من فى الغرفة يتحدث العربية، وسمير لا يتحدث العربية. ما الاستنتاج الصحيح؟",
+     "options": [
+      "لا يمكن الاستنتاج",
+      "سمير ليس فى الغرفة",
+      "سمير فى الغرفة",
+      "بعض من فى الغرفة لا يتحدث العربية"
+     ],
+     "answer": 1,
+     "explain": "لأن كل من فى الغرفة يتحدث العربية، فمن لا يتحدثها ليس من أهل الغرفة (Modus Tollens).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "كل الطيور لها ريش، والبطريق طائر. ما الاستنتاج الصحيح؟",
+     "options": [
+      "البطريق لا يطير إذن ليس له ريش",
+      "بعض الطيور بلا ريش",
+      "البطريق له ريش",
+      "الريش للطيور المائية فقط"
+     ],
+     "answer": 2,
+     "explain": "من صدق المقدمة الكبرى (كل الطيور لها ريش) وصدق الصغرى (البطريق طائر) يلزم أن للبطريق ريش (Deduction).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "لا يوجد قط يعرف الطيران، وميمى قط. ما الاستنتاج الصحيح؟",
+     "options": [
+      "ميمى ليس قطًا",
+      "بعض القطط تعرف الطيران",
+      "ميمى يعرف الطيران",
+      "ميمى لا يعرف الطيران"
+     ],
+     "answer": 3,
+     "explain": "الحكم الكلى ينفى عن كل قط معرفة الطيران، فينفى عن ميمى (Universal Negative).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان اليوم الأربعاء، فما اليوم بعد 10 أيام؟",
+     "options": [
+      "السبت",
+      "الجمعة",
+      "الاثنين",
+      "الأحد"
+     ],
+     "answer": 0,
+     "explain": "10 أيام = أسبوع + 3 أيام، فالأربعاء + 3 = السبت (Modular Arithmetic on Days).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "بعض الكتب مراجع، وكل مرجع موجود فى المكتبة. ما الاستنتاج الصحيح؟",
+     "options": [
+      "كل الكتب فى المكتبة",
+      "بعض الكتب فى المكتبة",
+      "كل ما فى المكتبة مراجع",
+      "لا كتاب فى المكتبة"
+     ],
+     "answer": 1,
+     "explain": "الجزء الذى هو مراجع من الكتب داخل فى المكتبة، فيلزم أن بعض الكتب فى المكتبة (Chained Syllogism).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "سيارة أسرع من دراجة، والدراجة أسرع من السير على القدم. ما الأبطأ؟",
+     "options": [
+      "السيارة",
+      "الدراجة",
+      "السير على القدم",
+      "لا يمكن التحديد"
+     ],
+     "answer": 2,
+     "explain": "الترتيب: سيارة > دراجة > سير، فالأبطأ السير (Transitive Ordering).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ما نقيض العبارة: «لا أحد نجح فى الاختبار»؟",
+     "options": [
+      "لا أحد رسب",
+      "كل الناس رسبوا",
+      "كل الناس نجحوا",
+      "بعض الناس نجحوا"
+     ],
+     "answer": 3,
+     "explain": "نقيض النفى الكلى هو الإثبات الجزئى: يوجد على الأقل شخص واحد نجح (Negation of a Universal).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كانت كل الأزهار فى الحديقة حمراء، ووجدت زهرة صفراء فى الحديقة، فماذا يلزم؟",
+     "options": [
+      "العبارة الأولى غير صحيحة",
+      "العبارة الأولى صحيحة",
+      "لا تعارض بينهما",
+      "كل الأزهار صفراء"
+     ],
+     "answer": 0,
+     "explain": "وجود زهرة واحدة مخالفة يكفى لتكذيب الحكم الكلى (Counterexample).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى صف يجلس أحمد قبل سامى مباشرة، وسامى قبل خالد مباشرة. إذا كان أحمد فى الموضع الثالث، ففى أى موضع خالد؟",
+     "options": [
+      "الثالث",
+      "الخامس",
+      "الرابع",
+      "السادس"
+     ],
+     "answer": 1,
+     "explain": "أحمد الثالث، فسامى الرابع، وخالد الخامس (Linear Arrangement).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان كل موظف مخلص يعمل بجد، ووجدت موظفًا لا يعمل بجد، فماذا يلزم؟",
+     "options": [
+      "لا يمكن الاستنتاج",
+      "كل الموظفين غير مخلصين",
+      "هذا الموظف ليس مخلصًا",
+      "بعض الموظفين مخلصون"
+     ],
+     "answer": 2,
+     "explain": "نقيض التالى ينفى المقدم: من لا يعمل بجد لا يكون مخلصًا وفق المقدمة (Contrapositive).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "«كل المصابيح فى الغرفة مضاءة» و«بعض المصابيح فى الغرفة لا تعمل». ما العلاقة بين العبارتين؟",
+     "options": [
+      "الأولى تنتج الثانية",
+      "متفقتان",
+      "لا علاقة بينهما",
+      "متناقضتان"
+     ],
+     "answer": 3,
+     "explain": "لا يمكن أن يكون كل مصباح مضاءً وفى الوقت نفسه بعضه لا يعمل، فالعبارتان متناقضتان (Contradiction).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى مجموعة من 30 شخصًا، 18 يقرؤون العربية و12 يقرؤون الإنجليزية و6 يقرؤون اللغتين. كم شخصًا لا يقرأ أىًّا منهما؟",
+     "options": [
+      "6",
+      "10",
+      "4",
+      "8"
+     ],
+     "answer": 0,
+     "explain": "عدد من يقرأ لغة واحدة على الأقل = 18 + 12 − 6 = 24، والباقى = 30 − 24 = 6 (Inclusion–Exclusion).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-12",
+   "title": "التخطيط والجدولة والاختيار",
+   "questions": [
+    {
+     "q": "ميزانية 1000 جنيه، وتكلفة الوحدة 40 جنيهًا، ومصاريف ثابتة 200 جنيه. ما أقصى عدد وحدات يمكن شراؤه؟",
+     "options": [
+      "15",
+      "20",
+      "18",
+      "25"
+     ],
+     "answer": 1,
+     "explain": "المتاح للوحدات = 1000 − 200 = 800، والعدد = 800 ÷ 40 = 20 وحدة (Budget Constraint).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "موظف لديه 8 ساعات عمل، وكل مهمة تستغرق 45 دقيقة. ما أقصى عدد مهام كاملة ينهيها؟",
+     "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+     ],
+     "answer": 2,
+     "explain": "8 ساعات = 480 دقيقة، و480 ÷ 45 = 10.67، فأقصى عدد كامل 10 مهام (Floor Division).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ثلاثة اجتماعات مدتها 30 و45 و60 دقيقة، وبين كل اجتماعين فاصل 15 دقيقة. ما إجمالى الوقت؟",
+     "options": [
+      "135 دقيقة",
+      "180 دقيقة",
+      "150 دقيقة",
+      "165 دقيقة"
+     ],
+     "answer": 3,
+     "explain": "الاجتماعات = 135 دقيقة، والفاصلان = 30 دقيقة، والإجمالى 165 دقيقة (Scheduling).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "رحلة 200 كم واستهلاك السيارة 8 لترات لكل 100 كم وسعر اللتر 12 جنيهًا. ما تكلفة الوقود؟",
+     "options": [
+      "192 جنيهًا",
+      "168 جنيهًا",
+      "216 جنيهًا",
+      "144 جنيهًا"
+     ],
+     "answer": 0,
+     "explain": "الوقود = 200 ÷ 100 × 8 = 16 لترًا، والتكلفة = 16 × 12 = 192 جنيهًا (Fuel Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "طابعة تطبع 20 صفحة فى الدقيقة. كم دقيقة تحتاج لطبع 600 صفحة؟",
+     "options": [
+      "20 دقيقة",
+      "30 دقيقة",
+      "40 دقيقة",
+      "25 دقيقة"
+     ],
+     "answer": 1,
+     "explain": "الزمن = 600 ÷ 20 = 30 دقيقة (Throughput).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ثلاث مهام مدتها 2 و3 و5 ساعات تُوزَّع على جهازين يعملان بالتوازى. ما أقل زمن إجمالى ممكن؟",
+     "options": [
+      "7 ساعات",
+      "10 ساعات",
+      "5 ساعات",
+      "6 ساعات"
+     ],
+     "answer": 2,
+     "explain": "توضع المهمتان 2 و3 على جهاز (5 ساعات) والمهمة 5 على الآخر، فينتهى العمل فى 5 ساعات (Load Balancing).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "تكلفة ساعة عمل 100 جنيه، ومشروع يحتاج 40 ساعة. ما التكلفة؟",
+     "options": [
+      "4500 جنيه",
+      "3500 جنيه",
+      "3000 جنيه",
+      "4000 جنيه"
+     ],
+     "answer": 3,
+     "explain": "التكلفة = 40 × 100 = 4000 جنيه (Labour Cost).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أنجز موظف 3 مهام من أصل 12. ما نسبة الإنجاز؟",
+     "options": [
+      "25%",
+      "20%",
+      "30%",
+      "33%"
+     ],
+     "answer": 0,
+     "explain": "النسبة = 3 ÷ 12 = 0.25 = 25% (Completion Rate).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "سعر الوحدة 15 جنيهًا، وهناك خصم 10% إذا زادت الكمية على 80 وحدة. ما تكلفة 100 وحدة؟",
+     "options": [
+      "1400 جنيهًا",
+      "1350 جنيهًا",
+      "1600 جنيه",
+      "1500 جنيهًا"
+     ],
+     "answer": 1,
+     "explain": "السعر قبل الخصم = 1500، والخصم = 150، فالتكلفة = 1350 جنيهًا (Volume Discount).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أسبوع عمل 5 أيام × 6 ساعات، والمهام المخططة تحتاج 24 ساعة. كم ساعة فائضة؟",
+     "options": [
+      "4 ساعات",
+      "8 ساعات",
+      "6 ساعات",
+      "5 ساعات"
+     ],
+     "answer": 2,
+     "explain": "الساعات المتاحة = 30، والمطلوبة 24، فالفائض 6 ساعات (Capacity Planning).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "معدل الإنجاز 15 سجلًا يوميًا، والمطلوب 90 سجلًا. كم يومًا يلزم؟",
+     "options": [
+      "8 أيام",
+      "7 أيام",
+      "5 أيام",
+      "6 أيام"
+     ],
+     "answer": 3,
+     "explain": "الأيام = 90 ÷ 15 = 6 أيام (Duration).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "عرضان لخدمة واحدة: أ بـ 1200 جنيه بضمان سنة، وب بـ 1000 جنيه بضمان 6 أشهر. أى العرضين أقل تكلفة سنويًا؟",
+     "options": [
+      "العرض أ",
+      "متساويان",
+      "العرض ب",
+      "لا يمكن المقارنة"
+     ],
+     "answer": 0,
+     "explain": "تكلفة ب سنويًا = 1000 × 2 = 2000 جنيه مقابل 1200 للعرض أ، فالعرض أ أقل (Normalising to a Year).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ميزانية سفر 5000 جنيه، تذكرة 2200، وفندق 3 ليالٍ × 600 جنيه. كم يتبقى؟",
+     "options": [
+      "1400 جنيه",
+      "1000 جنيه",
+      "1200 جنيه",
+      "800 جنيه"
+     ],
+     "answer": 1,
+     "explain": "الإجمالى = 2200 + 1800 = 4000، والمتبقى 1000 جنيه (Trip Budget).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "4 عمال يعملون 6 ساعات يوميًا، والمهمة تحتاج 36 ساعة عمل. كم ساعة عمل ناقصة فى اليوم؟",
+     "options": [
+      "6 ساعات",
+      "24 ساعة",
+      "12 ساعة",
+      "18 ساعة"
+     ],
+     "answer": 2,
+     "explain": "المتاح = 4 × 6 = 24 ساعة عمل، والناقص = 36 − 24 = 12 ساعة (Workload Gap).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "مطلوب إدخال 300 سجل فى 12 يوم عمل. ما المعدل اليومى المطلوب؟",
+     "options": [
+      "30 سجلًا",
+      "20 سجلًا",
+      "35 سجلًا",
+      "25 سجلًا"
+     ],
+     "answer": 3,
+     "explain": "المعدل = 300 ÷ 12 = 25 سجلًا يوميًا (Required Daily Rate).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-13",
+   "title": "تحليل البيانات المتقدم والمقارنات",
+   "questions": [
+    {
+     "q": "زاد سعر سلعة 10% ثم زاد الناتج 10% أخرى. ما نسبة الزيادة الإجمالية؟",
+     "options": [
+      "21%",
+      "25%",
+      "22%",
+      "20%"
+     ],
+     "answer": 0,
+     "explain": "1.1 × 1.1 = 1.21، أى زيادة 21% وليست 20% لأن الزيادة الثانية تُحسب على السعر الجديد (Compound Change).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "انخفضت قيمة 20% ثم زادت 25%. ماذا حدث للقيمة النهائية؟",
+     "options": [
+      "أعلى من الأصل 25%",
+      "مساوية للأصل",
+      "أقل من الأصل 5%",
+      "أعلى من الأصل 5%"
+     ],
+     "answer": 1,
+     "explain": "0.8 × 1.25 = 1، فعادت القيمة إلى أصلها (Reversing a Percentage Change).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "مؤشر أسعار كان 100 فى 2020 وأصبح 140 فى 2024. ما نسبة الزيادة؟",
+     "options": [
+      "28%",
+      "140%",
+      "40%",
+      "14%"
+     ],
+     "answer": 2,
+     "explain": "الزيادة = (140 − 100) ÷ 100 = 40% (Index Numbers).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "حجم السوق 8000 وحدة، وحصة شركة منه 25%. كم وحدة يبيع المنافسون؟",
+     "options": [
+      "2000",
+      "7500",
+      "4000",
+      "6000"
+     ],
+     "answer": 3,
+     "explain": "حصة الشركة = 2000 وحدة، والباقى للمنافسين = 8000 − 2000 = 6000 (Market Share).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "زاد الإنتاج من 100 وحدة إلى 121 فى سنتين بمعدل نمو سنوى ثابت. ما المعدل؟",
+     "options": [
+      "10%",
+      "21%",
+      "9%",
+      "11%"
+     ],
+     "answer": 0,
+     "explain": "1.1 × 1.1 = 1.21، فالمعدل السنوى 10% (Compound Annual Growth).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "ما قيمة 30% من 40%؟",
+     "options": [
+      "14%",
+      "12%",
+      "10%",
+      "70%"
+     ],
+     "answer": 1,
+     "explain": "0.3 × 0.4 = 0.12 = 12% (Percentage of a Percentage).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى الكسرين أكبر: 3/5 أم 5/8؟",
+     "options": [
+      "3/5",
+      "لا يمكن المقارنة",
+      "5/8",
+      "متساويان"
+     ],
+     "answer": 2,
+     "explain": "3/5 = 0.6 و5/8 = 0.625، فالثانى أكبر (Comparing Fractions).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان 60% من الموظفين 300 موظف، فما إجمالى عدد الموظفين؟",
+     "options": [
+      "600",
+      "550",
+      "450",
+      "500"
+     ],
+     "answer": 3,
+     "explain": "الإجمالى = 300 ÷ 0.6 = 500 (Finding the Base).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى القيم التالية هى الأصغر؟",
+     "options": [
+      "3/8",
+      "0.5",
+      "0.45",
+      "1/2"
+     ],
+     "answer": 0,
+     "explain": "1/2 = 0.5 و3/8 = 0.375، وهى الأصغر بين 0.45 و0.5 (Ordering Values).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "زادت كمية 50% ثم انخفضت 50%. ما نسبة الكمية النهائية من الأصلية؟",
+     "options": [
+      "125%",
+      "75%",
+      "50%",
+      "100%"
+     ],
+     "answer": 1,
+     "explain": "1.5 × 0.5 = 0.75، أى 75% من القيمة الأصلية ونقص صافٍ 25% (Successive Changes).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إجمالى الإيرادات السنوية 240 ألف جنيه موزعة بالتساوى شهريًا. ما الإيراد الشهرى؟",
+     "options": [
+      "18000 جنيه",
+      "22000 جنيه",
+      "20000 جنيه",
+      "24000 جنيه"
+     ],
+     "answer": 2,
+     "explain": "الإيراد الشهرى = 240000 ÷ 12 = 20000 جنيه (Monthly Average).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "دخل مشروع 1.2 مليون جنيه موزع على 400 مستفيد. ما نصيب الفرد؟",
+     "options": [
+      "2500 جنيه",
+      "3500 جنيه",
+      "3200 جنيه",
+      "3000 جنيه"
+     ],
+     "answer": 3,
+     "explain": "نصيب الفرد = 1200000 ÷ 400 = 3000 جنيه (Per Capita).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "انخفض عدد الوحدات من 250 إلى 200. ما نسبة الانخفاض؟",
+     "options": [
+      "20%",
+      "25%",
+      "15%",
+      "50%"
+     ],
+     "answer": 0,
+     "explain": "الانخفاض = 50، ونسبته إلى القيمة الأصلية = 50 ÷ 250 = 20% (Percentage Decrease).",
+     "source": "Khan Academy — Data and statistics · khanacademy.org/math/statistics-probability"
+    },
+    {
+     "q": "عبوة 500 مل بسعر 45 جنيهًا (3 عبوات) مقابل عبوة 1 لتر بـ 95 جنيهًا. أيهما أرخص لكل لتر؟",
+     "options": [
+      "عبوة 1 لتر",
+      "عبوة 500 مل",
+      "متساويتان",
+      "لا يمكن المقارنة"
+     ],
+     "answer": 1,
+     "explain": "3 × 500 مل = 1.5 لتر بـ 45 جنيهًا أى 30 جنيهًا للتر، مقابل 95 جنيهًا للتر، فالأولى أرخص (Unit Price).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "مشروع أ: جودة 8 (وزن 60%) وتكلفة 6 (وزن 40%). ما درجته المرجحة؟",
+     "options": [
+      "7.6",
+      "7.0",
+      "7.2",
+      "7.4"
+     ],
+     "answer": 2,
+     "explain": "الدرجة = 8 × 0.6 + 6 × 0.4 = 4.8 + 2.4 = 7.2 (Weighted Score).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
   }
  ],
  "desc": "منطق وكمي واستدلال لفظي لاختبارات التوظيف.",
