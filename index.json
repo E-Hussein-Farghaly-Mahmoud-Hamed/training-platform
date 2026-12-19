@@ -29,8 +29,8 @@
    "desc": "الاتصالات الجوية وإجراءات البرج، أعطال الملاحة (VOR/DME/ILS/NDB)، والمراقبة الرادارية وADS-B.",
    "file": "cns.json",
    "status": "live",
-   "models": 24,
-   "questions": 379
+   "models": 25,
+   "questions": 394
   },
   {
    "id": "office",
