@@ -125,8 +125,8 @@
    "desc": "مبادئ الطيران، الأرصاد الجوية، أداء الطائرة، وإجراءات السلامة.",
    "file": "aviation.json",
    "status": "live",
-   "models": 20,
-   "questions": 300
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "interviews",
@@ -269,8 +269,8 @@
    "desc": "جغرافيا وتاريخ وعلوم ومعلومات عامة موثّقة المصدر.",
    "file": "general.json",
    "status": "live",
-   "models": 20,
-   "questions": 300
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "safety",
@@ -281,8 +281,8 @@
    "desc": "مخاطر العمل، معدات الوقاية، الإسعافات الأولية، وإجراءات الطوارئ.",
    "file": "safety.json",
    "status": "live",
-   "models": 20,
-   "questions": 300
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "hr",
@@ -317,8 +317,8 @@
    "desc": "الترجمة المهنية بين العربية والإنجليزية، المصطلح، والتحرير اللغوى.",
    "file": "translation.json",
    "status": "live",
-   "models": 18,
-   "questions": 270
+   "models": 25,
+   "questions": 375
   }
  ]
 }

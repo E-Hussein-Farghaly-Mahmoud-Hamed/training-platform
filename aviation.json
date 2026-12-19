@@ -563,6 +563,936 @@
    ]
   },
   {
+   "id": "aviation-4",
+   "title": "الاتصالات الجوية والرادار",
+   "questions": [
+    {
+     "q": "فى أى نطاق ترددات تعمل الاتصالات الصوتية فى الطيران المدنى (VHF)؟",
+     "options": [
+      "118.000–136.975 ميجاهرتز",
+      "225–400 ميجاهرتز",
+      "88.0–108.0 ميجاهرتز",
+      "960–1215 ميجاهرتز"
+     ],
+     "answer": 0,
+     "explain": "نطاق VHF المخصص للاتصالات الجوية من 118.000 إلى 136.975 ميجاهرتز، وكل قناة بتباعد 25 كيلوهرتز أو 8.33 كيلوهرتز.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما تردد الاستغاثة الجوى الدولى (VHF)؟",
+     "options": [
+      "118.0 ميجاهرتز",
+      "121.5 ميجاهرتز",
+      "136.975 ميجاهرتز",
+      "108.0 ميجاهرتز"
+     ],
+     "answer": 1,
+     "explain": "121.5 ميجاهرتز هو تردد الاستغاثة والطوارئ الدولى للطيران المدنى، ويُراقَب للاستغاثة والنداء.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما وظيفة الرادار الثانوى (SSR) فى المراقبة الجوية؟",
+     "options": [
+      "قياس درجة الحرارة",
+      "تصوير المدرج",
+      "استجواب أجهزة الإرسال والاستقبال على الطائرة والحصول على رمز وارتفاع",
+      "تحديد سرعة الرياح"
+     ],
+     "answer": 2,
+     "explain": "SSR يرسل استجوابًا على 1030 ميجاهرتز فترد الطائرة على 1090 ميجاهرتز برمزها وارتفاعها، وهو أساس المراقبة الحديثة.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما رمز الإرسال والاستقبال (Squawk) المخصص لحالة الاستيلاء غير المشروع (Hijack)؟",
+     "options": [
+      "7000",
+      "7600",
+      "7700",
+      "7500"
+     ],
+     "answer": 3,
+     "explain": "7500 للاستيلاء، و7600 لفقد الاتصال اللاسلكى، و7700 للطوارئ العامة؛ وهى رموز معيارية دولية.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما رمز الإرسال والاستقبال الذى يدل على فقدان الاتصال اللاسلكى؟",
+     "options": [
+      "7600",
+      "7500",
+      "7700",
+      "1200"
+     ],
+     "answer": 0,
+     "explain": "7600 يُضبط عند فقد الاتصال اللاسلكى ليتمكن المراقب من التعرف على حالة الطائرة.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما وظيفة نظام VOR؟",
+     "options": [
+      "كشف العواصف الرعدية",
+      "تحديد اتجاه الطائرة بالنسبة لمحطة أرضية للملاحة",
+      "تحديد الارتفاع فوق سطح البحر",
+      "الهبوط الآلى الكامل"
+     ],
+     "answer": 1,
+     "explain": "VOR محطة ملاحة أرضية تحدد خط اتجاه (Radial) من المحطة إلى الطائرة، ويعمل فى نطاق 108.0–117.95 ميجاهرتز.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "أى أنظمة الملاحة يوفر معلومات المسافة من المحطة الأرضية؟",
+     "options": [
+      "ILS",
+      "NDB",
+      "DME",
+      "VOR فقط"
+     ],
+     "answer": 2,
+     "explain": "DME يقيس المسافة المائلة (Slant Range) من الطائرة إلى المحطة باستخدام زمن تأخر الاستجابة.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "فى نظام الهبوط الآلى (ILS)، ما وظيفة مسار الانحدار (Glide Path)؟",
+     "options": [
+      "تحديد الاتجاه الأفقى فقط",
+      "تحديد سرعة الرياح",
+      "توفير المسافة من المدرج",
+      "توجيه الطائرة رأسيًا إلى نقطة الهبوط بزاوية ثابتة"
+     ],
+     "answer": 3,
+     "explain": "الـ Localizer يوجه أفقيًا والـ Glide Path يوجه رأسيًا بزاوية اقتراب ثابتة (عادة نحو 3 درجات).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "لماذا يُطلب من الطيار إعادة قراءة (Readback) التعليمات الحساسة؟",
+     "options": [
+      "للتأكد من استقبال التعليمات وفهمها بالشكل الصحيح",
+      "لتسجيل الحوار فقط",
+      "لتقصير زمن الاتصال",
+      "لأنها إجراء اختيارى"
+     ],
+     "answer": 0,
+     "explain": "إعادة قراءة التصاريح والارتفاعات والمسارات تكشف سوء الفهم قبل تنفيذه (Readback Requirement).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما المقصود بـ «Squawk Ident»؟",
+     "options": [
+      "إطفاء الجهاز",
+      "تشغيل وظيفة التعريف فى جهاز الإرسال والاستقبال لإبراز الطائرة على شاشة المراقب",
+      "طلب الهبوط",
+      "تغيير التردد"
+     ],
+     "answer": 1,
+     "explain": "Ident يُرسل نبضة تعريف تجعل الهدف يبرز على شاشة المراقب لتأكيد الهوية (Identification).",
+     "source": "FAA — Aeronautical Information Manual (AIM) · faa.gov/air_traffic/publications/atpubs/aim_html"
+    },
+    {
+     "q": "ما الفرق بين الرادار الأولى (Primary Radar) والثانوى (Secondary Radar)؟",
+     "options": [
+      "لا فرق بينهما",
+      "الثانية لا تحتاج جهازًا على الطائرة",
+      "الأولى تعتمد على انعكاس الإشارة من جسم الطائرة، والثانية على استجابة جهاز الطائرة",
+      "الأولى تعمل بالأقمار الصناعية"
+     ],
+     "answer": 2,
+     "explain": "الرادار الأولى يرصد الانعكاس الفيزيائى، والثانوى يعتمد على إجابة Transponder التى تحمل بيانات إضافية.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما المقصود بالاتصال «Simplex» فى الاتصالات الجوية؟",
+     "options": [
+      "الاتصال المكتوب",
+      "الاتصال عبر الأقمار",
+      "الإرسال فى اتجاهين فى الوقت نفسه",
+      "الإرسال فى اتجاه واحد فى اللحظة الواحدة، فلا يمكن الإرسال والاستقبال معًا"
+     ],
+     "answer": 3,
+     "explain": "الاتصالات الجوية الصوتية نصف مزدوجة (Simplex)، لذا يلزم انتظار انتهاء الآخر قبل التحدث.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما المقصود بعبارة «Standby» فى الاتصالات الجوية؟",
+     "options": [
+      "انتظر، سأعاود الاتصال بك",
+      "أعد الاتصال على تردد آخر",
+      "نفّذ التعليمات فورًا",
+      "ارفع مستوى الطيران"
+     ],
+     "answer": 0,
+     "explain": "Standby تعنى أن المراقب سيعود إليك، ولا تعنى موافقة أو تصريحًا (Phraseology).",
+     "source": "FAA — Aeronautical Information Manual (AIM) · faa.gov/air_traffic/publications/atpubs/aim_html"
+    },
+    {
+     "q": "لماذا تُستخدم الأبجدية الصوتية (Alpha, Bravo, Charlie) فى الاتصالات الجوية؟",
+     "options": [
+      "لتقصير المكالمة",
+      "لتجنب الخلط بين الحروف المتشابهة فى الصوت",
+      "لإخفاء الأسماء",
+      "لتشفير الرسائل"
+     ],
+     "answer": 1,
+     "explain": "الأبجدية الصوتية الدولية تحد من سوء الفهم فى القنوات الصوتية المزدحمة (ICAO Spelling Alphabet).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما الإجراء الصحيح عند تداخل إرسالين على التردد نفسه؟",
+     "options": [
+      "تغيير التردد دون إبلاغ",
+      "الإرسال بصوت أعلى",
+      "إعادة الإرسال بعد التأكد من خلو التردد",
+      "الاستمرار فى الإرسال"
+     ],
+     "answer": 2,
+     "explain": "التداخل (Stepped On) يعنى ضياع الرسالة؛ يُنتظر خلو التردد ثم تُعاد الرسالة كاملة.",
+     "source": "FAA — Aeronautical Information Manual (AIM) · faa.gov/air_traffic/publications/atpubs/aim_html"
+    }
+   ]
+  },
+  {
+   "id": "aviation-5",
+   "title": "المطارات والمدارج والعلامات",
+   "questions": [
+    {
+     "q": "كم عدد الحروف فى رمز مطار ICAO، وماذا يمثل؟",
+     "options": [
+      "ثلاثة حروف تمثل المدينة",
+      "خمسة أرقام للمدرج",
+      "حرفان يمثلان الشركة",
+      "أربعة حروف تحدد الدولة والمطار"
+     ],
+     "answer": 3,
+     "explain": "رمز ICAO من أربعة حروف: الأول للدولة/المنطقة والبقية للمطار، مثل HECA لمطار القاهرة الدولى.",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما رمز IATA لمطار القاهرة الدولى؟",
+     "options": [
+      "CAI",
+      "CAIRO",
+      "HECA",
+      "EGY"
+     ],
+     "answer": 0,
+     "explain": "رمز IATA من ثلاثة حروف ويُستخدم فى حجوزات السفر (CAI)، بينما HECA هو رمز ICAO.",
+     "source": "IATA — Airline and Airport Codes · iata.org"
+    },
+    {
+     "q": "ما المقصود بالساحة (Apron) فى المطار؟",
+     "options": [
+      "مسار الطائرة فى الجو",
+      "المنطقة المخصصة لوقوف الطائرات وتحميلها وإنزالها",
+      "برج المراقبة",
+      "المدرج الرئيسى"
+     ],
+     "answer": 1,
+     "explain": "الأبرون منطقة وقوف وتشغيل أرضى للطائرات، منفصلة عن المدرج والممرات (Apron / Ramp).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بالممر (Taxiway)؟",
+     "options": [
+      "منطقة انتظار الركاب",
+      "مسار الهبوط",
+      "مسار مخصص لحركة الطائرات على الأرض بين المدرج ومواقف الوقوف",
+      "مسار الإقلاع"
+     ],
+     "answer": 2,
+     "explain": "الممر يربط المدرج بالأبرون، وتُحدد حدوده بخطوط صفراء وممرات انتظار (Taxiway).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما دلالة الخطوط البيضاء المتوازية الطولية عند بداية المدرج (Threshold Markings)؟",
+     "options": [
+      "تحديد مسار الممر",
+      "تحديد نهاية المدرج",
+      "تحديد أماكن وقوف الطائرات",
+      "تحديد بداية منطقة الهبوط الصالحة"
+     ],
+     "answer": 3,
+     "explain": "علامات العتبة تحدد بداية الجزء الصالح للهبوط، وعددها يتناسب مع عرض المدرج (Threshold Markings).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بالعتبة المزاحة (Displaced Threshold)؟",
+     "options": [
+      "عتبة نُقلت للأمام لتقصير مسافة الهبوط المتاحة مع بقاء جزء من المدرج للإقلاع",
+      "عتبة تُستخدم للإقلاع فقط",
+      "منطقة وقوف",
+      "مدرج مغلق"
+     ],
+     "answer": 0,
+     "explain": "إزاحة العتبة تتيح استخدام الجزء الأول للإقلاع والتاكسى فقط، وتقلل المسافة المتاحة للهبوط (Displaced Threshold).",
+     "source": "FAA — Aeronautical Information Manual (AIM) · faa.gov/air_traffic/publications/atpubs/aim_html"
+    },
+    {
+     "q": "ما وظيفة منطاد الرياح (Windsock) فى المطار؟",
+     "options": [
+      "إضاءة المدرج",
+      "بيان اتجاه الريح تقريبًا وسرعتها النسبية",
+      "تحديد الرؤية",
+      "قياس الضغط الجوى"
+     ],
+     "answer": 1,
+     "explain": "المنطاد يوضح اتجاه الريح وميله الذى يعكس سرعتها تقريبًا، ويساعد الطيار فى اختيار المدرج والريح الجانبية.",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بعلامة موقع الانتظار (Holding Position Marking) على الممر؟",
+     "options": [
+      "علامة اتجاه الريح",
+      "علامة موقف الطائرة",
+      "خط مزدوج متقطع يحدد مكان التوقف قبل دخول المدرج",
+      "علامة منطقة الصيانة"
+     ],
+     "answer": 2,
+     "explain": "الخط المتصل مع المتقطع يحدد حد الانتظار قبل المدرج، ولا يجوز تجاوزه دون تصريح (Runway Holding Position).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بمنطقة اللمس (Touchdown Zone) فى المدرج؟",
+     "options": [
+      "منتصف المدرج",
+      "منطقة الممر",
+      "نهاية المدرج",
+      "الجزء الأول من المدرج حيث يُتوقع ملامسة الطائرة الأرض"
+     ],
+     "answer": 3,
+     "explain": "منطقة اللمس هى الجزء الأول بعد العتبة، وتُعلَّم بعلامات جانبية للمساعدة فى تقدير نقطة الهبوط (TDZ).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما وظيفة نظام ATIS فى المطار؟",
+     "options": [
+      "بث معلومات المطار والطقس المتكررة للطيارين قبل الاتصال بالمراقبة",
+      "تحديد مواعيد الرحلات",
+      "حجز مواقف الطائرات",
+      "إصدار تصاريح الهبوط"
+     ],
+     "answer": 0,
+     "explain": "ATIS بث مستمر بمعلومات الطقس والمدرج المستخدم والضغط الجوى، ويُشار إلى رقمه عند الاتصال (Automatic Terminal Information Service).",
+     "source": "FAA — Aeronautical Information Manual (AIM) · faa.gov/air_traffic/publications/atpubs/aim_html"
+    },
+    {
+     "q": "ما المقصود بالمدرج الرئيسى والمدرج الفرعى فى مطار واحد؟",
+     "options": [
+      "المدرج الأقرب للمحطة",
+      "المدرج الأنسب لاتجاه الريح السائد والذى يخدم الحركة الأساسية",
+      "المدرج المضاء فقط",
+      "المدرج الأطول دائمًا"
+     ],
+     "answer": 1,
+     "explain": "اختيار المدرج يعتمد على اتجاه الريح والحركة، والمدرج الرئيسى هو المستخدم عادة وفق الريح السائدة.",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما دلالة الحرف L أو R بعد رقم المدرج مثل 09L؟",
+     "options": [
+      "المدرج الأطول",
+      "المدرج المخصص للهبوط فقط",
+      "المدرج الأيسر من زوج متوازٍ",
+      "المدرج المغلق"
+     ],
+     "answer": 2,
+     "explain": "L وR وC تعنى Left وRight وCentre للمدارج المتوازية التى تحمل الرقم نفسه (Parallel Runways).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بإضاءة الاقتراب (Approach Lighting System)؟",
+     "options": [
+      "أضواء المبنى",
+      "أضواء الممر",
+      "أضواء مواقف الطائرات",
+      "منظومة أضواء تمتد قبل العتبة لمساعدة الطيار فى مرحلة الاقتراب"
+     ],
+     "answer": 3,
+     "explain": "أضواء الاقتراب تُظهر خط الاقتراب وتقلل خطر الهبوط قبل العتبة، وتُصنَّف بحسب دقتها (ALS).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "لماذا تُنظَّف المدرجات من المطاط والحصى المتراكم؟",
+     "options": [
+      "لأن الترسبات تقلل تماسك العجلات وكفاءة الكبح",
+      "لأنها تزيد وزن الطائرة",
+      "لأنها تغيّر لون المدرج",
+      "لأنها تمنع الإضاءة"
+     ],
+     "answer": 0,
+     "explain": "ترسبات المطاط تقلل معامل الاحتكاك خاصة فى المدرج المبلل، فتُزال دوريًا لضمان الكبح (Runway Friction).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بالمطار البديل (Alternate Aerodrome) فى خطة الطيران؟",
+     "options": [
+      "مطار للشحن فقط",
+      "مطار يُحدد مسبقًا للهبوط إذا تعذر الهبوط فى المطار المقصود",
+      "مطار مغلق",
+      "مطار للصيانة"
+     ],
+     "answer": 1,
+     "explain": "المطار البديل يُختار بناءً على الطقس وحالة المدرج والمسافة، ويُذكر فى خطة الطيران (Alternate).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    }
+   ]
+  },
+  {
+   "id": "aviation-6",
+   "title": "أداء الطائرة والسرعات الحرجة",
+   "questions": [
+    {
+     "q": "ما المقصود بسرعة القرار V1؟",
+     "options": [
+      "سرعة أفضل انحدار",
+      "سرعة الهبوط",
+      "السرعة التى بعدها يجب الاستمرار فى الإقلاع ولا يمكن التوقف بأمان على المدرج المتبقى",
+      "سرعة عدم تجاوز السرعة القصوى"
+     ],
+     "answer": 2,
+     "explain": "V1 هى سرعة القرار: قبلها يمكن إلغاء الإقلاع بأمان، وبعدها يُكمل الطيار الإقلاع (Takeoff Decision Speed).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بسرعة الدوران VR؟",
+     "options": [
+      "سرعة الاقتراب النهائى",
+      "سرعة الهبوط",
+      "سرعة عدم تجاوز السرعة القصوى",
+      "السرعة التى يبدأ عندها سحب الطائرة للدوران ورفع المقدمة"
+     ],
+     "answer": 3,
+     "explain": "عند VR يبدأ الطيار فى رفع مقدمة الطائرة للدوران نحو وضع الإقلاع (Rotation Speed).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بـ VNE؟",
+     "options": [
+      "السرعة القصوى التى لا يجوز تجاوزها بأى حال",
+      "سرعة الهبوط الآمن",
+      "سرعة القرار",
+      "سرعة أفضل صعود"
+     ],
+     "answer": 0,
+     "explain": "VNE هى الحد الأعلى المطلق للسرعة الجوية، وتجاوزها يعرض الهيكل لأحمال قد تُسبب تلفًا (Never Exceed Speed).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بسرعة VS0؟",
+     "options": [
+      "سرعة أفضل انحدار",
+      "سرعة انهيار الرفع فى وضع القلابات والعتاد مهيأ للهبوط",
+      "سرعة الإقلاع الآمن",
+      "سرعة عدم تجاوز"
+     ],
+     "answer": 1,
+     "explain": "VS0 هى سرعة الانهيار فى وضع الهبوط (قلابات وعتاد منزل)، وتُستخدم لحساب سرعات الاقتراب (Stall Speed, Landing Configuration).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "كيف تتغير سرعة انهيار الرفع (Stall Speed) عند زيادة الوزن؟",
+     "options": [
+      "تقل",
+      "تصبح صفرًا",
+      "تزيد",
+      "لا تتغير"
+     ],
+     "answer": 2,
+     "explain": "الوزن الأكبر يحتاج رفعًا أكبر، ورفع الانهيار يتناسب مع مربع السرعة، فتزيد سرعة الانهيار (Stall Speed vs Weight).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بتأثير الأرض (Ground Effect)؟",
+     "options": [
+      "تغير اتجاه الريح",
+      "زيادة السحب دائمًا",
+      "انخفاض قدرة المحرك",
+      "انخفاض السحب المحثّى وزيادة الرفع عند الطيران قريبًا من الأرض بمسافة نحو باع الجناح"
+     ],
+     "answer": 3,
+     "explain": "قرب الطائرة من الأرض يحد من الدوامات الطرفية فيقل السحب المحثّى ويبدو أن الطائرة «تطفو» فوق المدرج (Ground Effect).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بسقف الخدمة (Service Ceiling)؟",
+     "options": [
+      "أقصى ارتفاع يبقى عنده معدل الصعود أعلى من حد ضئيل محدد",
+      "أقصى ارتفاع للمطار",
+      "أقصى ارتفاع للسحاب",
+      "أقصى ارتفاع للمراقبة"
+     ],
+     "answer": 0,
+     "explain": "سقف الخدمة هو الارتفاع الذى ينخفض عنده أقصى معدل صعود إلى حد ضئيل، فوقه يتراجع الأداء (Service Ceiling).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "أى مما يلى يزيد مسافة الإقلاع المطلوبة؟",
+     "options": [
+      "المدرج المبلل مع ريح أمامية",
+      "الارتفاع العالى ودرجة الحرارة المرتفعة والوزن الزائد",
+      "الريح الأمامية القوية",
+      "انخفاض الوزن"
+     ],
+     "answer": 1,
+     "explain": "الارتفاع والحرارة والوزن تقلل أداء المحرك والرفع فتزيد مسافة الإقلاع (Takeoff Performance Factors).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بأفضل سرعة انحدار (Best Glide Speed)؟",
+     "options": [
+      "أقصى سرعة ممكنة",
+      "أقل سرعة ممكنة",
+      "السرعة التى تعطى أطول مسافة أفقية لكل وحدة ارتفاع مفقودة",
+      "سرعة الاقتراب"
+     ],
+     "answer": 2,
+     "explain": "فى حال فقد المحرك تُستخدم أفضل سرعة انحدار لتحقيق أطول مسافة طيران ممكنة (Best Glide).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالدفع (Thrust) فى الطائرة النفاثة؟",
+     "options": [
+      "قوة الجذب الأرضى",
+      "قوة رفع الجناح",
+      "قوة الكبح",
+      "القوة الناتجة عن تسريع كتلة الهواء إلى الخلف"
+     ],
+     "answer": 3,
+     "explain": "المحرك النفاث ينتج دفعًا برد فعل تسريع الهواء للخلف، والدفع يقابل السحب فى الطيران المستوى (Jet Thrust).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "كيف تؤثر الريح الخلفية (Tailwind) على مسافة الهبوط؟",
+     "options": [
+      "تزيدها",
+      "تلغيها",
+      "تقللها",
+      "لا تؤثر"
+     ],
+     "answer": 0,
+     "explain": "الريح الخلفية تقلل السرعة الأرضية المطلوبة للاقتراب لكنها تزيد مسافة التوقف بعد اللمس (Tailwind on Landing).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالزاوية الحرجة للهجوم (Critical Angle of Attack)؟",
+     "options": [
+      "زاوية صعود المحرك",
+      "الزاوية التى يحدث عندها انهيار الرفع مهما كانت السرعة والوزن",
+      "زاوية الاقتراب",
+      "زاوية ميل الجناح"
+     ],
+     "answer": 1,
+     "explain": "تجاوز الزاوية الحرجة يؤدى إلى انهيار الرفع (Stall) عند أى سرعة أو وزن أو وضع طيران.",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما أثر فتح القلابات (Flaps) على سرعة الانهيار؟",
+     "options": [
+      "تلغي الرفع",
+      "تزيد سرعة الانهيار",
+      "تقلل سرعة الانهيار وتزيد الرفع مع زيادة السحب",
+      "لا تؤثر"
+     ],
+     "answer": 2,
+     "explain": "القلابات تزيد مساحة الجناح وتحدب السطح فيزيد الرفع وتقل سرعة الانهيار، مع زيادة السحب (Flap Effect).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "لماذا يُعد الوزن والتوازن مهمًا لأداء الطائرة؟",
+     "options": [
+      "لأنه يحدد عدد الركاب فقط",
+      "لأنه يحدد لون الطائرة",
+      "لأنه يؤثر فى الاتصالات",
+      "لأن تجاوز الوزن أو خروج مركز الثقل عن حدوده يضعف الأداء والتحكم"
+     ],
+     "answer": 3,
+     "explain": "الوزن الزائد وموضع مركز الثقل يؤثران فى مسافات الإقلاع والهبوط والاتزان والانهيار (Weight and Balance).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالسرعة الجوية الحقيقية (True Airspeed)؟",
+     "options": [
+      "السرعة الفعلية للطائرة بالنسبة للهواء بعد تصحيح السرعة المشار إليها للارتفاع والحرارة",
+      "السرعة المشار إليها دون تصحيح",
+      "سرعة الريح",
+      "السرعة بالنسبة للأرض"
+     ],
+     "answer": 0,
+     "explain": "TAS هى السرعة الفعلية عبر كتلة الهواء، وتزيد عن السرعة المشار إليها مع الارتفاع (True Airspeed).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    }
+   ]
+  },
+  {
+   "id": "aviation-7",
+   "title": "الضغط الجوى والرياح والأرصاد",
+   "questions": [
+    {
+     "q": "ما المقصود بضبط QNH فى مقياس الارتفاع؟",
+     "options": [
+      "ضبط يعطى الارتفاع فوق المطار",
+      "ضبط يعطى الارتفاع فوق مستوى سطح البحر عند وجود الطائرة على الأرض",
+      "الضبط القياسى 1013.25",
+      "ضبط يعطى السرعة"
+     ],
+     "answer": 1,
+     "explain": "QNH يُضبط على الضغط المكافئ لسطح البحر فيقرأ المقياس الارتفاع فوق سطح البحر (Altimeter Setting).",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما المقصود بضبط QFE؟",
+     "options": [
+      "ضبط للسرعة",
+      "ضبط يعطى الارتفاع فوق سطح البحر",
+      "ضبط يعطى الارتفاع فوق مستوى المطار",
+      "الضبط القياسى"
+     ],
+     "answer": 2,
+     "explain": "QFE يجعل المقياس يقرأ صفرًا على المدرج، ويُستخدم فى بعض المطارات لإظهار الارتفاع فوق المطار.",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما الضبط القياسى (Standard Pressure) المستخدم فى مستويات الطيران؟",
+     "options": [
+      "1020 هيكتوباسكال",
+      "950 هيكتوباسكال",
+      "1000 هيكتوباسكال",
+      "1013.25 هيكتوباسكال"
+     ],
+     "answer": 3,
+     "explain": "فوق ارتفاع الانتقال يُضبط المقياس على 1013.25 hPa (29.92 inHg) وتُقرأ مستويات الطيران (Flight Levels).",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما المقصود بارتفاع الانتقال (Transition Altitude)؟",
+     "options": [
+      "الارتفاع الذى يتغير عنده الضبط من QNH إلى الضبط القياسى أثناء الصعود",
+      "ارتفاع بداية الهبوط",
+      "ارتفاع السحاب",
+      "ارتفاع المدرج"
+     ],
+     "answer": 0,
+     "explain": "عند ارتفاع الانتقال يتغير الضبط إلى القياسى، وفى الهبوط يتغير عند مستوى الانتقال (Transition Level).",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما الفرق بين METAR وTAF؟",
+     "options": [
+      "كلاهما رصد",
+      "METAR رصد لحالة الطقس الحالية، وTAF تنبؤ للطقس فى مطار لفترة قادمة",
+      "METAR تنبؤ وTAF رصد",
+      "كلاهما تنبؤ"
+     ],
+     "answer": 1,
+     "explain": "METAR تقرير رصد دورى، وTAF تنبؤ بالمطار عادة لـ 24 أو 30 ساعة (Aviation Routine Weather Report vs Forecast).",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما المقصود بالريح الهابطة الدقيقة (Microburst)؟",
+     "options": [
+      "ريح جانبية خفيفة",
+      "ضباب صباحى",
+      "تيار هوائى هابط شديد ومحدود الانتشار يسبب تغيرًا مفاجئًا فى الريح قرب الأرض",
+      "دوامة خلف الأجنحة"
+     ],
+     "answer": 2,
+     "explain": "الميكروبَست هبوط مفاجئ للهواء البارد ينتج عنه ريح خلفية ثم أمامية، وهو خطر بالغ فى الاقتراب والهبوط.",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "فى أى ظروف تتكون عادة سحابة الضباب الإشعاعى (Radiation Fog)؟",
+     "options": [
+      "عاصفة رعدية",
+      "نهار مشمس مع ريح قوية",
+      "ارتفاع شديد الحرارة",
+      "ليلة صافية هادئة مع تبريد سريع للأرض"
+     ],
+     "answer": 3,
+     "explain": "الضباب الإشعاعى يتكون ليلًا عند صفاء السماء وسكون الريح فيبرد سطح الأرض والهواء الملامس له حتى التشبع.",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما المقصود بضباب التصادم (Advection Fog)؟",
+     "options": [
+      "هواء دافئ رطب يمر فوق سطح بارد فيبرد ويتكثف",
+      "تبريد ليلى ساكن",
+      "تكوّن سحاب رعدى",
+      "تبخر ماء المطر"
+     ],
+     "answer": 0,
+     "explain": "ضباب التصادم يتكون بحركة الهواء الدافئ الرطب فوق سطح بارد، ويظهر غالبًا قرب السواحل (Advection Fog).",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما الظروف التى تُسبب تراكم الجليد على هيكل الطائرة؟",
+     "options": [
+      "هواء جاف وحار",
+      "وجود قطرات ماء فوق مبردة فى هواء بدرجة قريبة من الصفر أو أقل",
+      "ريح خلفية قوية",
+      "ارتفاع منخفض ورطوبة منخفضة"
+     ],
+     "answer": 1,
+     "explain": "القطرات فوق المبردة تبقى سائلة تحت الصفر وتتجمد عند ملامسة الهيكل، فتزيد الوزن وتقلل الرفع (Airframe Icing).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما معدل التغير الحرارى فى الغلاف الجوى القياسى (ISA) لكل 1000 قدم؟",
+     "options": [
+      "نحو 10 درجات ارتفاعًا",
+      "نحو 5 درجات انخفاضًا",
+      "نحو درجتين مئويتين انخفاضًا",
+      "لا تغيّر"
+     ],
+     "answer": 2,
+     "explain": "فى الغلاف الجوى القياسى تنخفض الحرارة نحو 1.98°C لكل 1000 قدم حتى ارتفاع 36000 قدم تقريبًا (Lapse Rate).",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما المقصود بالريح الجانبية (Crosswind Component)؟",
+     "options": [
+      "سرعة الريح الكلية",
+      "اتجاه الريح فقط",
+      "المركبة الموازية للمدرج",
+      "المركبة الأفقية للريح العمودية على محور المدرج"
+     ],
+     "answer": 3,
+     "explain": "الريح الجانبية تحدد صعوبة الهبوط والإقلاع، وتُقارن بحد الطائرة المسموح (Crosswind Component).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما دلالة تقرير METAR مثل «27015KT»؟",
+     "options": [
+      "الريح من 270 درجة بسرعة 15 عقدة",
+      "الرؤية 15 كيلومترًا",
+      "الضغط 270 هيكتوباسكال",
+      "الريح من 15 درجة بسرعة 270 عقدة"
+     ],
+     "answer": 0,
+     "explain": "فى METAR تُكتب الريح كاتجاه ثلاث خانات ثم سرعة بخانتين ثم KT للعقد، و27015KT تعنى 270° بسرعة 15 عقدة.",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "ما الخطر الأساسى من الريح الجانبية القوية أثناء الهبوط؟",
+     "options": [
+      "فقد الاتصال اللاسلكى",
+      "انحراف الطائرة عن محور المدرج واحتمال خروجها عنه",
+      "زيادة سرعة الانهيار",
+      "تجمّد الوقود"
+     ],
+     "answer": 1,
+     "explain": "الريح الجانبية تدفع الطائرة عن المحور، وتحتاج تصحيحًا بالانزلاق أو بالاتجاه حتى اللمس (Crosswind Landing).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالرؤية الأفقية (Visibility) فى تقارير الطقس؟",
+     "options": [
+      "مدى الرادار",
+      "ارتفاع قاعدة السحاب",
+      "أقصى مسافة يمكن رؤية الأجسام البارزة عندها",
+      "سرعة الريح"
+     ],
+     "answer": 2,
+     "explain": "الرؤية تقيس وضوح الرؤية الأفقية وتؤثر فى قواعد الطيران المرئى وإجراءات الاقتراب (Flight Visibility).",
+     "source": "ICAO Annex 3 — Meteorological Service for International Air Navigation · icao.int"
+    },
+    {
+     "q": "لماذا تُعد العواصف الرعدية خطرًا على الطائرات؟",
+     "options": [
+      "لأنها تزيد مدى الرادار",
+      "لأنها تقلل استهلاك الوقود",
+      "لأنها تغيّر لون السماء فقط",
+      "لاحتوائها تيارات صاعدة وهابطة شديدة وريح قص وجليد وحبات برد"
+     ],
+     "answer": 3,
+     "explain": "السحاب الرعدى (Cb) يجمع ريح القص والتيارات الشديدة والجليد والبرد، ويُتجنب بالمسافة الكافية.",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    }
+   ]
+  },
+  {
+   "id": "aviation-8",
+   "title": "تنظيم الحركة الجوية والفراغ الجوى",
+   "questions": [
+    {
+     "q": "ما وظيفة برج المراقبة (Tower) فى المطار؟",
+     "options": [
+      "إدارة حركة الطائرات على المدرج وفى الجو المحيط بالمطار",
+      "تقديم خدمة الطقس",
+      "إدارة الرحلات بعيدة المدى",
+      "إصدار تصاريح الهبوط فقط"
+     ],
+     "answer": 0,
+     "explain": "برج المراقبة يقدم خدمة مراقبة المطار (Aerodrome Control) للمدرج والممرات والجو القريب.",
+     "source": "ICAO Annex 11 — Air Traffic Services · icao.int"
+    },
+    {
+     "q": "ما الفرق بين Tower وGround فى المطارات الكبيرة؟",
+     "options": [
+      "Ground للشحن فقط",
+      "Ground يدير حركة الممرات على الأرض وTower يدير المدرج والإقلاع والهبوط",
+      "Ground يدير الطيران وTower يدير الممرات",
+      "لا فرق"
+     ],
+     "answer": 1,
+     "explain": "تُقسَّم المراقبة الأرضية إلى Ground للممرات والمواقف وTower للمدرج والجو القريب (Ground vs Tower Control).",
+     "source": "ICAO Annex 11 — Air Traffic Services · icao.int"
+    },
+    {
+     "q": "ما وظيفة مراقبة الاقتراب (Approach Control)؟",
+     "options": [
+      "إدارة الممرات الأرضية",
+      "إدارة الرحلات بين الدول",
+      "إدارة الطائرات الصاعدة والهابطة فى نطاق المطار",
+      "إدارة مواقف السيارات"
+     ],
+     "answer": 2,
+     "explain": "مراقبة الاقتراب تدير حركة الصعود والهبوط وتُسلِّم الطائرة إلى البرج أو إلى مركز المنطقة (Approach Control).",
+     "source": "ICAO Annex 11 — Air Traffic Services · icao.int"
+    },
+    {
+     "q": "ما المقصود بمركز مراقبة المنطقة (Area Control Centre)؟",
+     "options": [
+      "وحدة إدارة المطار",
+      "وحدة الشحن",
+      "وحدة الصيانة",
+      "وحدة تدير الحركة الجوية فى مساحات واسعة بين المطارات"
+     ],
+     "answer": 3,
+     "explain": "مركز المنطقة يدير الطيران فى المسارات الجوية العليا والدنيا بين المطارات (ACC / En-route).",
+     "source": "ICAO Annex 11 — Air Traffic Services · icao.int"
+    },
+    {
+     "q": "ما المقصود بالتصريح الجوى (Clearance)؟",
+     "options": [
+      "إذن محدد يصدره المراقب لتنفيذ إجراء أو مسار بشروط واضحة",
+      "إذن سفر للركاب",
+      "شهادة صلاحية",
+      "تصريح هبوط فورى"
+     ],
+     "answer": 0,
+     "explain": "التصريح يحدد المسار والارتفاع والسرعة والحدود، ولا يجوز تنفيذه جزئيًا أو تعديله دون موافقة (ATC Clearance).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "فى نظام المستويات نصف الدائرية، أى مستويات الطيران تُستخدم للمسارات المغناطيسية من 000 إلى 179 درجة؟",
+     "options": [
+      "المستويات الزوجية",
+      "المستويات الفردية",
+      "أى مستوى دون قيد",
+      "المستويات الزوجية والفردية معًا"
+     ],
+     "answer": 1,
+     "explain": "للمسارات من 000 إلى 179 تُستخدم المستويات الفردية، ومن 180 إلى 359 تُستخدم الزوجية (Semicircular Rule).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما المقصود بالفصل الرأسى (Vertical Separation)؟",
+     "options": [
+      "فصل الطائرات بالسرعة",
+      "فصل الطائرات زمنيًا فقط",
+      "إبقاء الطائرات على ارتفاعات مختلفة بمسافة رأسية محددة",
+      "إبقاء الطائرات على مسارات متوازية فقط"
+     ],
+     "answer": 2,
+     "explain": "الفصل الرأسى يضمن مسافة ارتفاع محددة بين الطائرات، ويكون عادة 1000 قدم تحت FL290 فى نطاق RVSM.",
+     "source": "ICAO Annex 11 — Air Traffic Services · icao.int"
+    },
+    {
+     "q": "ما المقصود بـ RVSM؟",
+     "options": [
+      "قاعدة هبوط آلى",
+      "نظام رادار جديد",
+      "برنامج تدريب طيارين",
+      "تقليل الحد الأدنى للفصل الرأسى إلى 1000 قدم بين FL290 وFL410"
+     ],
+     "answer": 3,
+     "explain": "RVSM يسمح بزيادة كثافة الحركة عبر تقليل الفصل الرأسى إلى 1000 قدم فى النطاق المحدد، ويشترط تجهيزات دقيقة للارتفاع.",
+     "source": "ICAO Annex 11 — Air Traffic Services · icao.int"
+    },
+    {
+     "q": "ما المقصود بالفراغ الجوى غير المراقب (Class G)؟",
+     "options": [
+      "فراغ لا تُقدم فيه خدمة مراقبة الحركة الجوية بالكامل",
+      "فراغ مخصص للطائرات العسكرية",
+      "فراغ للمطارات الدولية",
+      "فراغ مغلق"
+     ],
+     "answer": 0,
+     "explain": "الفراغ Class G غير مراقب، ويُعتمد فيه على قواعد الطيران والرؤية والمسؤولية المتبادلة (Uncontrolled Airspace).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما المقصود بإجراء الانتظار (Holding Pattern)؟",
+     "options": [
+      "إقلاع متقطع",
+      "مسار انتظار محدد تُديره الطائرة عند الحاجة للتأخير",
+      "هبوط اضطرارى",
+      "مسار اقتراب نهائى"
+     ],
+     "answer": 1,
+     "explain": "الانتظار مسار بيضاوى محدد مع انعطافات قياسية، ويُستخدم لتنظيم تدفق الحركة أو انتظار تصريح الاقتراب (Holding).",
+     "source": "ICAO Annex 11 — Air Traffic Services · icao.int"
+    },
+    {
+     "q": "لماذا تُعد إعادة قراءة التصاريح إلزامية فى كثير من الحالات؟",
+     "options": [
+      "لتسجيل الوقت فقط",
+      "لأنها اختيارية دائمًا",
+      "لأنها تمنع أخطاء تنفيذ التعليمات الحرجة مثل المدرج والارتفاع والاتجاه",
+      "لتقصير الاتصال"
+     ],
+     "answer": 2,
+     "explain": "إعادة قراءة عناصر التصريح الحساسة تكشف سوء الفهم قبل التنفيذ (Mandatory Readback).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. II & V · icao.int"
+    },
+    {
+     "q": "ما المقصود بالتصادم على المدرج (Runway Incursion)؟",
+     "options": [
+      "اقتراب سريع",
+      "تصادم فى الجو",
+      "هبوط خاطئ على ممر",
+      "وجود غير مصرح به لطائرة أو مركبة أو شخص فى المنطقة المحمية للمدرج"
+     ],
+     "answer": 3,
+     "explain": "دخول المدرج دون تصريح خطر مباشر، ويُمنع بالالتزام بعلامات الانتظار والاتصالات الواضحة (Runway Incursion).",
+     "source": "ICAO Annex 14 — Aerodromes, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بخدمة الحركة الجوية (ATS)؟",
+     "options": [
+      "مجموعة خدمات تشمل المراقبة والمعلومات والإبلاغ للطائرات",
+      "خدمة حجز التذاكر",
+      "خدمة صيانة المطارات",
+      "خدمة الشحن الجوى"
+     ],
+     "answer": 0,
+     "explain": "ATS تشمل مراقبة الحركة الجوية وخدمة المعلومات الجوية والإنذار، وتقدمها وحدات مرخصة (Air Traffic Services).",
+     "source": "ICAO Annex 11 — Air Traffic Services · icao.int"
+    },
+    {
+     "q": "ما الذى يجب أن يفعله الطيار عند تلقى تعليمات لا يستطيع تنفيذها بأمان؟",
+     "options": [
+      "أن يتجاهلها دون إبلاغ",
+      "أن يطلب توضيحًا أو تعديلًا بدل التنفيذ الأعمى",
+      "أن ينفذها فورًا",
+      "أن يغيّر التردد"
+     ],
+     "answer": 1,
+     "explain": "الطيار مسؤول عن سلامة الرحلة، وله أن يطلب توضيحًا أو تعديلًا إذا كان التصريح غير ممكن أو غير آمن (PIC Authority).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    },
+    {
+     "q": "ما المقصود بالطيران وفق قواعد الطيران الآلى (IFR)؟",
+     "options": [
+      "الطيران بالرؤية فقط",
+      "الطيران فى الفراغ G فقط",
+      "الطيران وفق تصاريح ومسارات وفصل مقدَّم من خدمات الحركة الجوية",
+      "الطيران بدون خطة"
+     ],
+     "answer": 2,
+     "explain": "IFR يعتمد على الأجهزة والتصاريح والفصل الجوى، ويسمح بالطيران فى ظروف رؤية أقل (Instrument Flight Rules).",
+     "source": "ICAO Annex 2 — Rules of the Air · icao.int"
+    }
+   ]
+  },
+  {
    "id": "aviation-9",
    "title": "أنواع الطائرات ومكوناتها",
    "questions": [
