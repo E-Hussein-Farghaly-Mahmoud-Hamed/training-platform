@@ -53,8 +53,8 @@
    "desc": "قواعد عملية، بريد ومحادثة مهنية، ومفردات المقابلات — الشرح بالعربية.",
    "file": "english.json",
    "status": "live",
-   "models": 26,
-   "questions": 374
+   "models": 28,
+   "questions": 404
   },
   {
    "id": "data",
@@ -65,8 +65,8 @@
    "desc": "PivotTable وSUMIFS وتنظيف البيانات، ومفاهيم تحليل البيانات وPower BI.",
    "file": "data.json",
    "status": "live",
-   "models": 25,
-   "questions": 365
+   "models": 27,
+   "questions": 395
   },
   {
    "id": "telecom",
@@ -137,8 +137,8 @@
    "desc": "أسئلة المقابلة الشائعة، إجابات STAR، والتفاوض على الراتب.",
    "file": "interviews.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "cv",
@@ -149,8 +149,8 @@
    "desc": "كتابة السيرة الذاتية، رسالة التغطية، وتحسين ملف LinkedIn.",
    "file": "cv.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "freelance",
@@ -161,8 +161,8 @@
    "desc": "اختيار المنصة، التسعير، العقود، وإدارة العملاء والتسليم.",
    "file": "freelance.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "pm",
@@ -293,8 +293,8 @@
    "desc": "دورة التوظيف، التقييم، حقوق وواجبات العمل، وإدارة الأداء.",
    "file": "hr.json",
    "status": "live",
-   "models": 18,
-   "questions": 269
+   "models": 25,
+   "questions": 374
   },
   {
    "id": "logistics",

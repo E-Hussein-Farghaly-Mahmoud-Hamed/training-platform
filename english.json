@@ -4698,6 +4698,378 @@
      "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
     }
    ]
+  },
+  {
+   "id": "english-24",
+   "title": "النموذج الرابع والعشرون: لغة الجودة والتحسين المستمر",
+   "questions": [
+    {
+     "q": "What does \"defect\" mean in quality work?",
+     "options": [
+      "A fault that makes a product or output not meet requirements",
+      "A training session",
+      "A cost estimate",
+      "A finished product"
+     ],
+     "answer": 0,
+     "explain": "Defect = عيب أو خلل يجعل المخرج غير مطابق للمتطلبات. وهو المصطلح الأساسي في لغة الجودة (quality).",
+     "source": "ISO 9000 – Quality management vocabulary"
+    },
+    {
+     "q": "Which phrase describes fixing a problem after it happened?",
+     "options": [
+      "Preventive action",
+      "Corrective action",
+      "Design review",
+      "Benchmark"
+     ],
+     "answer": 1,
+     "explain": "Corrective action = إجراء تصحيحي بعد اكتشاف المشكلة. أما preventive action فهو إجراء وقائي قبل حدوثها (preventive).",
+     "source": "ISO 9000 – Quality management vocabulary"
+    },
+    {
+     "q": "What is \"root cause\"?",
+     "options": [
+      "The person responsible",
+      "The first symptom noticed",
+      "The underlying reason a problem occurs",
+      "The final report"
+     ],
+     "answer": 2,
+     "explain": "Root cause = السبب الجذري. ومعالجته تمنع تكرار المشكلة، بينما معالجة الأعراض تجعلها تعود (symptom).",
+     "source": "ISO 9000 – Quality management vocabulary"
+    },
+    {
+     "q": "Choose the correct sentence about a repeated failure.",
+     "options": [
+      "The same defect was recurred again last month.",
+      "The same defect happened again repeated.",
+      "The same defect is recur three times.",
+      "The same defect recurred three times last month."
+     ],
+     "answer": 3,
+     "explain": "recur فعل لازم بمعنى يتكرر، ولا يُستخدم في المبني للمجهول هنا. والجملة الصحيحة تذكر العدد والفترة بوضوح (recur).",
+     "source": "Cambridge Dictionary – recur"
+    },
+    {
+     "q": "What does \"non-conformance\" refer to?",
+     "options": [
+      "A failure to meet a specified requirement",
+      "A finished inspection",
+      "A new procedure",
+      "A budget change"
+     ],
+     "answer": 0,
+     "explain": "Non-conformance = عدم مطابقة لمتطلب محدد. ويُسجل في تقارير التدقيق ويحتاج إجراءً تصحيحياً (audit).",
+     "source": "ISO 9000 – Quality management vocabulary"
+    },
+    {
+     "q": "Which word means comparing your performance with the best in the field?",
+     "options": [
+      "Budgeting",
+      "Benchmarking",
+      "Brainstorming",
+      "Briefing"
+     ],
+     "answer": 1,
+     "explain": "Benchmarking = قياس مرجعي بمقارنة أدائك بأفضل الممارسات. وهي أداة تحسين مستمر (continuous improvement).",
+     "source": "ISO 9000 – Quality management vocabulary"
+    },
+    {
+     "q": "Choose the best sentence for a status update on quality.",
+     "options": [
+      "We fixed rework.",
+      "Rework became less better.",
+      "Rework dropped from 12% to 4% after the process change.",
+      "Rework is going down a lot because of things."
+     ],
+     "answer": 2,
+     "explain": "التحديث الجيد يذكر الرقم قبل وبعد والسبب. وrework = إعادة العمل لتصحيح عيب (rework).",
+     "source": "Cambridge Dictionary – rework"
+    },
+    {
+     "q": "What is a \"standard operating procedure\"?",
+     "options": [
+      "A one-time project plan",
+      "A salary scale",
+      "A marketing brochure",
+      "A documented step-by-step method for a routine task"
+     ],
+     "answer": 3,
+     "explain": "SOP = إجراء تشغيلي موثق للخطوات المتكررة. ويضمن أن يؤدي الجميع العمل بالطريقة نفسها (procedure).",
+     "source": "ISO 9000 – Quality management vocabulary"
+    },
+    {
+     "q": "Which sentence uses \"tolerance\" correctly in an engineering context?",
+     "options": [
+      "The part must be within a tolerance of 0.05 mm.",
+      "The tolerance of the report is good.",
+      "I have no tolerance to this meeting.",
+      "We increased the tolerance of the budget."
+     ],
+     "answer": 0,
+     "explain": "Tolerance = حد السماحية المسموح به في القياس أو التصنيع. وهو مصطلح فني لا يعني التسامح الشخصي هنا (tolerance).",
+     "source": "ISO 286 – Limits and fits"
+    },
+    {
+     "q": "What does \"first-pass yield\" measure?",
+     "options": [
+      "The total number of units produced",
+      "The share of output that meets requirements without rework",
+      "The number of staff trained",
+      "The cost per unit"
+     ],
+     "answer": 1,
+     "explain": "First-pass yield = نسبة المخرجات المطابقة من أول مرة بلا إعادة عمل. وهي مؤشر على استقرار العملية (yield).",
+     "source": "ISO 9000 – Quality management vocabulary"
+    },
+    {
+     "q": "Choose the correct word: \"We need to ___ the cause before changing the process.\"",
+     "options": [
+      "identified",
+      "identifying",
+      "identify",
+      "identification"
+     ],
+     "answer": 2,
+     "explain": "بعد need to يأتي الفعل في المصدر، فالصحيح identify. والخلط بين الفعل والاسم خطأ شائع في الكتابة الفنية (infinitive).",
+     "source": "Purdue OWL – Verb forms"
+    },
+    {
+     "q": "What is an \"audit finding\"?",
+     "options": [
+      "A training certificate",
+      "A new product idea",
+      "A financial profit",
+      "An observation recorded by an auditor during a review"
+     ],
+     "answer": 3,
+     "explain": "Audit finding = ملاحظة يسجلها المدقق أثناء المراجعة، وقد تكون مطابقة أو غير مطابقة. وتُوثق مع الأدلة (audit).",
+     "source": "ISO 19011 – Guidelines for auditing management systems"
+    },
+    {
+     "q": "Which phrase introduces a recommendation politely in a meeting?",
+     "options": [
+      "I would suggest we review the checklist before the next run.",
+      "You should have done the checklist.",
+      "The checklist is wrong.",
+      "We must do the checklist now."
+     ],
+     "answer": 0,
+     "explain": "I would suggest = صيغة مهذبة للاقتراح في اجتماع. وهي أنسب من الأمر المباشر في سياق العمل (suggestion).",
+     "source": "Cambridge Dictionary – suggest"
+    },
+    {
+     "q": "What does \"continuous improvement\" mean?",
+     "options": [
+      "One large project every five years",
+      "Ongoing small changes that steadily raise quality",
+      "Reducing the number of checks",
+      "Replacing all staff"
+     ],
+     "answer": 1,
+     "explain": "Continuous improvement = التحسين المستمر بخطوات صغيرة متتابعة. وهو مبدأ مركزي في إدارة الجودة (Kaizen).",
+     "source": "ISO 9000 – Quality management vocabulary"
+    },
+    {
+     "q": "Choose the sentence with correct word order.",
+     "options": [
+      "Documented the team the corrective action in the log.",
+      "The team the corrective action documented in the log.",
+      "The team documented the corrective action in the log.",
+      "The team in the log documented the corrective action."
+     ],
+     "answer": 2,
+     "explain": "الترتيب الإنجليزي فاعل ثم فعل ثم مفعول ثم ظرف المكان. وتقديم الظرف على المفعول يربك المعنى (word order).",
+     "source": "Purdue OWL – Sentence structure"
+    }
+   ]
+  },
+  {
+   "id": "english-25",
+   "title": "النموذج الخامس والعشرون: التعامل مع العملاء والشكاوى",
+   "questions": [
+    {
+     "q": "Which opening line best acknowledges a customer complaint?",
+     "options": [
+      "I understand your concern, and I will check this today.",
+      "You are wrong about this.",
+      "Calm down first.",
+      "That is not our fault."
+     ],
+     "answer": 0,
+     "explain": "الاعتراف بالقلق مع التزام واضح يهدئ العميل. والرد الدفاعي يزيد التوتر (acknowledge).",
+     "source": "Cambridge Dictionary – acknowledge"
+    },
+    {
+     "q": "What does \"to escalate\" a complaint mean?",
+     "options": [
+      "To translate it",
+      "To pass it to a higher level of support",
+      "To ignore it",
+      "To close it immediately"
+     ],
+     "answer": 1,
+     "explain": "Escalate = تصعيد الشكوى إلى مستوى أعلى. ويُستخدم عندما يتجاوز الأمر صلاحياتك (escalation).",
+     "source": "Cambridge Dictionary – escalate"
+    },
+    {
+     "q": "Choose the most professional reply to a delay complaint.",
+     "options": [
+      "It is delayed because of many reasons.",
+      "Sorry, things happen.",
+      "I am sorry for the delay. The shipment leaves today, and I will send the tracking number by 5 pm.",
+      "You should have ordered earlier."
+     ],
+     "answer": 2,
+     "explain": "الاعتذار المباشر مع الحل والموعد يبني الثقة. والتبرير الغامض أو لوم العميل يضر العلاقة (apology).",
+     "source": "Purdue OWL – Business writing"
+    },
+    {
+     "q": "Which phrase promises a follow-up with a clear time?",
+     "options": [
+      "I will follow up soon.",
+      "I will follow up when possible.",
+      "I will follow up later.",
+      "I will follow up with you by Thursday."
+     ],
+     "answer": 3,
+     "explain": "الوعد بموعد محدد قابل للمتابعة. وsoon وlater لا يعطيان العميل ما ينتظره (follow up).",
+     "source": "Purdue OWL – Business writing"
+    },
+    {
+     "q": "What is the best way to ask for details about a problem?",
+     "options": [
+      "Could you share the order number and a screenshot of the error?",
+      "Explain the problem again.",
+      "Send everything.",
+      "What exactly is wrong with you?"
+     ],
+     "answer": 0,
+     "explain": "السؤال المحدد يسرّع الحل ويقلل الرسائل. وطلب تفاصيل واضحة أسرع من طلب شرح عام (clarification).",
+     "source": "Purdue OWL – Business writing"
+    },
+    {
+     "q": "Which sentence is too informal for a customer email?",
+     "options": [
+      "Please find the invoice attached.",
+      "No worries, it's all good mate.",
+      "Thank you for your patience.",
+      "I have updated your account."
+     ],
+     "answer": 1,
+     "explain": "اللغة العامية غير مناسبة في مراسلة العملاء. والأسلوب المهني يبقى ودوداً بلا عامية (register).",
+     "source": "Purdue OWL – Business writing"
+    },
+    {
+     "q": "What does \"we take this seriously\" signal to a customer?",
+     "options": [
+      "That the customer is wrong",
+      "That the issue is minor",
+      "That the issue is being treated as a priority",
+      "That nothing will change"
+     ],
+     "answer": 2,
+     "explain": "العبارة تُطمئن العميل بأن الشكوى أُخذت كأولوية. ويجب أن يتبعها فعل واضح وإلا صارت وعداً فارغاً (priority).",
+     "source": "Cambridge Dictionary – seriously"
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "options": [
+      "I apologize about the inconvenience of late delivery.",
+      "I am apologize for the inconvenience.",
+      "I apologize for inconvenience late delivery.",
+      "I apologize for the inconvenience caused by the late delivery."
+     ],
+     "answer": 3,
+     "explain": "apologize for = أعتذر عن. والفعل لا يأتي بعد am في هذه الصيغة، ويُذكر السبب بوضوح (apologize).",
+     "source": "Cambridge Dictionary – apologize"
+    },
+    {
+     "q": "Which reply sets a boundary politely with an angry customer?",
+     "options": [
+      "I want to help you resolve this. I can continue if we keep the conversation respectful.",
+      "If you keep shouting I will hang up.",
+      "You are being rude.",
+      "I do not have to listen to this."
+     ],
+     "answer": 0,
+     "explain": "الحد المهذب يوضح الاستعداد للمساعدة مع شرط الاحترام. والتهديد يزيد التصعيد (de-escalation).",
+     "source": "Harvard Business Review – Handling angry customers"
+    },
+    {
+     "q": "What does \"resolution\" mean in a support context?",
+     "options": [
+      "A refund policy",
+      "A confirmed fix that closes the customer's issue",
+      "A new ticket",
+      "A first reply"
+     ],
+     "answer": 1,
+     "explain": "Resolution = حل مؤكد يُغلق المشكلة. والرد الأول ليس حلاً حتى يتأكد العميل (resolution).",
+     "source": "Cambridge Dictionary – resolution"
+    },
+    {
+     "q": "Which sentence confirms understanding before acting?",
+     "options": [
+      "That makes no sense.",
+      "I will do something about it.",
+      "So the issue is that the report shows the wrong month, correct?",
+      "What do you mean by that?"
+     ],
+     "answer": 2,
+     "explain": "إعادة صياغة المشكلة وتأكيدها تمنع حل الخطأ. وهي أسرع من التنفيذ على فهم ناقص (confirm understanding).",
+     "source": "Purdue OWL – Business writing"
+    },
+    {
+     "q": "Choose the best closing line for a support email.",
+     "options": [
+      "That is all.",
+      "Do not reply to this email.",
+      "Problem solved, no need to answer.",
+      "Please reply if the issue continues, and I will reopen the ticket."
+     ],
+     "answer": 3,
+     "explain": "الإغلاق الجيد يوضح ما يفعله العميل إن استمرت المشكلة. وهذا يقلل الشكاوى المتكررة (follow up).",
+     "source": "Purdue OWL – Business writing"
+    },
+    {
+     "q": "Which word best replaces \"fix\" in a formal report to a client?",
+     "options": [
+      "Resolve",
+      "Sort out",
+      "Patch up",
+      "Deal with it"
+     ],
+     "answer": 0,
+     "explain": "Resolve أنسب في التقرير الرسمي. أما sort out وpatch up فعامية أو غير دقيقة في السياق الرسمي (formal register).",
+     "source": "Cambridge Dictionary – resolve"
+    },
+    {
+     "q": "What is the effect of blaming another department in a customer email?",
+     "options": [
+      "It shows honesty only",
+      "It shifts attention but reduces trust in your company",
+      "It solves the problem faster",
+      "It has no effect"
+     ],
+     "answer": 1,
+     "explain": "لوم قسم آخر لا يحل مشكلة العميل ويجعله يشك في المنظمة كلها. والأفضل ذكر ما ستفعله أنت (ownership).",
+     "source": "Harvard Business Review – Handling angry customers"
+    },
+    {
+     "q": "Choose the correct conditional for offering a solution.",
+     "options": [
+      "If the replacement will arrive damaged, we send another.",
+      "If the replacement arrives damaged, we would sent another.",
+      "If the replacement arrives damaged, we will send another at no cost.",
+      "If the replacement arrived damaged, we will sent another."
+     ],
+     "answer": 2,
+     "explain": "الشرط من النوع الأول: مضارع بعد if ومستقبل في الجواب. وهذا ما يناسب وعداً واقعياً للعميل (first conditional).",
+     "source": "Purdue OWL – Conditional sentences"
+    }
+   ]
   }
  ],
  "desc": "قواعد عملية، بريد ومحادثة مهنية، ومفردات المقابلات — الشرح بالعربية.",
