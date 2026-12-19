@@ -4281,6 +4281,378 @@
      "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
     }
    ]
+  },
+  {
+   "id": "aptitude-24",
+   "title": "العلاقات والترتيب المنطقى",
+   "questions": [
+    {
+     "q": "أحمد أخو سامى، وسامى والد خالد. ما صلة أحمد بخالد؟",
+     "options": [
+      "عم",
+      "جد",
+      "أخ",
+      "أب"
+     ],
+     "answer": 0,
+     "explain": "أحمد أخو والد خالد، فهو عمه (Family Relation).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كانت مريم أخت والد يوسف، فما صلة مريم بيوسف؟",
+     "options": [
+      "أخت",
+      "عمة",
+      "خالة",
+      "جدة"
+     ],
+     "answer": 1,
+     "explain": "أخت والد يوسف هى عمته (Paternal Aunt).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "خمسة أشخاص يقفون فى صف: A قبل B، وB قبل C. من الثالث إذا كان A الأول؟",
+     "options": [
+      "A",
+      "لا يمكن التحديد",
+      "C",
+      "B"
+     ],
+     "answer": 2,
+     "explain": "الترتيب A ثم B ثم C، فالثالث هو C (Linear Order).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "أى ترتيب صحيح إذا كان عمر أطول من خالد، وخالد أطول من طارق، وطارق أطول من سامى؟",
+     "options": [
+      "عمر > طارق > خالد > سامى",
+      "خالد > عمر > طارق > سامى",
+      "سامى > طارق > خالد > عمر",
+      "عمر > خالد > طارق > سامى"
+     ],
+     "answer": 3,
+     "explain": "العلاقة متعدية فتنتقل بالترتيب المذكور (Transitive Ordering).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى غرفة 4 أشخاص: مهندس وطبيب ومدرس ومحاسب. إذا كان أحمد ليس مهندسًا ولا محاسبًا، وسامى مهندس، فمن الطبيب إذا كان خالد مدرسًا؟",
+     "options": [
+      "أحمد",
+      "لا يمكن",
+      "سامى",
+      "خالد"
+     ],
+     "answer": 0,
+     "explain": "بعد تثبيت سامى مهندسًا وخالد مدرسًا، يبقى أحمد للطب أو المحاسبة، وبما أنه ليس محاسبًا فهو الطبيب (Elimination).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان كل من فى الفريق يلبس قميصًا أزرق إلا القائد، فما لون قميص القائد؟",
+     "options": [
+      "أزرق",
+      "غير أزرق",
+      "أبيض بالتحديد",
+      "لا يمكن معرفته"
+     ],
+     "answer": 1,
+     "explain": "العبارة تنفى الأزرق عن القائد فقط، ولا تحدد لونه بدقة (Negation Inference).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ثلاثة أصدقاء أعمارهم 20 و22 و25. إذا كان الأصغر ليس محمدًا، والأكبر ليس على، ومحمد أصغر من على، فمن الأكبر؟",
+     "options": [
+      "لا يمكن",
+      "على",
+      "الشخص الثالث",
+      "محمد"
+     ],
+     "answer": 2,
+     "explain": "محمد ليس الأصغر ولا الأكبر (لأنه أصغر من على)، فيكون الأوسط، والأكبر هو الشخص الثالث (Ordering by Elimination).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى صف 3 مقاعد: أحمد فى الوسط، وسمير على يمينه. من على يسار أحمد؟",
+     "options": [
+      "سمير",
+      "لا أحد",
+      "لا يمكن",
+      "الشخص الثالث"
+     ],
+     "answer": 3,
+     "explain": "المقعد الأيسر يشغله الشخص الثالث المتبقى (Seating Arrangement).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كانت فاطمة أكبر من هدى، وهدى أكبر من نور، فمن الأصغر؟",
+     "options": [
+      "نور",
+      "لا يمكن",
+      "فاطمة",
+      "هدى"
+     ],
+     "answer": 0,
+     "explain": "الترتيب فاطمة > هدى > نور، فالأصغر نور (Transitive Comparison).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "فى مجموعة 5 أشخاص، كل منهم له مهنة مختلفة. إذا عرفنا 4 مهن، فما مهنة الخامس؟",
+     "options": [
+      "المهن الأربع مكررة",
+      "المهنة المتبقية",
+      "لا يمكن معرفتها",
+      "لا مهنة له"
+     ],
+     "answer": 1,
+     "explain": "بما أن المهن مختلفة، فالمهنة المتبقية هى مهنة الخامس (Process of Elimination).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان A يجلس مقابل B، وC بجانب A، فمن يجلس مقابل C؟",
+     "options": [
+      "A",
+      "B",
+      "الشخص الرابع",
+      "لا يمكن"
+     ],
+     "answer": 2,
+     "explain": "فى طاولة مربعة، من يجلس مقابل A هو B، ومن بجانب A يجلس مقابله الشخص الرابع (Seating Logic).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ترتيب أولويات: مهام 1 أهم من 2، و2 أهم من 3، و3 أهم من 4. ما أقل مهمة أهمية؟",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "answer": 3,
+     "explain": "السلسلة تنتهى بأقل أهمية عند 4 (Priority Chain).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان نصف الفريق مهندسين وثلثهم أطباء والباقى 2 محاسبين، فما عدد الفريق؟",
+     "options": [
+      "12",
+      "15",
+      "18",
+      "10"
+     ],
+     "answer": 0,
+     "explain": "الباقى = 1 − (1/2 + 1/3) = 1/6، وهو يساوى 2، فالفريق 12 (Fraction of a Group).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "إذا كان كل طالب فى الفصل يمارس رياضة واحدة على الأقل، و12 يمارسون كرة القدم و8 السباحة و3 يمارسون الاثنتين، فما عدد الطلاب؟",
+     "options": [
+      "26",
+      "17",
+      "23",
+      "20"
+     ],
+     "answer": 1,
+     "explain": "العدد = 12 + 8 − 3 = 17 (Inclusion–Exclusion).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    },
+    {
+     "q": "ثلاثة صناديق: أحدها فقط فيه جائزة. العبارة «الجائزة فى الصندوق الأول» صحيحة، فما الصندوقان الآخران؟",
+     "options": [
+      "أحدهما فيه جائزة",
+      "كلاهما فيه جائزة",
+      "كلاهما فارغ",
+      "لا يمكن معرفته"
+     ],
+     "answer": 2,
+     "explain": "بما أن الجائزة فى الأول وحده، فالباقيان فارغان (Exclusive Condition).",
+     "source": "GMAT Official Guide — Quantitative Review (Problem Solving)"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-25",
+   "title": "مراجعة شاملة للقدرات",
+   "questions": [
+    {
+     "q": "ما قيمة 25% من 480؟",
+     "options": [
+      "110",
+      "100",
+      "130",
+      "120"
+     ],
+     "answer": 3,
+     "explain": "0.25 × 480 = 120 (Percentage).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "إذا كان سعر 6 أقلام 42 جنيهًا، فما سعر 10 أقلام؟",
+     "options": [
+      "70 جنيهًا",
+      "60 جنيهًا",
+      "75 جنيهًا",
+      "65 جنيهًا"
+     ],
+     "answer": 0,
+     "explain": "سعر القلم 7، و10 × 7 = 70 (Unit Rate).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالى فى المتتابعة: 4، 9، 16، 25، ...؟",
+     "options": [
+      "30",
+      "36",
+      "49",
+      "40"
+     ],
+     "answer": 1,
+     "explain": "المتتابعة مربعات الأعداد: 2²، 3²، 4²، 5²، فالتالى 6² = 36 (Square Numbers).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "ما متوسط الأعداد 10، 14، 18، 22؟",
+     "options": [
+      "20",
+      "14",
+      "16",
+      "18"
+     ],
+     "answer": 2,
+     "explain": "المجموع 64 والعدد 4، فالمتوسط 16 (Mean).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "إذا كان عمر شخص 24 سنة وعمر والده 48، فبعد كم سنة يصبح عمر الوالد 1.5 ضعف عمر الابن؟",
+     "options": [
+      "لا يصبح",
+      "16 سنة",
+      "12 سنة",
+      "24 سنة"
+     ],
+     "answer": 3,
+     "explain": "48 + س = 1.5(24 + س) ← 48 + س = 36 + 1.5س ← س = 24 (Age Equation).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "كم مترًا فى 3.5 كيلومتر؟",
+     "options": [
+      "3500 متر",
+      "350 مترًا",
+      "35000 متر",
+      "35 مترًا"
+     ],
+     "answer": 0,
+     "explain": "3.5 × 1000 = 3500 متر (Unit Conversion).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "ما احتمال ظهور رقم أكبر من 4 عند رمى نرد؟",
+     "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "1/6"
+     ],
+     "answer": 1,
+     "explain": "النتائج 5 و6 من 6، فالاحتمال 2/6 = 1/3 (Probability).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "ما مساحة مربع محيطه 36 سم؟",
+     "options": [
+      "36 سم²",
+      "64 سم²",
+      "81 سم²",
+      "100 سم²"
+     ],
+     "answer": 2,
+     "explain": "الضلع = 9 سم، والمساحة = 81 سم² (Area from Perimeter).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "إذا زاد سعر 400 بنسبة 15%، فما السعر الجديد؟",
+     "options": [
+      "440",
+      "450",
+      "470",
+      "460"
+     ],
+     "answer": 3,
+     "explain": "الزيادة 60، فالسعر 460 (Percentage Increase).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "أى عدد يقبل القسمة على 3؟",
+     "options": [
+      "351",
+      "478",
+      "124",
+      "235"
+     ],
+     "answer": 0,
+     "explain": "مجموع أرقام 351 = 9 ويقبل القسمة على 3 (Divisibility Rule).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "إذا كان 3 عمال ينتجون 90 وحدة فى 3 أيام، فكم ينتج عامل واحد فى يوم؟",
+     "options": [
+      "30 وحدة",
+      "10 وحدات",
+      "15 وحدة",
+      "45 وحدة"
+     ],
+     "answer": 1,
+     "explain": "الإنتاج الكلى 90 وحدة ÷ (3 عمال × 3 أيام) = 10 وحدات للعامل فى اليوم (Unit Rate).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "ما ناتج 0.4 × 0.25؟",
+     "options": [
+      "0.01",
+      "0.4",
+      "0.1",
+      "1"
+     ],
+     "answer": 2,
+     "explain": "0.4 × 0.25 = 0.1 (Decimal Multiplication).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "ما نسبة 15 إلى 60؟",
+     "options": [
+      "1:5",
+      "1:6",
+      "1:3",
+      "1:4"
+     ],
+     "answer": 3,
+     "explain": "15/60 = 1/4 أى 1:4 (Ratio).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "إذا كانت الساعة 9:30، فما الزاوية التقريبية بين العقربين؟",
+     "options": [
+      "105 درجات",
+      "90 درجة",
+      "135 درجة",
+      "120 درجة"
+     ],
+     "answer": 0,
+     "explain": "عقرب الساعات عند 9.5 (285°) وعقرب الدقائق عند 6 (180°)، والفرق 105° (Clock Angle).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد الذى إذا قُسم على 5 كان الباقى 3 والناتج 7؟",
+     "options": [
+      "40",
+      "38",
+      "32",
+      "35"
+     ],
+     "answer": 1,
+     "explain": "العدد = 5 × 7 + 3 = 38 (Division Check).",
+     "source": "Khan Academy — Math and reasoning practice · khanacademy.org/math"
+    }
+   ]
   }
  ],
  "desc": "منطق وكمي واستدلال لفظي لاختبارات التوظيف.",

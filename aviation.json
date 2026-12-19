@@ -3351,6 +3351,378 @@
      "source": "ICAO Annex 19 — Safety Management · icao.int"
     }
    ]
+  },
+  {
+   "id": "aviation-24",
+   "title": "الطيران والبيئة والاستدامة",
+   "questions": [
+    {
+     "q": "ما الأثر البيئى الأساسى للطيران؟",
+     "options": [
+      "انبعاثات غازات الدفيئة والضوضاء",
+      "تآكل التربة",
+      "تلوث المياه فقط",
+      "إزالة الغابات"
+     ],
+     "answer": 0,
+     "explain": "الطيران يؤثر أساسًا بالانبعاثات والضوضاء (Aviation Environmental Impact).",
+     "source": "ICAO Annex 16 — Environmental Protection · icao.int"
+    },
+    {
+     "q": "ما الوقود المستدام للطيران (SAF)؟",
+     "options": [
+      "غاز طبيعى",
+      "وقود بديل يُنتج من مصادر متجددة أو نفايات",
+      "وقود نفطى تقليدى",
+      "وقود نووى"
+     ],
+     "answer": 1,
+     "explain": "SAF يقلل انبعاثات دورة الحياة مقارنة بالوقود الأحفورى (Sustainable Aviation Fuel).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    },
+    {
+     "q": "ما فائدة تحسين كفاءة الوقود فى الطائرات؟",
+     "options": [
+      "تقليل المدى",
+      "زيادة الوزن",
+      "تقليل الانبعاثات وتكلفة التشغيل",
+      "زيادة الضوضاء"
+     ],
+     "answer": 2,
+     "explain": "كفاءة الوقود تخفض الانبعاثات والتكلفة (Fuel Efficiency).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    },
+    {
+     "q": "ما المقصود ببرنامج CORSIA؟",
+     "options": [
+      "برنامج تدريب طيارين",
+      "نظام حجز",
+      "شهادة صيانة",
+      "نظام عالمى لتعويض انبعاثات الطيران الدولى"
+     ],
+     "answer": 3,
+     "explain": "CORSIA إطار لتعويض الانبعاثات فوق مستوى أساسى محدد (Carbon Offsetting).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    },
+    {
+     "q": "ما أثر أجنحة الطائرة الطرفية (Winglets)؟",
+     "options": [
+      "تقليل السحب وتحسين كفاءة الوقود",
+      "زيادة الوزن",
+      "زيادة السحب",
+      "تقليل الرفع"
+     ],
+     "answer": 0,
+     "explain": "Winglets تقلل الدوامات الطرفية والسحب المحثّى (Winglets).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بمعايير الضوضاء فى الطائرات؟",
+     "options": [
+      "حدود السرعة",
+      "حدود تنظيمية لمستوى الضوضاء قرب المطارات",
+      "حدود الوزن",
+      "حدود الوقود"
+     ],
+     "answer": 1,
+     "explain": "الملحق 16 يحدد معايير الضوضاء للطائرات (Noise Standards).",
+     "source": "ICAO Annex 16 — Environmental Protection · icao.int"
+    },
+    {
+     "q": "ما فائدة الطيران المباشر وتقليل المسارات غير الضرورية؟",
+     "options": [
+      "زيادة التكلفة",
+      "زيادة الضوضاء",
+      "تقليل استهلاك الوقود والانبعاثات",
+      "زيادة الوقت"
+     ],
+     "answer": 2,
+     "explain": "تحسين المسارات يقلل الوقود والانبعاثات (Efficient Routing).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    },
+    {
+     "q": "ما المقصود بالطائرات الكهربائية؟",
+     "options": [
+      "طائرات شراعية",
+      "طائرات نفاثة",
+      "طائرات بدون طيار فقط",
+      "طائرات تستخدم محركات كهربائية وطاقة بطاريات أو خلايا وقود"
+     ],
+     "answer": 3,
+     "explain": "الطيران الكهربائى قيد التطوير للرحلات القصيرة (Electric Aircraft).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    },
+    {
+     "q": "ما أثر الوزن الزائد على الاستهلاك؟",
+     "options": [
+      "يزيد استهلاك الوقود والانبعاثات",
+      "يلغيها",
+      "لا يؤثر",
+      "يقللها"
+     ],
+     "answer": 0,
+     "explain": "تقليل الوزن يخفض استهلاك الوقود (Weight Reduction).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بإعادة تدوير مواد الطائرات؟",
+     "options": [
+      "حرق الطائرة",
+      "إعادة استخدام أو تدوير الأجزاء عند الإخراج من الخدمة",
+      "دفنها",
+      "تصديرها"
+     ],
+     "answer": 1,
+     "explain": "التدوير يقلل النفايات ويحفظ الموارد (Aircraft Recycling).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    },
+    {
+     "q": "لماذا يُهم تقليل الاحتراق غير الكامل للمحرك؟",
+     "options": [
+      "لأنه يزيد السرعة",
+      "لأنه يقلل الضوضاء",
+      "لأنه يزيد الانبعاثات ويقلل الكفاءة",
+      "لأنه يحسن الوقود"
+     ],
+     "answer": 2,
+     "explain": "ضبط الاحتراق يقلل الملوثات ويحسن الأداء (Combustion Efficiency).",
+     "source": "ICAO Annex 16 — Environmental Protection · icao.int"
+    },
+    {
+     "q": "ما المقصود بالضوضاء فى محيط المطار؟",
+     "options": [
+      "اهتزاز الأرض",
+      "حرارة المحرك",
+      "تلوث الهواء",
+      "مستوى الصوت الناتج عن الطائرات ويؤثر فى السكان"
+     ],
+     "answer": 3,
+     "explain": "إدارة الضوضاء تشمل إجراءات الإقلاع والهبوط وتخطيط الأراضى (Noise Abatement).",
+     "source": "ICAO Annex 16 — Environmental Protection · icao.int"
+    },
+    {
+     "q": "ما فائدة استخدام وقود أنظف فى المطارات الأرضية؟",
+     "options": [
+      "تقليل الانبعاثات المحلية وجودة الهواء",
+      "زيادة التكلفة فقط",
+      "زيادة الضوضاء",
+      "تقليل الرحلات"
+     ],
+     "answer": 0,
+     "explain": "المعدات الأرضية الكهربائية تقلل الانبعاثات المحلية (Ground Emissions).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    },
+    {
+     "q": "ما المقصود بالبصمة الكربونية للرحلة؟",
+     "options": [
+      "عدد الركاب",
+      "مقدار الانبعاثات الناتجة عن الرحلة لكل راكب أو للرحلة",
+      "مدة الرحلة",
+      "وزن الأمتعة"
+     ],
+     "answer": 1,
+     "explain": "البصمة تُحسب من الوقود المستهلك وعدد المقاعد (Carbon Footprint).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    },
+    {
+     "q": "ما أهم اتجاه لخفض الانبعاثات على المدى الطويل؟",
+     "options": [
+      "إلغاء الصيانة",
+      "زيادة عدد الرحلات",
+      "وقود مستدام وتقنيات محركات جديدة",
+      "زيادة السرعة"
+     ],
+     "answer": 2,
+     "explain": "SAF والتقنيات الجديدة أساس خطة خفض الانبعاثات (Decarbonisation).",
+     "source": "IATA — Aviation environmental sustainability · iata.org"
+    }
+   ]
+  },
+  {
+   "id": "aviation-25",
+   "title": "مراجعة شاملة للطيران العام",
+   "questions": [
+    {
+     "q": "ما القوى الأربع المؤثرة على الطائرة فى الطيران المستوى؟",
+     "options": [
+      "الدفع والسحب فقط",
+      "الرفع والوزن فقط",
+      "الحرارة والضغط",
+      "الرفع والوزن والدفع والسحب"
+     ],
+     "answer": 3,
+     "explain": "توازن الرفع مع الوزن والدفع مع السحب يحفظ الطيران المستوى (Four Forces).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وحدة قياس سرعة الطائرة الشائعة فى الطيران؟",
+     "options": [
+      "العقدة (Knot)",
+      "الكيلومتر فقط",
+      "المتر/ثانية فقط",
+      "الميل البحرى"
+     ],
+     "answer": 0,
+     "explain": "العقدة = ميل بحرى فى الساعة، وهى الوحدة الشائعة فى الطيران (Knot).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالارتفاع فوق سطح البحر (MSL)؟",
+     "options": [
+      "الارتفاع فوق الأرض",
+      "الارتفاع مقاسًا من سطح البحر",
+      "الارتفاع فوق المطار",
+      "الارتفاع فوق السحاب"
+     ],
+     "answer": 1,
+     "explain": "MSL أساس قراءة مقياس الارتفاع عند ضبط QNH (Mean Sea Level).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة مقياس السرعة الجوية (Airspeed Indicator)؟",
+     "options": [
+      "قياس الوقود",
+      "قياس الارتفاع",
+      "قياس سرعة الطائرة بالنسبة للهواء",
+      "قياس الاتجاه"
+     ],
+     "answer": 2,
+     "explain": "المؤشر يقيس فرق الضغط الديناميكى والساكن (Airspeed).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالانهيار (Stall)؟",
+     "options": [
+      "تلف العتاد",
+      "فقدان الاتصال",
+      "توقف المحرك",
+      "تجاوز الزاوية الحرجة للهجوم وفقدان الرفع"
+     ],
+     "answer": 3,
+     "explain": "الانهيار يحدث بالزاوية لا بالسرعة وحدها (Stall).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الإجراء الأساسى للخروج من الانهيار؟",
+     "options": [
+      "تخفيض زاوية الهجوم واستعادة الطيران",
+      "زيادة الزاوية",
+      "إيقاف المحرك",
+      "سحب الطائرة للأعلى"
+     ],
+     "answer": 0,
+     "explain": "تخفيض زاوية الهجوم يعيد تدفق الهواء ويستعيد الرفع (Stall Recovery).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالوزن الأقصى للإقلاع (MTOW)؟",
+     "options": [
+      "وزن الوقود فقط",
+      "أقصى وزن مسموح به عند بدء الإقلاع",
+      "وزن الركاب",
+      "وزن الطائرة الفارغة"
+     ],
+     "answer": 1,
+     "explain": "MTOW حد تنظيمى وفنى لا يجوز تجاوزه (Maximum Take-off Weight).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة نظام الهواء المضغوط فى الطائرة؟",
+     "options": [
+      "قياس الارتفاع",
+      "تخزين الوقود",
+      "تشغيل بعض الأنظمة وتكييف الكابينة",
+      "توليد الدفع"
+     ],
+     "answer": 2,
+     "explain": "الهواء المضغوط يُستخدم فى التكييف وتشغيل أنظمة معينة (Pneumatic System).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالطقس الظاهرى للطيران (VMC)؟",
+     "options": [
+      "طيران آلى فقط",
+      "ظروف رؤية معدومة",
+      "طقس ليلى فقط",
+      "ظروف رؤية تسمح بالطيران المرئى"
+     ],
+     "answer": 3,
+     "explain": "VMC تعنى ظروفًا جوية تسمح بالطيران وفق VFR (Visual Meteorological Conditions).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما أهم ما يتحقق منه الطيار قبل الرحلة؟",
+     "options": [
+      "الطائرة والوقود والطقس والمسار والوثائق",
+      "لون الطائرة",
+      "عدد الحقائب",
+      "اسم المضيف"
+     ],
+     "answer": 0,
+     "explain": "التخطيط والفحص المسبق أساس السلامة (Pre-flight Preparation).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالريح الأمامية (Headwind)؟",
+     "options": [
+      "ريح هابطة",
+      "ريح تعاكس اتجاه الطيران",
+      "ريح مع اتجاه الطيران",
+      "ريح جانبية"
+     ],
+     "answer": 1,
+     "explain": "الريح الأمامية تقلل السرعة الأرضية وتزيد الرفع النسبى (Headwind).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما وظيفة قائمة الفحص (Checklist)؟",
+     "options": [
+      "تحديد الوجهة",
+      "تسجيل الركاب",
+      "ضمان تنفيذ الخطوات الحرجة بترتيبها",
+      "حساب التكلفة"
+     ],
+     "answer": 2,
+     "explain": "القوائم تقلل الأخطاء والنسيان فى المراحل الحرجة (Checklist Discipline).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالوعى الظرفى (Situational Awareness)؟",
+     "options": [
+      "قياس الوقود",
+      "حفظ أرقام الاتصال",
+      "تسجيل الرحلات",
+      "إدراك الطيار لما يجرى حوله وما سيحدث بعده"
+     ],
+     "answer": 3,
+     "explain": "الوعى الظرفى أساس القرار الآمن (Situational Awareness).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما أهم قاعدة فى الاتصالات الجوية؟",
+     "options": [
+      "الوضوح والإيجاز واستخدام الصيغ المعتمدة",
+      "الإشارات فقط",
+      "الصمت الدائم",
+      "الحديث الطويل"
+     ],
+     "answer": 0,
+     "explain": "الصيغ القياسية تقلل سوء الفهم (Standard Phraseology).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بالطيران الآمن (Safety Margin)؟",
+     "options": [
+      "إلغاء الفحص",
+      "هامش احتياطى فى الوقود والارتفاع والمسافة",
+      "زيادة السرعة",
+      "تقليل الصيانة"
+     ],
+     "answer": 1,
+     "explain": "الهوامش تحمى من التقديرات المتفائلة (Safety Margins).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    }
+   ]
   }
  ],
  "desc": "مبادئ الطيران، الأرصاد الجوية، أداء الطائرة، وإجراءات السلامة.",

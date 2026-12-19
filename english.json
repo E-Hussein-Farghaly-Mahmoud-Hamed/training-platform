@@ -3768,6 +3768,936 @@
      "source": "Cambridge Dictionary – let"
     }
    ]
+  },
+  {
+   "id": "english-19",
+   "title": "النموذج التاسع عشر: لغة العروض التقديمية",
+   "questions": [
+    {
+     "q": "أي عبارة أنسب لافتتاح عرض تقديمي؟",
+     "options": [
+      "Good morning. Today I will show you three findings and one recommendation.",
+      "I will start now, ok.",
+      "Let us begin, no plan.",
+      "Hello everyone, this is long."
+     ],
+     "answer": 0,
+     "explain": "الافتتاح يحدد الموضوع وعدد النقاط والمدة، فيعرف المستمع ما ينتظره. وهذا يرفع الانتباه ويقلل الأسئلة الجانبية.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تعرض بنية العرض؟",
+     "options": [
+      "I will talk and see.",
+      "First the data, then the findings, and finally the recommendation.",
+      "No structure needed.",
+      "Many things to say."
+     ],
+     "answer": 1,
+     "explain": "ذكر البنية يساعد المستمع على المتابعة. واستخدام First وthen وfinally يجعل الانتقال واضحاً.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "أي عبارة تستخدم للانتقال إلى نقطة جديدة؟",
+     "options": [
+      "Next is not important.",
+      "Ok, whatever.",
+      "Moving on to the second point.",
+      "I forgot."
+     ],
+     "answer": 2,
+     "explain": "عبارات الانتقال تحفظ الخيط. ويُفضل أن تذكر النقطة القادمة باختصار قبل الدخول فيها.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تصف اتجاهاً في رسم بياني؟",
+     "options": [
+      "Numbers changed.",
+      "The chart is nice.",
+      "The line goes up and down.",
+      "Sales rose steadily from January to March and then levelled off."
+     ],
+     "answer": 3,
+     "explain": "الوصف الدقيق يذكر الاتجاه والفترة والمستوى. وتعبيرات مثل rose steadily وlevelled off أدق من goes up and down.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تؤكد على نقطة مهمة؟",
+     "options": [
+      "The key point here is the drop in response time.",
+      "Maybe this matters.",
+      "I do not know why.",
+      "Something here is important."
+     ],
+     "answer": 0,
+     "explain": "التأكيد يحدد النقطة الأساسية بجملة قصيرة. وتعبير The key point here is يوجه الانتباه مباشرة.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تتعامل مع سؤال أثناء العرض لا تعرف إجابته؟",
+     "options": [
+      "Ask later.",
+      "I do not have that figure with me; I will send it after the session.",
+      "I do not know anything.",
+      "That is not important."
+     ],
+     "answer": 1,
+     "explain": "الاعتراف مع التزام بالمتابعة يحفظ المصداقية. والتخمين في عرض رسمي قد يتحول إلى قرار خاطئ.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تلخص عرضاً؟",
+     "options": [
+      "I said many things.",
+      "That is all, thanks.",
+      "To sum up, we found three issues and recommend one action.",
+      "We are done, no summary."
+     ],
+     "answer": 2,
+     "explain": "التلخيص يعيد النتيجة والتوصية في جملتين، فيخرج المستمع بالرسالة الأساسية حتى لو نسي التفاصيل.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تختم بدعوة لاتخاذ إجراء؟",
+     "options": [
+      "Thank you, no questions.",
+      "I hope you liked it.",
+      "That is the end.",
+      "I recommend we approve the pilot this month."
+     ],
+     "answer": 3,
+     "explain": "الختام الفعال يذكر التوصية والموعد. وهذا يحول العرض من معلومات إلى قرار مطلوب.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "أي فعل يصف انخفاضاً تدريجياً؟",
+     "options": [
+      "declined gradually",
+      "peaked sharply",
+      "jumped suddenly",
+      "stayed flat"
+     ],
+     "answer": 0,
+     "explain": "declined gradually تعني انخفاضاً تدريجياً. أما jumped وpeaked فتعنيان ارتفاعاً حاداً أو بلوغ قمة.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تقارن رقمين في عرض؟",
+     "options": [
+      "Numbers are different.",
+      "This quarter is 12 percent higher than the same quarter last year.",
+      "This is more than that.",
+      "It changed a lot."
+     ],
+     "answer": 1,
+     "explain": "المقارنة الدقيقة تحدد القيمة والنسبة وفترة المقارنة. والمقارنة العامة لا تعطي المستمع معلومة قابلة للاستخدام.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تخفف تأكيداً في عرض؟",
+     "options": [
+      "Everyone knows usage fell.",
+      "Usage is definitely collapsing.",
+      "The data suggests that usage may be declining.",
+      "Usage is a disaster."
+     ],
+     "answer": 2,
+     "explain": "suggests وmay تخففان الادعاء وتناسبان البيانات غير القاطعة. والجزم المطلق بلا دليل يُضعف المصداقية.",
+     "source": "Purdue OWL – Hedging in academic writing"
+    },
+    {
+     "q": "كيف تذكر حدود تحليلك في عرض؟",
+     "options": [
+      "I do not know the data.",
+      "No limitations.",
+      "The data is perfect.",
+      "One limitation is that we only have six months of data."
+     ],
+     "answer": 3,
+     "explain": "ذكر القيد يحدد نطاق الاستنتاج ويحمي القرار. وهو علامة نزاهة مهنية لا ضعف في العرض.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تدير وقت العرض؟",
+     "options": [
+      "I have two points left and five minutes.",
+      "I forgot the time.",
+      "No time limit.",
+      "I will talk until I finish."
+     ],
+     "answer": 0,
+     "explain": "الإشارة إلى الوقت المتبقي تحافظ على الالتزام بالمدة. والتجاوز يستهلك وقت الأسئلة ويقلل التركيز.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تدعو الحاضرين للأسئلة؟",
+     "options": [
+      "Any questions? No? Good.",
+      "I am happy to take questions now.",
+      "Ask me if you want.",
+      "No questions allowed."
+     ],
+     "answer": 1,
+     "explain": "الدعوة الواضحة للأسئلة تفتح النقاش. وإغلاق الباب بسرعة يمنع أسئلة مهمة قد تغير القرار.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تؤجل سؤالاً معقداً؟",
+     "options": [
+      "Ask someone else.",
+      "That is a bad question.",
+      "That deserves a fuller discussion; may I follow up with you after the session?",
+      "I will not answer."
+     ],
+     "answer": 2,
+     "explain": "التأجيل المهذب يحترم وقت الحاضرين ويحفظ السؤال. ويُفضل تسجيل من سيتابعه ومتى.",
+     "source": "Purdue OWL – Oral presentations"
+    }
+   ]
+  },
+  {
+   "id": "english-20",
+   "title": "النموذج العشرون: البريد الإلكتروني الاحترافي",
+   "questions": [
+    {
+     "q": "ما مواصفات عنوان البريد (Subject) الجيد؟",
+     "options": [
+      "محدد وموجز يوضح الموضوع مثل Report review needed by Thursday",
+      "جملة طويلة",
+      "فارغ",
+      "كلمة Hi"
+     ],
+     "answer": 0,
+     "explain": "العنوان المحدد يجعل البريد سهلاً في البحث ويعطي أولوية واضحة. والعناوين الفارغة أو العامة تؤجل القراءة.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "أي تحية أنسب لبريد رسمي لشخص لا تعرفه؟",
+     "options": [
+      "Yo,",
+      "Dear Mr. Hassan,",
+      "Hi buddy,",
+      "Hey,"
+     ],
+     "answer": 1,
+     "explain": "التحية الرسمية تستخدم اللقب والاسم. وإذا لم تعرف الاسم تُستخدم Dear Hiring Manager أو Dear Sir or Madam.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "ما أفضل جملة افتتاحية في بريد عمل؟",
+     "options": [
+      "Hello, I have a question.",
+      "Please read below.",
+      "I am writing about the June report and need your approval by Thursday.",
+      "I hope this email finds you well and I have many things to say."
+     ],
+     "answer": 2,
+     "explain": "الافتتاح المباشر يحدد الموضوع والطلب. والعبارات العامة تؤخر الوصول إلى النقطة وتقلل فرص الرد السريع.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "لماذا يُفضل موضوع واحد لكل بريد؟",
+     "options": [
+      "لأن البريد الطويل ممنوع",
+      "لا سبب",
+      "لزيادة عدد الرسائل",
+      "لتسهيل الرد والمتابعة وعدم فقدان أي طلب"
+     ],
+     "answer": 3,
+     "explain": "البريد الذي يحتوي طلبات متعددة غالباً يُرد على أحدها ويُنسى الباقي. والموضوع الواحد يجعل الرد والمتابعة أوضح.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "كيف تصيغ طلباً واضحاً؟",
+     "options": [
+      "Could you send the updated file by Thursday so I can finish the review?",
+      "Maybe later we can talk.",
+      "Please send the file.",
+      "I need something from you."
+     ],
+     "answer": 0,
+     "explain": "الطلب الجيد يذكر المطلوب والموعد والسبب. وهذا يجعل الرد سهلاً ويعطي الطلب أولوية.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "متى تُستخدم القوائم النقطية في البريد؟",
+     "options": [
+      "لذكر المصادر",
+      "لعرض عدة عناصر أو خطوات قصيرة",
+      "لا تُستخدم",
+      "لكتابة فقرة تحليلية"
+     ],
+     "answer": 1,
+     "explain": "القوائم تسهل قراءة العناصر المتعددة. ويُفضل ألا تتجاوز النقاط القليلة حتى يبقى البريد موجزاً.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "ما النبرة المناسبة في بريد عمل؟",
+     "options": [
+      "عامية جداً",
+      "مبالغ فيها",
+      "مهنية ومباشرة وواضحة",
+      "غاضبة"
+     ],
+     "answer": 2,
+     "explain": "الوضوح المهني يحقق الغرض. والنبرة الغاضبة أو المبالغة تؤثر في العلاقة وقد تؤجل الحل.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "أي ختام أنسب؟",
+     "options": [
+      "Thanks a lot!!",
+      "Later,",
+      "Bye,",
+      "Best regards,"
+     ],
+     "answer": 3,
+     "explain": "Best regards ختام مهني محايد يصلح لمعظم المراسلات. ويأتي بعده الاسم في سطر جديد.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "ما الذي يجب أن يحتوي عليه التوقيع؟",
+     "options": [
+      "الاسم والمسمى ووسيلة تواصل",
+      "لا شيء",
+      "صورة كبيرة",
+      "عشر روابط"
+     ],
+     "answer": 0,
+     "explain": "التوقيع البسيط يسهل التواصل ويعرّف بالمرسل. والصور الكبيرة أو الروابط الكثيرة تقلل الوضوح.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "متى تستخدم Reply All؟",
+     "options": [
+      "دائماً",
+      "عندما يحتاج كل المشاركين معرفة الرد",
+      "عند الرد على رسالة شخصية",
+      "أبداً"
+     ],
+     "answer": 1,
+     "explain": "Reply All مناسب عندما تكون المعلومة مهمة للجميع. أما الردود الشخصية أو الحساسة فتُرسل للمعني فقط.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "كيف تذكر مرفقاً في البريد؟",
+     "options": [
+      "There is a file.",
+      "Find it somewhere.",
+      "I have attached the report as a PDF.",
+      "See attached."
+     ],
+     "answer": 2,
+     "explain": "ذكر اسم المرفق وصيغته يمنع الالتباس ويؤكد وجوده. ونسيان المرفق خطأ شائع يُكتشف بعد الإرسال.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "كيف تتابع بريداً بلا رد؟",
+     "options": [
+      "You ignored me.",
+      "Why did you not answer?",
+      "Answer now.",
+      "I am following up on my email below about the report."
+     ],
+     "answer": 3,
+     "explain": "المتابعة المهنية تذكّر بالموضوع دون لوم. ويُفضل أن تذكر ما تحتاجه والموعد.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "كيف تعتذر عن تأخير في بريد؟",
+     "options": [
+      "I apologize for the delay in sending the report.",
+      "Sorry, I was busy.",
+      "It is not my fault.",
+      "You should have reminded me."
+     ],
+     "answer": 0,
+     "explain": "الاعتذار المحدد مع ذكر ما تأخر واضح ومهني. ويُفضل إضافة ما ستفعله لمنع التكرار.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "كيف تنقل خبراً سيئاً في بريد؟",
+     "options": [
+      "Bad news.",
+      "The delivery will be delayed by two days; here is the new plan and the revised date.",
+      "It failed.",
+      "We will see."
+     ],
+     "answer": 1,
+     "explain": "الخبر السيئ يُذكر مع الأثر والخطة والموعد الجديد. وبهذا يتحول البريد من صدمة إلى معلومة قابلة للعمل.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "ما الفحص الأخير قبل إرسال البريد؟",
+     "options": [
+      "إضافة فقرة",
+      "تغيير اللون",
+      "مراجعة المستلمين والمرفقات والأخطاء",
+      "إرسال نسخة لنفسك فقط"
+     ],
+     "answer": 2,
+     "explain": "خطأ المستلم أو نسيان المرفق لا يمكن التراجع عنه دائماً. والمراجعة الأخيرة تستغرق ثوانٍ وتمنع مشكلة كبيرة.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    }
+   ]
+  },
+  {
+   "id": "english-21",
+   "title": "النموذج الحادي والعشرون: مفردات التوظيف والموارد البشرية",
+   "questions": [
+    {
+     "q": "ما معنى vacancy؟",
+     "options": [
+      "وظيفة شاغرة تحتاج شغلاً",
+      "عقد منتهٍ",
+      "موظف مستقيل",
+      "تدريب داخلي"
+     ],
+     "answer": 0,
+     "explain": "vacancy هي المنصب الشاغر الذي تعلن عنه الشركة. ويُستخدم معها fill a vacancy بمعنى شغل الوظيفة.",
+     "source": "Cambridge Business English Dictionary – vacancy"
+    },
+    {
+     "q": "ما معنى shortlist؟",
+     "options": [
+      "قائمة الفصول",
+      "قائمة مختصرة بالمرشحين الذين سيُقابلون",
+      "قائمة كل المتقدمين",
+      "قائمة الرواتب"
+     ],
+     "answer": 1,
+     "explain": "القائمة المختصرة تأتي بعد الفرز الأولي وتضم من سيُقابل. ووجودك فيها يعني أن ملفك اجتاز المرحلة الأولى.",
+     "source": "Cambridge Business English Dictionary – shortlist"
+    },
+    {
+     "q": "ما معنى probation period؟",
+     "options": [
+      "فترة إشعار الاستقالة",
+      "فترة إجازة",
+      "فترة تجربة في بداية العمل تُقيَّم فيها",
+      "فترة تدريب بلا راتب"
+     ],
+     "answer": 2,
+     "explain": "فترة التجربة تتيح للطرفين تقييم التوافق. وغالباً تكون بشروط إنهاء أقصر، ويُفضل معرفة أهدافها بوضوح.",
+     "source": "Cambridge Business English Dictionary – probation"
+    },
+    {
+     "q": "ما معنى performance appraisal؟",
+     "options": [
+      "خطة تدريب",
+      "مقابلة توظيف",
+      "زيادة الراتب",
+      "تقييم دوري لأداء الموظف"
+     ],
+     "answer": 3,
+     "explain": "التقييم الدوري يراجع النتائج والسلوكيات ويحدد أهداف الفترة القادمة. ويُفضل أن يكون مبنياً على أدلة لا انطباع.",
+     "source": "Cambridge Business English Dictionary – appraisal"
+    },
+    {
+     "q": "ما معنى headcount؟",
+     "options": [
+      "عدد الموظفين المعتمد في الجهة",
+      "عدد الساعات",
+      "عدد الأقسام",
+      "عدد المتقدمين"
+     ],
+     "answer": 0,
+     "explain": "headcount هو العدد المعتمد للوظائف. ويُستخدم في التخطيط والتوظيف ومقارنة الأحجام بين الفرق.",
+     "source": "Cambridge Business English Dictionary – headcount"
+    },
+    {
+     "q": "ما معنى employee turnover؟",
+     "options": [
+      "معدل زيادة الرواتب",
+      "معدل ترك الموظفين للعمل واستبدالهم",
+      "عدد ساعات العمل",
+      "عدد المشاريع"
+     ],
+     "answer": 1,
+     "explain": "معدل الدوران يقيس نسبة من يتركون العمل. وارتفاعه مؤشر على مشكلة في الرضا أو الإدارة أو الأجور.",
+     "source": "Cambridge Business English Dictionary – turnover"
+    },
+    {
+     "q": "ما معنى benefits في سياق التوظيف؟",
+     "options": [
+      "التقييم السنوي",
+      "ساعات العمل",
+      "مزايا إضافية غير الراتب مثل التأمين والإجازات",
+      "المهام الوظيفية"
+     ],
+     "answer": 2,
+     "explain": "المزايا جزء من إجمالي التعويض. ويُفضل قراءتها مع الراتب لأن قيمتها قد تعادل جزءاً كبيراً من العرض.",
+     "source": "Cambridge Business English Dictionary – benefits"
+    },
+    {
+     "q": "ما معنى payroll؟",
+     "options": [
+      "تقرير المبيعات",
+      "قائمة العملاء",
+      "خطة التدريب",
+      "نظام رواتب الموظفين ودفعها"
+     ],
+     "answer": 3,
+     "explain": "payroll يشمل حساب الرواتب والخصومات والدفع. وأخطاؤه تؤثر مباشرة في ثقة الموظفين.",
+     "source": "Cambridge Business English Dictionary – payroll"
+    },
+    {
+     "q": "ما الفرق بين candidate وapplicant؟",
+     "options": [
+      "applicant من تقدم، وcandidate من وصل لمرحلة متقدمة في الاختيار",
+      "applicant من تم تعيينه",
+      "الاثنان متطابقان",
+      "candidate من تقدم"
+     ],
+     "answer": 0,
+     "explain": "كل متقدم applicant، ويصبح candidate عند ترشيحه لمرحلة متقدمة. والفرق مهم في مراسلات التوظيف.",
+     "source": "Cambridge Business English Dictionary – candidate"
+    },
+    {
+     "q": "ما وظيفة job description؟",
+     "options": [
+      "خطة الراتب",
+      "وصف المهام والمسؤوليات والمتطلبات للوظيفة",
+      "عقد العمل",
+      "تقرير أداء الموظف"
+     ],
+     "answer": 1,
+     "explain": "الوصف الوظيفي يحدد ما يُتوقع من المنصب. وهو أساس الإعلان والتقييم وتحديد النطاق.",
+     "source": "Cambridge Business English Dictionary – job description"
+    },
+    {
+     "q": "ما معنى notice period؟",
+     "options": [
+      "مدة الإجازة",
+      "مدة التجربة",
+      "المدة التي يجب إخطار صاحب العمل قبل ترك الوظيفة",
+      "مدة التدريب"
+     ],
+     "answer": 2,
+     "explain": "فترة الإخطار تحددها العقود وسياسات العمل. ومعرفتها مهمة عند التفاوض على تاريخ البدء في وظيفة جديدة.",
+     "source": "Cambridge Business English Dictionary – notice period"
+    },
+    {
+     "q": "ما معنى full-time contract؟",
+     "options": [
+      "عمل حر",
+      "عقد بدوام جزئي",
+      "تدريب قصير",
+      "عقد بدوام كامل بعدد ساعات أسبوعي كامل"
+     ],
+     "answer": 3,
+     "explain": "الدوام الكامل يعني ساعات أسبوعية كاملة ومزايا عادة. ويختلف تعريفه بين الدول وأنظمة العمل.",
+     "source": "Cambridge Business English Dictionary – full-time"
+    },
+    {
+     "q": "ما معنى promotion في العمل؟",
+     "options": [
+      "ترقية إلى منصب أعلى أو مسؤولية أكبر",
+      "زيادة ساعات العمل",
+      "نقل إلى فرع آخر",
+      "إجازة طويلة"
+     ],
+     "answer": 0,
+     "explain": "الترقية قد تكون في المسمى أو المسؤولية أو الراتب. ويُفضل مناقشة معاييرها بوضوح مع المدير.",
+     "source": "Cambridge Business English Dictionary – promotion"
+    },
+    {
+     "q": "ما معنى redundancy؟",
+     "options": [
+      "تقاعد",
+      "إلغاء الوظيفة لعدم الحاجة إليها لا لأداء الموظف",
+      "استقالة",
+      "فصل بسبب خطأ"
+     ],
+     "answer": 1,
+     "explain": "الإلغاء لأسباب تنظيمية يختلف عن الفصل التأديبي. ويعتمد التعويض على النظام المحلي والعقد.",
+     "source": "Cambridge Business English Dictionary – redundancy"
+    },
+    {
+     "q": "ما معنى onboarding program؟",
+     "options": [
+      "برنامج تقاعد",
+      "برنامج مكافآت",
+      "برنامج تهيئة الموظف الجديد للعمل",
+      "برنامج تدريب المديرين"
+     ],
+     "answer": 2,
+     "explain": "برنامج التهيئة يعرّف الموظف بالأدوات والسياسات والفريق، ويؤثر في سرعة إنتاجه واستمراره.",
+     "source": "Cambridge Business English Dictionary – onboarding"
+    }
+   ]
+  },
+  {
+   "id": "english-22",
+   "title": "النموذج الثاني والعشرون: الإنجليزية التقنية للمهندسين",
+   "questions": [
+    {
+     "q": "ما معنى specifications في العمل الهندسي؟",
+     "options": [
+      "المواصفات الفنية المطلوبة للتصميم أو الشراء",
+      "التقارير المالية",
+      "جدول الإجازات",
+      "خطة التدريب"
+     ],
+     "answer": 0,
+     "explain": "المواصفات تحدد الأبعاد والخصائص والمعايير. وهي المرجع للتنفيذ والاستلام.",
+     "source": "IEC 61082 – Preparation of documents used in electrotechnology"
+    },
+    {
+     "q": "ما معنى tolerance في الهندسة؟",
+     "options": [
+      "نسبة الخطأ المقبولة في التقرير",
+      "الحد المسموح للانحراف عن القيمة المطلوبة",
+      "مدة الضمان",
+      "قيمة العقد"
+     ],
+     "answer": 1,
+     "explain": "التفاوت يحدد مدى الدقة المقبول في القياس أو التصنيع. وتجاوزه يعني عدم مطابقة.",
+     "source": "ISO 286 – Geometrical product specifications (GPS)"
+    },
+    {
+     "q": "ما معنى calibration؟",
+     "options": [
+      "تصليح الجهاز",
+      "بيع الجهاز",
+      "معايرة جهاز بمقارنته بمرجع معروف لضبط دقته",
+      "شحن الجهاز"
+     ],
+     "answer": 2,
+     "explain": "المعايرة تتحقق من دقة القياس وتضبط الانحراف. وتُجرى دورياً لأن دقة القياس تؤثر في كل قرار لاحق.",
+     "source": "ISO/IEC 17025 – General requirements for testing and calibration laboratories"
+    },
+    {
+     "q": "ما معنى troubleshooting؟",
+     "options": [
+      "تركيب المعدات",
+      "شراء المعدات",
+      "كتابة التقارير",
+      "تشخيص الأعطال وإيجاد أسبابها وحلها"
+     ],
+     "answer": 3,
+     "explain": "التشخيص يبدأ بالأعراض ثم الاختبارات ثم تحديد السبب الجذري. والحل بلا سبب محدد يعيد العطل.",
+     "source": "ICAO Doc 9868 – PANS-TRG (ATSEP training)"
+    },
+    {
+     "q": "ما معنى root cause؟",
+     "options": [
+      "السبب الجذري للعطل أو المشكلة",
+      "تقرير الحادث",
+      "العرض الظاهر",
+      "الإجراء المؤقت"
+     ],
+     "answer": 0,
+     "explain": "السبب الجذري هو ما إذا عولج منع تكرار المشكلة. أما العرض فهو ما لاحظته أولاً.",
+     "source": "ICAO Doc 9868 – PANS-TRG (ATSEP training)"
+    },
+    {
+     "q": "ما معنى preventive maintenance؟",
+     "options": [
+      "تدريب الفريق",
+      "صيانة دورية مخططة لمنع الأعطال",
+      "استبدال المعدة",
+      "إصلاح بعد العطل"
+     ],
+     "answer": 1,
+     "explain": "الصيانة الوقائية تُنفذ حسب جدول أو حالة المعدة لتقليل التوقف. وهي أرخص من الإصلاح بعد العطل.",
+     "source": "ICAO Annex 10, Volume I – Radio Navigation Aids (maintenance practices)"
+    },
+    {
+     "q": "ما معنى commissioning؟",
+     "options": [
+      "إيقاف النظام",
+      "تصميم النظام",
+      "اختبار وتشغيل نظام جديد قبل تسليمه للتشغيل الفعلي",
+      "شراء النظام"
+     ],
+     "answer": 2,
+     "explain": "التشغيل التجريبي يتحقق من مطابقة النظام للمواصفات قبل الاستخدام. ويكشف المشكلات في بيئة آمنة.",
+     "source": "IEC 62337 – Commissioning of electrical, instrumentation and control systems"
+    },
+    {
+     "q": "ما معنى redundancy في الأنظمة التقنية؟",
+     "options": [
+      "إلغاء النظام",
+      "تكرار البيانات بلا فائدة",
+      "زيادة عدد الموظفين",
+      "وجود مكون احتياطي يعمل عند تعطل الأساسي"
+     ],
+     "answer": 3,
+     "explain": "التكرار الاحتياطي يضمن استمرار الخدمة عند عطل مكون. وهو مبدأ أساسي في أنظمة الملاحة والاتصالات.",
+     "source": "ICAO Annex 10, Volume I – Radio Navigation Aids"
+    },
+    {
+     "q": "ما معنى compliance في العمل الهندسي؟",
+     "options": [
+      "الالتزام بالمعايير واللوائح المعتمدة",
+      "زيادة السرعة",
+      "تقليل التكلفة",
+      "إتمام المشروع"
+     ],
+     "answer": 0,
+     "explain": "الامتثال يعني مطابقة المتطلبات التنظيمية والفنية. وإثباته يكون بالتوثيق والاختبارات.",
+     "source": "ICAO Doc 9868 – PANS-TRG (ATSEP training)"
+    },
+    {
+     "q": "ما معنى procedure في التشغيل؟",
+     "options": [
+      "خطة الميزانية",
+      "خطوات موثقة ومحددة لتنفيذ مهمة",
+      "نتيجة الاختبار",
+      "تقرير الأداء"
+     ],
+     "answer": 1,
+     "explain": "الإجراء المكتوب يضمن تنفيذ المهمة بالطريقة نفسها في كل مرة. ويُستخدم في التدريب والتدقيق.",
+     "source": "ICAO Doc 9868 – PANS-TRG (ATSEP training)"
+    },
+    {
+     "q": "ما معنى inspection؟",
+     "options": [
+      "إصلاح العطل",
+      "شراء المعدة",
+      "فحص بصري أو فني للتحقق من الحالة والمطابقة",
+      "تصميم النظام"
+     ],
+     "answer": 2,
+     "explain": "الفحص يتحقق من المطابقة والحالة بلا تفكيك عادة. ويُوثق بنتائج واضحة وقائمة فحص.",
+     "source": "ISO 9000 – Quality management systems (fundamentals)"
+    },
+    {
+     "q": "ما معنى defect؟",
+     "options": [
+      "طلب عميل",
+      "ملاحظة تدريب",
+      "تحسين",
+      "عيب أو عدم مطابقة في المنتج أو النظام"
+     ],
+     "answer": 3,
+     "explain": "العيب هو عدم مطابقة لمتطلب محدد. وتصنيفه وشدته يحددان أولوية الإصلاح.",
+     "source": "ISO 9000 – Quality management systems (fundamentals)"
+    },
+    {
+     "q": "ما معنى vendor؟",
+     "options": [
+      "مورد يبيع معدات أو خدمات",
+      "موظف",
+      "عميل",
+      "مدقق"
+     ],
+     "answer": 0,
+     "explain": "المورد طرف خارجي يقدم معدات أو خدمات. وإدارته تشمل المواصفات والتسليم والضمان.",
+     "source": "Cambridge Business English Dictionary – vendor"
+    },
+    {
+     "q": "ما معنى acceptance test؟",
+     "options": [
+      "فحص بصري",
+      "اختبار يقبله العميل للتحقق من مطابقة النظام للمتطلبات",
+      "اختبار داخلي غير رسمي",
+      "تدريب الموظفين"
+     ],
+     "answer": 1,
+     "explain": "اختبار القبول يُجرى بحضور العميل وفق معايير متفق عليها. ونجاحه شرط للاستلام والدفع عادة.",
+     "source": "IEC 62337 – Commissioning of electrical, instrumentation and control systems"
+    },
+    {
+     "q": "ما معنى failure mode؟",
+     "options": [
+      "سعر القطعة",
+      "وقت الصيانة",
+      "طريقة حدوث العطل وتأثيره",
+      "اسم الفني"
+     ],
+     "answer": 2,
+     "explain": "تحليل أنماط الفشل يحدد كيف يمكن أن يتعطل النظام وأثره. ويُستخدم لتحديد إجراءات الوقاية والاحتياط.",
+     "source": "IEC 60812 – Failure modes and effects analysis (FMEA)"
+    }
+   ]
+  },
+  {
+   "id": "english-23",
+   "title": "النموذج الثالث والعشرون: الإنجليزية في المقابلة",
+   "questions": [
+    {
+     "q": "كيف تبدأ تعريفاً بنفسك في مقابلة إنجليزية؟",
+     "options": [
+      "I am a data analyst with three years of experience in reporting and Excel automation.",
+      "My self is analyst.",
+      "Me data analyst, three years.",
+      "I am engineer and I do many things."
+     ],
+     "answer": 0,
+     "explain": "الجملة الكاملة تحدد الدور وسنوات الخبرة والمجال. وهذا يضبط توقعات المقابل ويوجه الأسئلة التالية.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تصف خبرتك السابقة؟",
+     "options": [
+      "I was there for a while.",
+      "In my previous role, I built monthly reports and reduced preparation time by half.",
+      "I did many tasks.",
+      "I worked in a company before."
+     ],
+     "answer": 1,
+     "explain": "الوصف الجيد يذكر الدور والإنجاز والنتيجة. والجمل العامة لا تعطي المقابل شيئاً ليقيّم عليه.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تصف مشروعاً بالإنجليزية؟",
+     "options": [
+      "It was a big project.",
+      "I made a project about data.",
+      "The problem was late reporting, so I automated the data refresh and cut the cycle to one day.",
+      "I worked on something technical."
+     ],
+     "answer": 2,
+     "explain": "البنية: المشكلة ثم ما فعلته ثم النتيجة. وهذه البنية واضحة للمقابل وتثبت الحكم الهندسي.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تصف نقطة ضعفك بالإنجليزية؟",
+     "options": [
+      "I have no weaknesses.",
+      "I do not like working.",
+      "I am bad at everything.",
+      "I used to take on too many tasks; now I confirm priorities before starting."
+     ],
+     "answer": 3,
+     "explain": "الإجابة تعترف بضعف حقيقي وتذكر التغيير الذي حدث. وهذا يثبت الوعي بالذات والتطور.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تطلب توضيحاً لسؤال لم تفهمه؟",
+     "options": [
+      "Could you clarify what you mean by reporting cycle?",
+      "What?",
+      "Repeat.",
+      "I do not understand anything."
+     ],
+     "answer": 0,
+     "explain": "السؤال المحدد يجعل التوضيح مفيداً. وطلب إعادة السؤال كاملاً قد يستهلك الوقت بلا داعٍ.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تكسب وقتاً للتفكير في سؤال صعب؟",
+     "options": [
+      "Pass.",
+      "That is a good question; let me think about a specific example.",
+      "Ask another question.",
+      "I do not know."
+     ],
+     "answer": 1,
+     "explain": "العبارة تمنحك ثواني للتنظيم بلا صمت محرج. ويُفضل أن تتبعها بمثال محدد.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تختم المقابلة بالإنجليزية؟",
+     "options": [
+      "That is all.",
+      "Ok bye.",
+      "Thank you for your time. I would be glad to discuss next steps.",
+      "I am done."
+     ],
+     "answer": 2,
+     "explain": "الختام يشكر ويثبت الاهتمام ويسأل عن الخطوة التالية. وهذا يترك انطباعاً مهنياً واضحاً.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تتحدث عن الراتب المتوقع بالإنجليزية؟",
+     "options": [
+      "I do not discuss salary.",
+      "I want a lot of money.",
+      "Whatever you give.",
+      "Based on the market range for this role, I am looking at a range of X to Y."
+     ],
+     "answer": 3,
+     "explain": "الإجابة تربط الطلب بنطاق السوق وتعطي نطاقاً لا رقماً واحداً. وهذا يفتح تفاوضاً مهنياً.",
+     "source": "U.S. Bureau of Labor Statistics – Occupational Outlook Handbook (Pay)"
+    },
+    {
+     "q": "كيف تسأل عن الوظيفة في نهاية المقابلة؟",
+     "options": [
+      "What would success look like in the first three months?",
+      "Is the work easy?",
+      "How much do you pay?",
+      "Do I get holidays?"
+     ],
+     "answer": 0,
+     "explain": "السؤال عن معيار النجاح يُظهر تركيزاً على الأداء. وأسئلة الإجازات أو سهولة العمل أولاً تُضعف الانطباع.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تشكر المقابل؟",
+     "options": [
+      "Bye bye.",
+      "Thank you for the conversation; I enjoyed learning about the team.",
+      "Ok.",
+      "Thanks."
+     ],
+     "answer": 1,
+     "explain": "الشكر المحدد يترك انطباعاً أفضل من كلمة واحدة. ويمكن ذكر نقطة محددة من الحديث.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تصف عملك ضمن فريق بالإنجليزية؟",
+     "options": [
+      "I did my part only.",
+      "I worked with people.",
+      "I coordinated with the operations team to validate the figures before publishing.",
+      "The team did everything."
+     ],
+     "answer": 2,
+     "explain": "الوصف يحدد من تعاونت معه والغرض والنتيجة. وهذا يثبت دورك في الفريق بلا مبالغة.",
+     "source": "U.S. Office of Personnel Management – Structured Interviews: A Practical Guide"
+    },
+    {
+     "q": "كيف تصف تحدياً واجهته؟",
+     "options": [
+      "It was very difficult.",
+      "I do not remember.",
+      "I faced many challenges.",
+      "We had missing data two days before the deadline, so I agreed a reduced scope with the manager."
+     ],
+     "answer": 3,
+     "explain": "الوصف يذكر التحدي والإجراء والنتيجة. والمثال المحدد يثبت القدرة على التصرف تحت الضغط.",
+     "source": "U.S. Office of Personnel Management – Structured Interviews: A Practical Guide"
+    },
+    {
+     "q": "كيف تعبر عن عدم التأكد بشكل مهني؟",
+     "options": [
+      "I am not certain about that figure; I would verify it before reporting.",
+      "I do not care.",
+      "Maybe yes maybe no.",
+      "I guess so."
+     ],
+     "answer": 0,
+     "explain": "التعبير عن عدم التأكد مع خطة التحقق يثبت الدقة. والتخمين بلا التزام يضعف الثقة في بقية إجاباتك.",
+     "source": "Purdue OWL – Hedging in academic writing"
+    },
+    {
+     "q": "كيف تصحح خطأ في كلامك أثناء المقابلة؟",
+     "options": [
+      "Forget what I said.",
+      "Sorry, let me correct that: the figure was 12 percent, not 20.",
+      "It does not matter.",
+      "I was not wrong."
+     ],
+     "answer": 1,
+     "explain": "التصحيح الواضح يثبت الدقة والثقة. وتصحيح رقم في مقابلة أفضل بكثير من ترك معلومة خاطئة.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تنهي المقابلة إذا سألوا: هل لديك أي شيء تضيفه؟",
+     "options": [
+      "No, nothing.",
+      "I said everything.",
+      "Yes, one point: my experience with reporting matches the role, and I am ready to start.",
+      "I forgot what to say."
+     ],
+     "answer": 2,
+     "explain": "الإضافة القصيرة تربط خبرتك بالوظيفة وتؤكد الجاهزية. وهي فرصة أخيرة لتثبيت الانطباع.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    }
+   ]
   }
  ],
  "desc": "قواعد عملية، بريد ومحادثة مهنية، ومفردات المقابلات — الشرح بالعربية.",

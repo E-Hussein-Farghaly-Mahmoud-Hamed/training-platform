@@ -4281,6 +4281,378 @@
      "source": "Purdue OWL — Business writing and proofreading · owl.purdue.edu"
     }
    ]
+  },
+  {
+   "id": "typing-24",
+   "title": "إدخال الأسماء والمصطلحات الأجنبية",
+   "questions": [
+    {
+     "q": "ما أفضل ممارسة عند كتابة اسم أجنبى فى مستند عربى؟",
+     "options": [
+      "توحيد صيغة النقل الصوتى فى كل المواضع",
+      "تغيير الصيغة كل مرة",
+      "ترجمته حرفيًا",
+      "حذفه"
+     ],
+     "answer": 0,
+     "explain": "توحيد النقل الصوتى (Transliteration) يمنع الالتباس فى البحث والمراجعة.",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "كيف يُتعامل مع اسم له صيغة عربية معتمدة؟",
+     "options": [
+      "استخدام النقل الحرفى فقط",
+      "استخدام الصيغة المعتمدة مع ذكر الأصل عند الحاجة",
+      "ترجمته",
+      "تركه بالإنجليزية"
+     ],
+     "answer": 1,
+     "explain": "الصيغة المعتمدة (مثل أسماء المدن والدول) تحفظ الدقة والاتساق.",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا يُستخدم قاموس مصطلحات (Glossary) فى المشروع؟",
+     "options": [
+      "تسريع الطباعة",
+      "تقليل المراجعة",
+      "توحيد ترجمة المصطلحات بين الفريق",
+      "زيادة عدد الملفات"
+     ],
+     "answer": 2,
+     "explain": "القاموس المشترك يمنع اختلاف الترجمات (Terminology Management).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما وظيفة الحقل المخصص للأسماء اللاتينية فى الأنظمة؟",
+     "options": [
+      "حفظ اللقب فقط",
+      "حفظ البريد",
+      "حفظ الاسم المختصر",
+      "حفظ الاسم كما فى الوثائق الرسمية"
+     ],
+     "answer": 3,
+     "explain": "الاسم اللاتينى المطابق للوثيقة يضمن المطابقة فى الأنظمة (Official Name Field).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "كيف تُكتب أسماء العلامات التجارية فى النص العربى؟",
+     "options": [
+      "بصيغتها الأصلية مع توضيح عربى عند الحاجة",
+      "بحذفها",
+      "بترجمة حرفية",
+      "بحروف عربية فقط"
+     ],
+     "answer": 0,
+     "explain": "الحفاظ على صيغة العلامة يحفظ دقتها القانونية (Brand Names).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما الخطر من اختلاف صيغة الاسم نفسه فى سجلات متعددة؟",
+     "options": [
+      "تسريع البحث",
+      "تعذر المطابقة بين السجلات",
+      "تحسين الدقة",
+      "زيادة حجم الملف"
+     ],
+     "answer": 1,
+     "explain": "اختلاف الكتابة يمنع الربط بين السجلات (Name Matching).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل طريقة للتعامل مع اسم طويل جدًا فى حقل محدود؟",
+     "options": [
+      "تغيير الاسم",
+      "حذف جزء عشوائى",
+      "اختصار متفق عليه مع توثيقه",
+      "ترك الحقل فارغًا"
+     ],
+     "answer": 2,
+     "explain": "الاختصار الموثق يحفظ الاتساق مع احترام حدود الحقل (Abbreviation Standard).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا يُتحقق من صحة الاسم بعد الإدخال؟",
+     "options": [
+      "لأنه يزيد السرعة",
+      "لأنه يقلل الملفات",
+      "لأنه يلغي التدقيق",
+      "لأن الأخطاء فى الأسماء تُربك السجلات والمراسلات"
+     ],
+     "answer": 3,
+     "explain": "التحقق يمنع أخطاء يصعب تصحيحها لاحقًا (Verification).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "كيف تُكتب الأسماء العربية فى نظام إنجليزى؟",
+     "options": [
+      "بصيغة نقل صوتى موحدة متفق عليها",
+      "بأى صيغة",
+      "بلا مسافات",
+      "بحروف كبيرة فقط"
+     ],
+     "answer": 0,
+     "explain": "الصيغة الموحدة تمنع تعدد السجلات للشخص نفسه (Standard Transliteration).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالأسماء المستعارة (Aliases) فى قاعدة البيانات؟",
+     "options": [
+      "أسماء الموظفين",
+      "صيغ بديلة للاسم تُستخدم فى البحث",
+      "أسماء الملفات",
+      "أسماء وهمية للعملاء"
+     ],
+     "answer": 1,
+     "explain": "الأسماء البديلة تحسّن البحث وتقلل فشل المطابقة (Aliases).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا يُراعى ترتيب الاسم (أول/عائلة) فى الأنظمة الدولية؟",
+     "options": [
+      "لأنه يمنع الحفظ",
+      "لأنه يسرّع الطباعة",
+      "لأن الأنظمة تفترض ترتيبًا مختلفًا فقد يُقرأ الاسم خطأً",
+      "لأنه يقلل الحجم"
+     ],
+     "answer": 2,
+     "explain": "اختلاف ترتيب الاسم بين الثقافات يسبب أخطاء فى التذاكر والوثائق (Name Order).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما وظيفة التدقيق الإملائى المخصص (Custom Dictionary)؟",
+     "options": [
+      "حذف الأخطاء",
+      "ترجمة النص",
+      "تغيير اللغة",
+      "تعليم البرنامج أسماء ومصطلحات صحيحة لا يعرفها"
+     ],
+     "answer": 3,
+     "explain": "القاموس المخصص يمنع تعليم الأسماء الصحيحة كأخطاء (Custom Dictionary).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "كيف تُراجَع قائمة أسماء طويلة بسرعة؟",
+     "options": [
+      "مقارنتها بترتيب أبجدى مع المصدر",
+      "قراءتها عشوائيًا",
+      "حذف نصفها",
+      "تغييرها"
+     ],
+     "answer": 0,
+     "explain": "الترتيب الأبجدى يكشف الأسماء المفقودة والمكررة (Sorted Comparison).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا يُحفظ سجل الأسماء المختصرة المستخدمة؟",
+     "options": [
+      "لتحسين الطباعة",
+      "لمنع استخدام اختصارات مختلفة للمعنى نفسه",
+      "لتقليل البحث",
+      "لزيادة الملفات"
+     ],
+     "answer": 1,
+     "explain": "سجل الاختصارات يحفظ الاتساق داخل المستند (Abbreviation List).",
+     "source": "Purdue OWL — Writing and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل ممارسة عند نسخ اسم من مستند آخر؟",
+     "options": [
+      "تغيير حروفه",
+      "حذف اللقب",
+      "التحقق من مطابقته للأصل وتصحيح التنسيق",
+      "نسخه كما هو دائمًا"
+     ],
+     "answer": 2,
+     "explain": "النسخ المباشر ينقل أخطاء التنسيق أو المحارف الخفية (Clean Paste).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    }
+   ]
+  },
+  {
+   "id": "typing-25",
+   "title": "مراجعة شاملة للطباعة وإدخال البيانات",
+   "questions": [
+    {
+     "q": "طبع شخص 3000 حرف فى 10 دقائق. ما سرعته الإجمالية بالكلمة/دقيقة (بمعيار 5 أحرف للكلمة)؟",
+     "options": [
+      "70 كلمة/دقيقة",
+      "75 كلمة/دقيقة",
+      "50 كلمة/دقيقة",
+      "60 كلمة/دقيقة"
+     ],
+     "answer": 3,
+     "explain": "3000 ÷ 5 = 600 كلمة فى 10 دقائق، أى 60 كلمة/دقيقة (Gross WPM).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "إذا كان معدل الخطأ 3 لكل 1000 حرف فى نص من 8000 حرف، فما عدد الأخطاء المتوقع؟",
+     "options": [
+      "24",
+      "21",
+      "27",
+      "18"
+     ],
+     "answer": 0,
+     "explain": "(8000 ÷ 1000) × 3 = 24 خطأً (Error Rate).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما الاختصار الذى يحفظ الملف فورًا؟",
+     "options": [
+      "Ctrl+O",
+      "Ctrl+S",
+      "Ctrl+N",
+      "Ctrl+P"
+     ],
+     "answer": 1,
+     "explain": "Ctrl+S يحفظ الملف الحالى (Save).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما وظيفة Ctrl+F فى مستند؟",
+     "options": [
+      "طباعة المستند",
+      "إغلاق النافذة",
+      "البحث عن نص",
+      "حفظ المستند"
+     ],
+     "answer": 2,
+     "explain": "Ctrl+F يفتح البحث داخل المستند (Find).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "أى مما يلى أفضل ممارسة لتسمية الملفات؟",
+     "options": [
+      "حرف واحد",
+      "اسم عشوائى",
+      "اسم الشخص فقط",
+      "اسم وصفى مع تاريخ"
+     ],
+     "answer": 3,
+     "explain": "الاسم الوصفى بالتاريخ يسهل الترتيب والبحث (Naming).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما فائدة التحقق من صحة البيانات (Validation) فى النموذج؟",
+     "options": [
+      "منع القيم غير الصحيحة قبل الحفظ",
+      "تقليل حجم الملف",
+      "تغيير اللغة",
+      "زيادة سرعة الإدخال فقط"
+     ],
+     "answer": 0,
+     "explain": "التحقق يمنع الأخطاء من المصدر (Data Validation).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما أفضل تصرف عند اكتشاف خطأ فى سجل بعد حفظه؟",
+     "options": [
+      "تغيير التاريخ",
+      "تصحيحه مع توثيق التغيير",
+      "حذف السجل",
+      "تركه"
+     ],
+     "answer": 1,
+     "explain": "التصحيح الموثق يحفظ دقة السجل وقابلية التتبع (Correction Log).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما وظيفة النسخ الاحتياطى اليومى؟",
+     "options": [
+      "زيادة سرعة الجهاز",
+      "تقليل المساحة",
+      "حماية البيانات من الفقد عند الأعطال",
+      "تحسين الشاشة"
+     ],
+     "answer": 2,
+     "explain": "النسخ الدورى يقلل الفاقد عند الأعطال (Backup).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما المقصود بجودة الإدخال؟",
+     "options": [
+      "عدد السجلات",
+      "سرعة الإدخال فقط",
+      "حجم الملف",
+      "دقة البيانات واكتمالها واتساقها"
+     ],
+     "answer": 3,
+     "explain": "الجودة تشمل الدقة والاكتمال والاتساق (Data Quality).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "لماذا تُستخدم قائمة اختيار بدل الإدخال الحر فى حقل الفئة؟",
+     "options": [
+      "لتقييد القيم المسموحة وتقليل الأخطاء",
+      "لتقليل السرعة",
+      "لزيادة عدد الحقول",
+      "لتغيير التنسيق"
+     ],
+     "answer": 0,
+     "explain": "قائمة الاختيار تمنع القيم الشاذة (Dropdown Control).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما وظيفة مفتاح Tab بين الحقول؟",
+     "options": [
+      "حفظ النموذج",
+      "الانتقال للحقل التالى",
+      "حذف الحقل",
+      "إغلاق النموذج"
+     ],
+     "answer": 1,
+     "explain": "Tab ينقل التركيز للحقل التالى (Keyboard Navigation).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما أفضل إجراء عند العمل على جهاز مشترك؟",
+     "options": [
+      "مشاركة كلمة المرور",
+      "تعطيل القفل",
+      "تسجيل الخروج بعد الانتهاء",
+      "ترك الحساب مفتوحًا"
+     ],
+     "answer": 2,
+     "explain": "تسجيل الخروج يمنع الوصول غير المصرح به (Session Security).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما فائدة المراجعة العشوائية لعينة من السجلات؟",
+     "options": [
+      "زيادة السرعة",
+      "فحص كل السجلات",
+      "تقليل المراجعين",
+      "تقدير معدل الخطأ العام بتكلفة أقل"
+     ],
+     "answer": 3,
+     "explain": "المعاينة تعطى تقديرًا موثوقًا لمعدل الخطأ (Sampling).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "إذا كان المطلوب إدخال 600 سجل فى 5 ساعات، فما المعدل المطلوب فى الساعة؟",
+     "options": [
+      "120 سجلًا",
+      "150 سجلًا",
+      "100 سجل",
+      "110 سجلات"
+     ],
+     "answer": 0,
+     "explain": "600 ÷ 5 = 120 سجلًا فى الساعة (Required Rate).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    },
+    {
+     "q": "ما أهم خطوة قبل إرسال ملف بيانات لجهة أخرى؟",
+     "options": [
+      "إضافة صور",
+      "التحقق من المحتوى والاسم والصيغة",
+      "تغيير الخط",
+      "ضغطه دائمًا"
+     ],
+     "answer": 1,
+     "explain": "التحقق النهائى يمنع إرسال ملف خاطئ أو ناقص (Pre-send Check).",
+     "source": "Microsoft Support — Windows and Office help · support.microsoft.com"
+    }
+   ]
   }
  ],
  "desc": "تمارين واختبارات سرعة ودقة الطباعة وإدخال البيانات.",
