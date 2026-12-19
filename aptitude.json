@@ -1,0 +1,568 @@
+{
+ "id": "aptitude",
+ "title": "القدرات والذكاء",
+ "titleEn": "Aptitude & Reasoning",
+ "icon": "target",
+ "models": [
+  {
+   "id": "aptitude-1",
+   "title": "مسائل حسابية وكمية",
+   "questions": [
+    {
+     "q": "سعر منتج بعد خصم 20% صار 240 جنيهًا. ما سعره الأصلي؟",
+     "options": [
+      "288 جنيه",
+      "300 جنيه",
+      "260 جنيه",
+      "320 جنيه"
+     ],
+     "answer": 1,
+     "explain": "السعر بعد الخصم = 80% من الأصل، فالأصل = 240 ÷ 0.8 = 300 جنيهًا.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "إذا كان 15% من عدد ما يساوي 45، فما العدد؟",
+     "options": [
+      "300",
+      "150",
+      "675",
+      "60"
+     ],
+     "answer": 0,
+     "explain": "العدد = 45 ÷ 0.15 = 300.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "متوسط خمسة أعداد 12. أُضيف عدد سادس قيمته 18. ما المتوسط الجديد؟",
+     "options": [
+      "12",
+      "14",
+      "15",
+      "13"
+     ],
+     "answer": 3,
+     "explain": "مجموع الخمسة = 12 × 5 = 60، ويصبح المجموع 78 على 6 أعداد، فالمتوسط = 78 ÷ 6 = 13.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "عامل ينجز العمل في 12 يومًا وآخر في 6 أيام. كم يستغرقان معًا؟",
+     "options": [
+      "9 أيام",
+      "3 أيام",
+      "4 أيام",
+      "6 أيام"
+     ],
+     "answer": 2,
+     "explain": "معدل الأول 1/12 من العمل يوميًا والثاني 1/6، ومجموعهما 1/12 + 2/12 = 3/12 = 1/4، أي 4 أيام.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "نسبة عددين 3 : 5 ومجموعهما 64. ما الفرق بينهما؟",
+     "options": [
+      "8",
+      "16",
+      "24",
+      "32"
+     ],
+     "answer": 1,
+     "explain": "مجموع الأجزاء 8، قيمة الجزء 64 ÷ 8 = 8، فالعددان 24 و40، والفرق 16.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "سيارة قطعت 240 كم في 3 ساعات. كم تحتاج لقطع 400 كم بالسرعة نفسها؟",
+     "options": [
+      "5 ساعات",
+      "4 ساعات",
+      "6 ساعات",
+      "4.5 ساعة"
+     ],
+     "answer": 0,
+     "explain": "السرعة = 240 ÷ 3 = 80 كم/س، والزمن = 400 ÷ 80 = 5 ساعات.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "تكلفة سلعة 200 وبيعت بـ250. ما نسبة الربح؟",
+     "options": [
+      "20%",
+      "50%",
+      "12.5%",
+      "25%"
+     ],
+     "answer": 3,
+     "explain": "الربح = 50، ونسبته إلى التكلفة = (50 ÷ 200) × 100 = 25%.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "سلعة بسعر 1000 خُفّضت 10% ثم خُفّض السعر الجديد 10% أخرى. ما السعر النهائي؟",
+     "options": [
+      "800",
+      "900",
+      "810",
+      "820"
+     ],
+     "answer": 2,
+     "explain": "الخصم الأول يترك 900، والثاني 10% من 900 = 90، فيصبح 810؛ أي خصم إجمالي 19% لا 20%.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "3 عمال ينتجون 60 وحدة في 4 أيام. كم ينتج 6 عمال في 8 أيام بنفس المعدل؟",
+     "options": [
+      "120 وحدة",
+      "240 وحدة",
+      "180 وحدة",
+      "320 وحدة"
+     ],
+     "answer": 1,
+     "explain": "معدل العامل في اليوم = 60 ÷ (3 × 4) = 5 وحدات، فينتج 6 عمال في 8 أيام: 6 × 8 × 5 = 240 وحدة.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "ما ناتج 3/4 + 2/3؟",
+     "options": [
+      "17/12",
+      "5/7",
+      "6/7",
+      "5/12"
+     ],
+     "answer": 0,
+     "explain": "بتوحيد المقامات: 9/12 + 8/12 = 17/12، أي 1 و5/12.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "زاد سعر خدمة من 80 إلى 100. ما نسبة الزيادة؟",
+     "options": [
+      "20%",
+      "80%",
+      "125%",
+      "25%"
+     ],
+     "answer": 3,
+     "explain": "الزيادة = 20، ونسبتها إلى القيمة الأصلية = (20 ÷ 80) × 100 = 25%.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "قرض 5,000 بفائدة بسيطة 6% سنويًا لمدة 8 أشهر. ما قيمة الفائدة؟",
+     "options": [
+      "240",
+      "300",
+      "200",
+      "400"
+     ],
+     "answer": 2,
+     "explain": "الفائدة = الأصل × المعدل × الزمن بالسنوات = 5,000 × 0.06 × (8 ÷ 12) = 200.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "قطعت سيارة مسافة ما ذهابًا بسرعة 60 كم/س وعادت بالمسار نفسه بسرعة 40 كم/س. ما متوسط سرعتها للرحلة كاملة؟",
+     "options": [
+      "50 كم/س",
+      "48 كم/س",
+      "52 كم/س",
+      "45 كم/س"
+     ],
+     "answer": 1,
+     "explain": "للمسافات المتساوية يُستخدم المتوسط التوافقي: 2 × 60 × 40 ÷ (60 + 40) = 4,800 ÷ 100 = 48 كم/س، وليس المتوسط الحسابي 50.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "عدد زاد بنسبة 20% فصار 96. ما العدد الأصلي؟",
+     "options": [
+      "80",
+      "76",
+      "86",
+      "78"
+     ],
+     "answer": 0,
+     "explain": "العدد الأصلي × 1.2 = 96، إذن العدد = 96 ÷ 1.2 = 80.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    },
+    {
+     "q": "صُرف 3/5 من مبلغ فبقي 160 جنيهًا. ما المبلغ الأصلي؟",
+     "options": [
+      "240 جنيه",
+      "320 جنيه",
+      "500 جنيه",
+      "400 جنيه"
+     ],
+     "answer": 3,
+     "explain": "الباقي يمثل 2/5 من المبلغ = 160، فالمبلغ الكامل = 160 ÷ (2/5) = 400 جنيه.",
+     "source": "Khan Academy — Pre-algebra: Ratios, rates & percentages · khanacademy.org/math/pre-algebra"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-2",
+   "title": "الاستدلال المنطقي",
+   "questions": [
+    {
+     "q": "كل المهندسين يقرؤون المخططات. أحمد مهندس. ما الاستنتاج الصحيح؟",
+     "options": [
+      "بعض المهندسين لا يقرؤون المخططات",
+      "أحمد يقرأ المخططات",
+      "أحمد قد لا يقرأ المخططات",
+      "كل من يقرأ المخططات مهندس"
+     ],
+     "answer": 1,
+     "explain": "من مقدمة كلية (كل أ) ب وبحقيقة أن أحمد أ، يلزم أن أحمد ب؛ وهذا قياس منطقي صحيح (Modus Ponens على صيغة كلية).",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "إذا نزل المطر فسيصبح الشارع مبللًا. لاحظت أن الشارع غير مبلل. ما الاستنتاج الصحيح؟",
+     "options": [
+      "المطر لم ينزل",
+      "المطر نزل لكنه خفيف",
+      "الشارع سيصبح مبللًا لاحقًا",
+      "لا يمكن استنتاج شيء"
+     ],
+     "answer": 0,
+     "explain": "هذا استدلال بالعكس (Modus Tollens): من «إذا أ فب» و«ليس ب» يلزم «ليس أ».",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "ما نقيض العبارة: «جميع الموظفين حضروا الاجتماع»؟",
+     "options": [
+      "لا أحد حضر الاجتماع",
+      "معظم الموظفين لم يحضروا",
+      "جميع الموظفين لم يحضروا",
+      "يوجد موظف واحد على الأقل لم يحضر الاجتماع"
+     ],
+     "answer": 3,
+     "explain": "نقيض العبارة الكلية (كل) هو عبارة وجودية جزئية (بعض... ليس)، لا نقيض كلي آخر.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "«بعض المديرين رياضيون». ما الاستنتاج الصحيح بالضرورة؟",
+     "options": [
+      "كل الرياضيين مديرون",
+      "لا مدير رياضي",
+      "بعض الرياضيين مديرون",
+      "كل المديرين رياضيون"
+     ],
+     "answer": 2,
+     "explain": "في القضايا الجزئية الموجبة (بعض أ ب) يجوز عكسها إلى (بعض ب أ)، دون تعميم على الكل.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "لا أحد في الغرفة يعرف السباحة، وسامي في الغرفة. ما الاستنتاج الصحيح؟",
+     "options": [
+      "سامي يعرف السباحة",
+      "سامي لا يعرف السباحة",
+      "بعض من في الغرفة يعرف السباحة",
+      "لا يمكن معرفة شيء عن سامي"
+     ],
+     "answer": 1,
+     "explain": "من حكم كلي سلبي على كل أفراد الغرفة وحقيقة أن سامي فرد منها، يلزم أن سامي لا يعرف السباحة.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "إذا كانت A أكبر من B، وB أكبر من C. ما العلاقة الصحيحة؟",
+     "options": [
+      "A أكبر من C",
+      "C أكبر من A",
+      "A تساوي C",
+      "لا علاقة بين A وC"
+     ],
+     "answer": 0,
+     "explain": "علاقة «أكبر من» متعدية (Transitive)، فتنتقل من A>B وB>C إلى A>C.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "أي عدد لا ينتمي إلى المجموعة: 3، 5، 7، 9؟",
+     "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+     ],
+     "answer": 3,
+     "explain": "الأعداد 3 و5 و7 أعداد أولية (تقبل القسمة على 1 وعلى نفسها فقط)، أما 9 = 3 × 3 فليست أولية.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "أحمد أطول من سامي، وسامي أطول من علي. من الأطول؟",
+     "options": [
+      "سامي",
+      "علي",
+      "أحمد",
+      "لا يمكن التحديد"
+     ],
+     "answer": 2,
+     "explain": "من التعدي: أحمد > سامي > علي، فأحمد هو الأطول.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "إذا درس الطالب نجح. وقد نجح الطالب. هل يلزم أنه درس؟",
+     "options": [
+      "نعم، بالضرورة",
+      "لا يلزم؛ قد ينجح بأسباب أخرى",
+      "لا؛ لأن النجاح مستحيل دون دراسة",
+      "نعم؛ إذا كانت المقدمة صحيحة"
+     ],
+     "answer": 1,
+     "explain": "الاستدلال من «إذا أ فب» مع تحقق ب إلى أ يسمى إثبات التالي (Affirming the Consequent) وهو استدلال غير صحيح.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "كل المبرمجين يحلون المشكلات، وبعض من يحل المشكلات يعمل ليلًا. ما الاستنتاج المؤكد؟",
+     "options": [
+      "لا يمكن استنتاج أن أي مبرمج يعمل ليلًا",
+      "كل المبرمجين يعملون ليلًا",
+      "لا مبرمج يعمل ليلًا",
+      "بعض المبرمجين يعملون ليلًا بالضرورة"
+     ],
+     "answer": 0,
+     "explain": "المجموعة التي تعمل ليلًا قد تتقاطع مع المبرمجين وقد لا تتقاطع؛ الجزئية لا تلزم نتيجة عن المبرمجين تحديدًا.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "إما أن يكون اليوم خميسًا أو جمعة. ثبت أن اليوم ليس خميسًا. ما النتيجة؟",
+     "options": [
+      "اليوم سبت",
+      "لا يمكن التحديد",
+      "اليوم خميس",
+      "اليوم جمعة"
+     ],
+     "answer": 3,
+     "explain": "هذا قياس الفصل (Disjunctive Syllogism): من «أ أو ب» و«ليس أ» يلزم ب.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "كل سلعة سعرها أكبر من 100 خاضعة للضريبة. هذه السلعة غير خاضعة للضريبة. ما الاستنتاج الصحيح؟",
+     "options": [
+      "سعرها أكبر من 100",
+      "سعرها صفر بالضرورة",
+      "سعرها 100 أو أقل",
+      "لا يمكن استنتاج سعرها"
+     ],
+     "answer": 2,
+     "explain": "بعكس النتيجة (Modus Tollens): إذا كان السعر >100 لكانت خاضعة للضريبة؛ وليست خاضعة، إذن ليس السعر >100، أي 100 أو أقل.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "أي مما يلي ينقض العبارة: «كل المشروعات تأخرت»؟",
+     "options": [
+      "كل المشروعات لم تتأخر",
+      "مشروع واحد على الأقل لم يتأخر",
+      "معظم المشروعات لم تتأخر",
+      "مشروعان تأخرا"
+     ],
+     "answer": 1,
+     "explain": "النقيض يحتاج مثالًا مضادًا واحدًا فقط؛ وجود مشروع لم يتأخر يكفي لتكذيب الحكم الكلي.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "في اجتماع: كل من حضر تقنيًا قدّم عرضًا، وكل من قدّم عرضًا حصل على ملاحظات. ما الاستنتاج الصحيح؟",
+     "options": [
+      "كل من حضر تقنيًا حصل على ملاحظات",
+      "بعض من حصل على ملاحظات لم يحضر تقنيًا",
+      "كل من حصل على ملاحظات حضر تقنيًا",
+      "لا من حضر تقنيًا حصل على ملاحظات"
+     ],
+     "answer": 0,
+     "explain": "تعدي العلاقة: حضور تقني ← تقديم عرض ← ملاحظات، فيلزم أن كل حضور تقني حصلوا على ملاحظات (العكس غير لازم).",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    },
+    {
+     "q": "العدد 14 زوجي، وكل عدد زوجي يقبل القسمة على 2. ما الاستنتاج الصحيح؟",
+     "options": [
+      "14 لا يقبل القسمة على 2",
+      "كل عدد يقبل القسمة على 2 زوجي بالضرورة من هذه المقدمات",
+      "لا يمكن استنتاج شيء",
+      "14 يقبل القسمة على 2"
+     ],
+     "answer": 3,
+     "explain": "تطبيق مباشر لمقدمة كلية على حالة فردية (Modus Ponens) يعطي أن 14 يقبل القسمة على 2.",
+     "source": "GMAT Official Guide (Wiley) — Quantitative Reasoning & Critical Reasoning sections"
+    }
+   ]
+  },
+  {
+   "id": "aptitude-3",
+   "title": "المتتابعات والأنماط",
+   "questions": [
+    {
+     "q": "ما العدد التالي في المتتابعة: 2، 6، 12، 20، 30، ...؟",
+     "options": [
+      "36",
+      "42",
+      "40",
+      "45"
+     ],
+     "answer": 1,
+     "explain": "الفروق 4، 6، 8، 10 وتزيد 2 كل مرة، فالفرق التالي 12 و30 + 12 = 42 (وهي أعداد على صورة n(n+1)).",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 3، 6، 12، 24، ...؟",
+     "options": [
+      "48",
+      "36",
+      "30",
+      "42"
+     ],
+     "answer": 0,
+     "explain": "كل حد ضعف الحد السابق (متتابعة هندسية أساسها 2)، فالتالي 24 × 2 = 48.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 1، 4، 9، 16، 25، ...؟",
+     "options": [
+      "30",
+      "32",
+      "49",
+      "36"
+     ],
+     "answer": 3,
+     "explain": "الحدود مربعات الأعداد الطبيعية 1²، 2²، 3²، 4²، 5²، فالتالي 6² = 36.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 2، 3، 5، 8، 13، ...؟",
+     "options": [
+      "18",
+      "20",
+      "21",
+      "26"
+     ],
+     "answer": 2,
+     "explain": "كل حد مجموع الحدين السابقين (نمط فيبوناتشي): 8 + 13 = 21.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 81، 27، 9، 3، ...؟",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "6"
+     ],
+     "answer": 1,
+     "explain": "كل حد يُقسم على 3، فالتالي 3 ÷ 3 = 1.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 1، 2، 6، 24، 120، ...؟",
+     "options": [
+      "720",
+      "240",
+      "600",
+      "144"
+     ],
+     "answer": 0,
+     "explain": "الحدود مضاريب متتالية: 1×2=2، 2×3=6، 6×4=24، 24×5=120، ثم 120×6 = 720 (مضروب العدد).",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 100، 96، 88، 76، ...؟",
+     "options": [
+      "64",
+      "68",
+      "72",
+      "60"
+     ],
+     "answer": 3,
+     "explain": "الفروق −4، −8، −12 وتزيد 4 كل مرة، فالفرق التالي −16 و76 − 16 = 60.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 5، 11، 23، 47، ...؟",
+     "options": [
+      "94",
+      "71",
+      "95",
+      "93"
+     ],
+     "answer": 2,
+     "explain": "القاعدة: اضرب في 2 وأضف 1 (5×2+1=11، 11×2+1=23، 23×2+1=47)، فالتالي 47×2+1 = 95.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 1، 8، 27، 64، ...؟",
+     "options": [
+      "100",
+      "125",
+      "81",
+      "128"
+     ],
+     "answer": 1,
+     "explain": "الحدود مكعبات الأعداد الطبيعية 1³، 2³، 3³، 4³، فالتالي 5³ = 125.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 7، 14، 28، 56، ...؟",
+     "options": [
+      "112",
+      "98",
+      "84",
+      "120"
+     ],
+     "answer": 0,
+     "explain": "كل حد ضعف السابق، فالتالي 56 × 2 = 112.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 2، 5، 10، 17، 26، ...؟",
+     "options": [
+      "35",
+      "36",
+      "39",
+      "37"
+     ],
+     "answer": 3,
+     "explain": "الفروق 3، 5، 7، 9 تزيد 2 كل مرة، فالفرق التالي 11 و26 + 11 = 37.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 3، 7، 15، 31، ...؟",
+     "options": [
+      "47",
+      "62",
+      "63",
+      "55"
+     ],
+     "answer": 2,
+     "explain": "القاعدة: اضرب في 2 وأضف 1 (3×2+1=7، 7×2+1=15، 15×2+1=31)، فالتالي 31×2+1 = 63.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 10، 20، 15، 30، 25، 50، ...؟",
+     "options": [
+      "40",
+      "45",
+      "100",
+      "55"
+     ],
+     "answer": 1,
+     "explain": "النمط تبادلي: ×2 ثم −5 (10×2=20، 20−5=15، 15×2=30، 30−5=25، 25×2=50)، فالتالي 50 − 5 = 45.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 1، 3، 6، 10، 15، ...؟",
+     "options": [
+      "21",
+      "18",
+      "20",
+      "24"
+     ],
+     "answer": 0,
+     "explain": "الفروق 2، 3، 4، 5 تزيد 1 كل مرة، فالفرق التالي 6 و15 + 6 = 21 (الأعداد المثلثية).",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    },
+    {
+     "q": "ما العدد التالي: 128، 64، 32، 16، ...؟",
+     "options": [
+      "4",
+      "12",
+      "6",
+      "8"
+     ],
+     "answer": 3,
+     "explain": "كل حد نصف السابق (قسمة على 2)، فالتالي 16 ÷ 2 = 8.",
+     "source": "Khan Academy — Arithmetic & Algebra basics (sequences and patterns) · khanacademy.org/math"
+    }
+   ]
+  }
+ ],
+ "desc": "منطق وكمي واستدلال لفظي لاختبارات التوظيف.",
+ "short": "القدرات"
+}

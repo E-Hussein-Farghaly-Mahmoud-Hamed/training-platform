@@ -1,0 +1,854 @@
+{
+ "id": "data",
+ "title": "أساسيات البيانات",
+ "titleEn": "Data Basics",
+ "icon": "chart",
+ "models": [
+  {
+   "id": "data-1",
+   "title": "النموذج الأول",
+   "questions": [
+    {
+     "q": "ما وظيفة الدالة VLOOKUP في Excel؟",
+     "options": [
+      "البحث عن قيمة في العمود الأول من نطاق وإرجاع قيمة من عمود آخر في الصف نفسه",
+      "جمع القيم الرقمية في نطاق محدد",
+      "حذف الصفوف المكررة من الجدول",
+      "ترتيب البيانات تصاعدياً حسب عمود واحد"
+     ],
+     "answer": 0,
+     "explain": "تبحث VLOOKUP عن القيمة في العمود الأول من النطاق المحدد ثم ترجع القيمة المقابلة لها من عمود تحدده برقمه داخل النطاق. ولهذا لا تستطيع البحث إلى اليسار، بخلاف XLOOKUP.",
+     "source": "Microsoft Learn – VLOOKUP function"
+    },
+    {
+     "q": "أي من المراجع التالية مرجع مطلق (Absolute Reference) يبقى ثابتاً عند نسخ الصيغة؟",
+     "options": [
+      "A1",
+      "$A$1",
+      "A$1",
+      "$A1"
+     ],
+     "answer": 1,
+     "explain": "علامة الدولار قبل حرف العمود وقبل رقم الصف تثبّت الاثنين معاً فلا يتغير المرجع عند النسخ. أما A$1 فيثبت الصف فقط، و$A1 يثبت العمود فقط.",
+     "source": "Microsoft Learn – Switch between relative, absolute, and mixed references"
+    },
+    {
+     "q": "ما الذي تحسبه الدالة COUNTIF؟",
+     "options": [
+      "عدد الخلايا غير الفارغة في النطاق كله",
+      "مجموع القيم التي تحقق شرطاً واحداً",
+      "عدد الخلايا التي تحقق شرطاً واحداً محدداً",
+      "عدد الخلايا التي تحقق عدة شروط في وقت واحد"
+     ],
+     "answer": 2,
+     "explain": "COUNTIF(range, criteria) تعدّ الخلايا التي تطابق شرطاً واحداً. ولتعدد الشروط تُستخدم COUNTIFS، ولجمع القيم وفق شرط تُستخدم SUMIF.",
+     "source": "Microsoft Learn – COUNTIF function"
+    },
+    {
+     "q": "أي دالة تجمع نصوصاً من عدة خلايا مع فاصل تحدده وتستطيع تجاهل الخلايا الفارغة؟",
+     "options": [
+      "TRIM",
+      "LEFT",
+      "MID",
+      "TEXTJOIN"
+     ],
+     "answer": 3,
+     "explain": "TEXTJOIN(delimiter, ignore_empty, text1, …) تجمع النصوص مع فاصل وتتجاهل الفراغات إن أردت. أما LEFT وMID فتقتطعان أجزاء من النص، وTRIM تحذف المسافات الزائدة.",
+     "source": "Microsoft Learn – TEXTJOIN function"
+    },
+    {
+     "q": "ما الذي تفعله دالة TRIM بالنص؟",
+     "options": [
+      "تحذف المسافات الزائدة وتترك مسافة واحدة بين الكلمات",
+      "تحذف أول حرفين من النص",
+      "تحوّل النص إلى أحرف كبيرة",
+      "تحذف كل المسافات من النص"
+     ],
+     "answer": 0,
+     "explain": "TRIM تحذف المسافات من بداية النص ونهايته، وتقلل المسافات المتعددة بين الكلمات إلى مسافة واحدة. لذلك تُستخدم كثيراً قبل تنظيف بيانات مستوردة من أنظمة أخرى.",
+     "source": "Microsoft Learn – TRIM function"
+    },
+    {
+     "q": "عند استخدام أمر Remove Duplicates في Excel، ماذا يحدث للصفوف المتطابقة؟",
+     "options": [
+      "تُلوَّن الصفوف المتطابقة دون حذف أي منها",
+      "يبقى أول صف من كل مجموعة ويُحذف الباقي",
+      "يُحذف الصف الأول من كل مجموعة ويبقى الأخير",
+      "تُدمج قيم الصفوف المتطابقة في صف واحد"
+     ],
+     "answer": 1,
+     "explain": "الأمر يحتفظ بأول ظهور للصف ويحذف الصفوف المكررة التي تليه. لا يدمج القيم ولا يلوّنها، والحذف يصبح نهائياً بعد الحفظ، لذلك يُفضّل العمل على نسخة من البيانات.",
+     "source": "Microsoft Learn – Remove duplicate values"
+    },
+    {
+     "q": "في Power Query، متى تستخدم Unpivot Columns؟",
+     "options": [
+      "لدمج عدة ملفات في جدول واحد",
+      "لتغيير نوع بيانات الأعمدة إلى نصوص",
+      "لتحويل جدول عريض فيه عمود لكل شهر إلى جدول طويل بعمود للفترة وعمود للقيمة",
+      "لحذف الأعمدة الفارغة من الجدول"
+     ],
+     "answer": 2,
+     "explain": "Unpivot يحوّل الأعمدة إلى صفوف، وهو الخطوة النموذجية لتحويل جدول بعرض الفترات إلى شكل منظم يصلح للجداول المحورية والتحليل الزمني.",
+     "source": "Microsoft Learn – Unpivot columns in Power Query"
+    },
+    {
+     "q": "ما الغرض الأساسي من Data Validation في Excel؟",
+     "options": [
+      "حماية الورقة بكلمة مرور",
+      "تسريع حساب الصيغ في الورقة",
+      "ضغط حجم الملف",
+      "تقييد ما يمكن إدخاله في خلية، مثل قائمة اختيار"
+     ],
+     "answer": 3,
+     "explain": "Data Validation تحدد نوع القيم المسموح بها في الخلية، مثل قائمة منسدلة أو نطاق أرقام أو طول نص محدد، فتقل أخطاء الإدخال في مرحلة جمع البيانات.",
+     "source": "Microsoft Learn – Apply data validation to cells"
+    },
+    {
+     "q": "لماذا يُنصح بتجنب الخلايا المدمجة في جدول بيانات مخصص للتحليل؟",
+     "options": [
+      "لأنها تمنع الترتيب والتصفية وتُربك الجداول المحورية",
+      "لأنها تلغي عمل الصيغ في الورقة كلها",
+      "لأنها تزيد حجم الملف بشكل كبير",
+      "لأنها تمنع استخدام الألوان في الورقة"
+     ],
+     "answer": 0,
+     "explain": "الخلايا المدمجة تكسر بنية الأعمدة، فتخطئ التصفية والترتيب والجداول المحورية في قراءة الصفوف. الأفضل وضع العنوان في خلية واحدة فوق الجدول مع تكرار القيمة عند الحاجة.",
+     "source": "Microsoft Support – Guidelines for organizing and formatting data on a worksheet"
+    },
+    {
+     "q": "أضفت صفوفاً جديدة إلى بيانات المصدر بعد إنشاء PivotTable. ما الخطوة الصحيحة لإظهارها في الجدول المحوري؟",
+     "options": [
+      "إغلاق الملف وإعادة فتحه",
+      "تحديث الجدول المحوري (Refresh)",
+      "تحويل الجدول المحوري إلى نطاق",
+      "إعادة تسمية ورقة البيانات"
+     ],
+     "answer": 1,
+     "explain": "الجدول المحوري لا يقرأ البيانات الجديدة تلقائياً عند كل تغيير، بل يحتاج إلى Refresh. وإذا كان المصدر جدولاً معرّفاً كـ Table فإن النطاق يمتد تلقائياً لكن التحديث يبقى مطلوباً.",
+     "source": "Microsoft Learn – Create a PivotTable to analyze worksheet data"
+    },
+    {
+     "q": "في SQL، أي جملة تُستخدم لتصفية الصفوف قبل التجميع؟",
+     "options": [
+      "GROUP BY",
+      "ORDER BY",
+      "WHERE",
+      "HAVING"
+     ],
+     "answer": 2,
+     "explain": "WHERE تُصفّي الصفوف قبل GROUP BY، أما HAVING فتُصفّي المجموعات بعد التجميع. وORDER BY ترتب النتيجة النهائية بعد كل ذلك.",
+     "source": "PostgreSQL Documentation – SELECT"
+    },
+    {
+     "q": "ما الفرق بين COUNT(*) وCOUNT(column) في SQL؟",
+     "options": [
+      "لا فرق بينهما في النتيجة",
+      "COUNT(*) تحسب الصفوف التي لا تحتوي NULL فقط",
+      "COUNT(column) تحسب القيم الفريدة فقط",
+      "COUNT(column) لا تحسب الصفوف التي قيمتها NULL في ذلك العمود"
+     ],
+     "answer": 3,
+     "explain": "COUNT(*) تعدّ كل الصفوف، وCOUNT(column) تعدّ الصفوف التي تحتوي قيمة غير NULL في العمود. ولحساب القيم الفريدة تُستخدم COUNT(DISTINCT column).",
+     "source": "PostgreSQL Documentation – Aggregate Functions"
+    },
+    {
+     "q": "كيف تتحقق في SQL من أن قيمة عمود فارغة (NULL)؟",
+     "options": [
+      "WHERE column IS NULL",
+      "WHERE column = ''",
+      "WHERE column = NULL",
+      "WHERE column == NULL"
+     ],
+     "answer": 0,
+     "explain": "مقارنة أي قيمة بـNULL بعلامة = لا ترجع صحيحاً ولا خطأ بل نتيجة غير معروفة، لذلك تُستخدم IS NULL وIS NOT NULL. والمقارنة بنص فارغ تختبر شيئاً مختلفاً عن NULL.",
+     "source": "PostgreSQL Documentation – Comparison Functions and Operators"
+    },
+    {
+     "q": "ما الذي يُرجعه LEFT JOIN بين جدولين؟",
+     "options": [
+      "حاصل ضرب كل صفوف الجدولين",
+      "كل صفوف الجدول الأيسر مع القيم المتطابقة من الأيمن أو NULL عند غيابها",
+      "كل صفوف الجدول الأيمن فقط",
+      "الصفوف المتطابقة فقط في الجدولين"
+     ],
+     "answer": 1,
+     "explain": "LEFT JOIN يحتفظ بكل صفوف الجدول الأيسر، وحين لا يوجد تطابق في الجدول الأيمن تظهر أعمدة الأيمن بقيمة NULL. وهذا مفيد لاكتشاف الصفوف التي ليس لها مقابل.",
+     "source": "PostgreSQL Documentation – Joins Between Tables"
+    },
+    {
+     "q": "ما المخطط النجمي (Star Schema) في نموذج بيانات Power BI؟",
+     "options": [
+      "جداول مسطحة تُدمج كلها في استعلام واحد",
+      "جدول واحد يحتوي كل البيانات دون علاقات",
+      "جدول حقائق (Fact) مركزي مرتبط بجداول أبعاد (Dimensions)",
+      "عدة جداول حقائق مرتبطة ببعضها دون أبعاد"
+     ],
+     "answer": 2,
+     "explain": "في المخطط النجمي يوضع جدول الحقائق (الأرقام والأحداث) في المركز وتُربط به جداول الأبعاد (المنتج، العميل، التاريخ) بعلاقات واحد إلى متعدد، وهو الشكل الموصى به في Power BI.",
+     "source": "Microsoft Learn – Understand star schema and the importance for Power BI"
+    }
+   ]
+  },
+  {
+   "id": "data-2",
+   "title": "النموذج الثاني",
+   "questions": [
+    {
+     "q": "ما وضع المطابقة الافتراضي في الدالة XLOOKUP؟",
+     "options": [
+      "المطابقة التامة (Exact match)",
+      "المطابقة من اليمين إلى اليسار فقط",
+      "مطابقة أول قيمة أكبر من المطلوب",
+      "المطابقة التقريبية (Approximate)"
+     ],
+     "answer": 0,
+     "explain": "الوضع الافتراضي في XLOOKUP هو المطابقة التامة، بخلاف VLOOKUP الذي افتراضه المطابقة التقريبية. ويمكن تغييره عبر الوسيط match_mode.",
+     "source": "Microsoft Learn – XLOOKUP function"
+    },
+    {
+     "q": "أي دالة تجمع القيم وفق عدة شروط في وقت واحد؟",
+     "options": [
+      "SUBTOTAL",
+      "SUMIFS",
+      "COUNTIF",
+      "SUM"
+     ],
+     "answer": 1,
+     "explain": "SUMIFS(sum_range, criteria_range1, criteria1, …) تجمع وفق أكثر من شرط. أما SUMIF فتتعامل مع شرط واحد، وSUM تجمع كل القيم بلا شروط.",
+     "source": "Microsoft Learn – SUMIFS function"
+    },
+    {
+     "q": "عند نسخ الصيغة، أي مرجع يثبت العمود ويترك الصف متغيراً؟",
+     "options": [
+      "A$1",
+      "$A$1",
+      "$A1",
+      "A1"
+     ],
+     "answer": 2,
+     "explain": "$A1 يثبت العمود A فقط، فيتغير رقم الصف عند السحب لأسفل. أما A$1 فيثبت الصف ويترك العمود متغيراً عند السحب جانبياً.",
+     "source": "Microsoft Learn – Switch between relative, absolute, and mixed references"
+    },
+    {
+     "q": "ما وظيفة الدالة IFERROR؟",
+     "options": [
+      "منع إدخال قيم خاطئة في الخلية",
+      "تصحيح الخطأ تلقائياً في الصيغة",
+      "إخفاء الصفوف التي بها أخطاء",
+      "إرجاع قيمة بديلة تحددها عندما تنتج الصيغة خطأ"
+     ],
+     "answer": 3,
+     "explain": "IFERROR(value, value_if_error) تُرجع نتيجة الصيغة إن لم يكن بها خطأ، وقيمة بديلة إن ظهر خطأ مثل #N/A أو #DIV/0!. هي تعرض بديلاً ولا تصلح سبب الخطأ.",
+     "source": "Microsoft Learn – IFERROR function"
+    },
+    {
+     "q": "لماذا تُستخدم الدالة TEXT مع التواريخ والأرقام؟",
+     "options": [
+      "لتحويل الرقم أو التاريخ إلى نص بتنسيق تحدده",
+      "لتحويل النص إلى رقم",
+      "لجمع الأرقام المخزنة كنص",
+      "لحذف التنسيق من الخلية"
+     ],
+     "answer": 0,
+     "explain": "TEXT(value, format_text) تحوّل القيمة إلى نص بالتنسيق المطلوب، مثل دمج تاريخ داخل جملة. النتيجة نص، فلا يمكن جمعه كرقم بعد ذلك.",
+     "source": "Microsoft Learn – TEXT function"
+    },
+    {
+     "q": "ما الذي يفعله التنسيق الشرطي (Conditional Formatting)؟",
+     "options": [
+      "ينسخ القيم إلى ورقة أخرى",
+      "يغيّر شكل الخلية حسب قاعدة تحددها دون تغيير قيمتها",
+      "يحذف القيم التي لا تحقق الشرط",
+      "يجمع القيم التي تحقق الشرط"
+     ],
+     "answer": 1,
+     "explain": "التنسيق الشرطي يغيّر اللون أو الأيقونة أو شريط البيانات حسب قاعدة، والقيمة نفسها تبقى كما هي. وللجمع تُستخدم دوال مثل SUMIF.",
+     "source": "Microsoft Learn – Use conditional formatting to highlight information"
+    },
+    {
+     "q": "قبل ترتيب (Sort) جدول بيانات، ما الإجراء الصحيح؟",
+     "options": [
+      "تحويل الأرقام إلى نصوص",
+      "تحديد عمود واحد فقط وترتيبه مع تجاهل بقية الأعمدة",
+      "تحديد كل الجدول أو الترتيب من داخل جدول معرّف كـ Table",
+      "حذف صف العناوين أولاً"
+     ],
+     "answer": 2,
+     "explain": "إذا رتّبت عموداً منفصلاً عن بقية الصفوف فستفقد ارتباط البيانات ببعضها. تحديد الجدول كله، أو الترتيب من داخل جدول Table، يحفظ الصفوف متصلة.",
+     "source": "Microsoft Learn – Sort data in a range or table"
+    },
+    {
+     "q": "لماذا يجب توحيد صيغة التواريخ قبل التحليل؟",
+     "options": [
+      "لأنها تزيد حجم الملف",
+      "لأن الجداول المحورية تحذف التواريخ النصية",
+      "لأن Excel لا يسمح بأكثر من صيغة تاريخ واحدة",
+      "لأن التاريخ المخزن كنص لا يُعالج كتاريخ في الترتيب والحسابات الزمنية"
+     ],
+     "answer": 3,
+     "explain": "التاريخ المخزن كنص يُرتَّب أبجدياً ويُستبعد من دوال التواريخ والرسوم الزمنية. توحيد الصيغة وتحويل نوع العمود إلى Date شرط لتحليل صحيح.",
+     "source": "Microsoft Support – Convert dates stored as text to dates"
+    },
+    {
+     "q": "ما طريقة لاكتشاف الصفوف المكررة دون حذفها؟",
+     "options": [
+      "استخدام COUNTIF على المفتاح والبحث عن نتيجة أكبر من 1",
+      "استخدام SUM على العمود",
+      "استخدام Freeze Panes",
+      "استخدام Text to Columns"
+     ],
+     "answer": 0,
+     "explain": "COUNTIF(range, key) أكبر من 1 تعني أن المفتاح ظهر أكثر من مرة. ويمكن الوصول إلى النتيجة نفسها بقاعدة تنسيق شرطي لتكرار القيم.",
+     "source": "Microsoft Learn – COUNTIF function"
+    },
+    {
+     "q": "ما الترتيب المنطقي لتنفيذ أجزاء استعلام SQL؟",
+     "options": [
+      "GROUP BY ثم FROM ثم SELECT ثم HAVING",
+      "FROM ثم WHERE ثم GROUP BY ثم HAVING ثم SELECT ثم ORDER BY",
+      "SELECT ثم FROM ثم WHERE ثم GROUP BY",
+      "WHERE ثم SELECT ثم FROM ثم ORDER BY"
+     ],
+     "answer": 1,
+     "explain": "الترتيب المنطقي: FROM ثم WHERE ثم GROUP BY ثم HAVING ثم SELECT ثم ORDER BY. لذلك يمكن استخدام الأسماء البديلة (Alias) في ORDER BY ولا يمكن استخدامها في WHERE.",
+     "source": "Microsoft Learn – SELECT (Transact-SQL): Logical Processing Order of the SELECT statement"
+    },
+    {
+     "q": "أي جملة تُستخدم لتصفية المجموعات بعد التجميع؟",
+     "options": [
+      "ORDER BY",
+      "LIMIT",
+      "HAVING",
+      "WHERE"
+     ],
+     "answer": 2,
+     "explain": "HAVING تعمل على نتيجة GROUP BY، مثل إظهار الأقسام التي عدد موظفيها أكبر من خمسة. أما WHERE فتعمل على الصفوف قبل التجميع.",
+     "source": "Microsoft Learn – HAVING (Transact-SQL)"
+    },
+    {
+     "q": "ما الفرق بين UNION وUNION ALL؟",
+     "options": [
+      "لا فرق بينهما في النتيجة",
+      "UNION تعمل على الأعمدة وUNION ALL على الصفوف",
+      "UNION ALL تحذف التكرار وUNION تحتفظ به",
+      "UNION تحذف الصفوف المكررة بين النتيجتين، وUNION ALL تحتفظ بها"
+     ],
+     "answer": 3,
+     "explain": "UNION تدمج النتيجتين ثم تحذف الصفوف المتطابقة، وهي خطوة إضافية تحتاج فرزاً. أما UNION ALL فتدمج كل الصفوف كما هي وتكون أسرع.",
+     "source": "Microsoft Learn – UNION (Transact-SQL)"
+    },
+    {
+     "q": "ما خصائص المفتاح الأساسي (Primary Key) في جدول قاعدة بيانات؟",
+     "options": [
+      "فريد في كل صف وغير مسموح بأن يكون NULL",
+      "يقبل NULL لكنه يمنع التكرار",
+      "يسمح بالقيم المكررة وبالقيم الفارغة",
+      "يُستخدم لترتيب الصفوف افتراضياً"
+     ],
+     "answer": 0,
+     "explain": "المفتاح الأساسي يميز كل صف: قيمه فريدة ولا تكون NULL، ويُنشئ فهرساً فريداً على العمود. أما المفتاح الخارجي (Foreign Key) فهو الذي يربط الجداول ببعضها.",
+     "source": "Microsoft Learn – Primary and Foreign Key Constraints"
+    },
+    {
+     "q": "كيف تتعامل الدالة AVG مع القيم NULL في العمود؟",
+     "options": [
+      "تُرجع NULL للنتيجة كلها",
+      "تتجاهلها فلا تدخل في البسط ولا في المقام",
+      "تحسبها صفراً داخل المتوسط",
+      "تُرجع خطأ"
+     ],
+     "answer": 1,
+     "explain": "الدوال التجميعية مثل AVG وSUM تتجاهل NULL. لذلك قد يختلف المتوسط عن حسابك اليدوي إذا كنت تعامل القيمة المفقودة كصفر.",
+     "source": "PostgreSQL Documentation – Aggregate Functions"
+    },
+    {
+     "q": "ما الفرق الأساسي بين Measure وCalculated Column في Power BI؟",
+     "options": [
+      "Measure تُخزَّن في الجدول كقيم ثابتة",
+      "العمود المحسوب أسرع دائماً في كل الحالات",
+      "Measure تُحسب عند الاستعلام وتتبع سياق التصفية، والعمود المحسوب يُحسب وقت التحديث لكل صف",
+      "لا فرق بينهما في طريقة التخزين"
+     ],
+     "answer": 2,
+     "explain": "العمود المحسوب يضيف قيماً إلى الجدول وقت التحديث ويستهلك ذاكرة، أما Measure فصيغة تُقيَّم عند الحاجة وتتغير نتيجتها حسب الفلاتر، وهي المفضلة في التجميعات.",
+     "source": "Microsoft Learn – DAX overview"
+    }
+   ]
+  },
+  {
+   "id": "data-3",
+   "title": "النموذج الثالث",
+   "questions": [
+    {
+     "q": "ما الحد الأقصى لعدد الصفوف في ورقة عمل Excel؟",
+     "options": [
+      "1,048,576 صفاً",
+      "100,000 صف",
+      "65,536 صفاً",
+      "16,384 صفاً"
+     ],
+     "answer": 0,
+     "explain": "الحد هو 1,048,576 صفاً في 16,384 عموداً. والحد القديم 65,536 صفاً كان في Excel 2003 وما قبله.",
+     "source": "Microsoft Support – Excel specifications and limits"
+    },
+    {
+     "q": "ما وظيفة تثبيت الأجزاء (Freeze Panes)؟",
+     "options": [
+      "حذف الصفوف المخفية",
+      "إبقاء صفوف أو أعمدة ظاهرة عند التمرير في الجدول",
+      "منع تعديل الخلايا",
+      "قفل الملف بكلمة مرور"
+     ],
+     "answer": 1,
+     "explain": "تثبيت الأجزاء يُبقي العناوين ظاهرة أثناء التمرير فتسهل قراءة الجداول الطويلة. أما قفل الملف أو منع التعديل فخاصية حماية منفصلة.",
+     "source": "Microsoft Learn – Freeze panes to lock rows and columns"
+    },
+    {
+     "q": "ما الذي تفعله ميزة Flash Fill؟",
+     "options": [
+      "تجمع عدة ملفات في ملف واحد",
+      "تحذف القيم المكررة",
+      "تملأ الأعمدة تلقائياً بنمط تستنتجه من الأمثلة التي تكتبها",
+      "تصلح الصيغ التي بها أخطاء"
+     ],
+     "answer": 2,
+     "explain": "Flash Fill تتعلم النمط من مثال تكتبه في العمود المجاور، مثل فصل الاسم الأول عن اسم العائلة، ثم تكمل بقية الصفوف. وهي تعمل أساساً مع البيانات النصية.",
+     "source": "Microsoft Learn – Flash Fill"
+    },
+    {
+     "q": "عند سحب حقل رقمي إلى منطقة القيم في PivotTable، ما التجميع الافتراضي؟",
+     "options": [
+      "الحد الأقصى (Max)",
+      "المتوسط (Average)",
+      "العدد (Count)",
+      "المجموع (Sum)"
+     ],
+     "answer": 3,
+     "explain": "الافتراضي للحقول الرقمية هو Sum، أما الحقول النصية فتُجمع بـCount. ويمكن تغيير التجميع من Value Field Settings.",
+     "source": "Microsoft Learn – Create a PivotTable to analyze worksheet data"
+    },
+    {
+     "q": "ما استخدام أداة Text to Columns؟",
+     "options": [
+      "تقسيم محتوى عمود واحد إلى عدة أعمدة وفق فاصل أو عرض ثابت",
+      "تحويل الأعمدة إلى صفوف",
+      "دمج عدة أعمدة في عمود واحد",
+      "حذف الأعمدة الفارغة"
+     ],
+     "answer": 0,
+     "explain": "Text to Columns تفصل نصاً واحداً إلى أعمدة، مثل تقسيم المدينة والدولة عند الفاصلة. ولدمج الأعمدة تُستخدم دوال النص أو TEXTJOIN.",
+     "source": "Microsoft Learn – Split text into different columns with the Convert Text to Columns Wizard"
+    },
+    {
+     "q": "لماذا يُحتفظ بنسخة من البيانات الخام قبل التنظيف؟",
+     "options": [
+      "لأن Excel يرفض العمل دون نسختين",
+      "لأن التنظيف قد يحذف أو يغيّر قيماً لا يمكن استرجاعها، والنسخة تسمح بالمراجعة وإعادة التنفيذ",
+      "لأن النسخة تسرّع الحساب",
+      "لأن النسخة مطلوبة لفتح الملف"
+     ],
+     "answer": 1,
+     "explain": "الاحتفاظ بالملف الأصلي يجعل خطوات التنظيف قابلة للمراجعة والتصحيح، ويحمي من فقدان بيانات بسبب حذف أو استبدال خاطئ. ومنه تُبنى كل الخطوات مرة أخرى عند الحاجة.",
+     "source": "Microsoft Learn – Power Query documentation"
+    },
+    {
+     "q": "ما الخطوة الأولى السليمة عند وجود قيم مفقودة في بياناتك؟",
+     "options": [
+      "تجاهل العمود بالكامل",
+      "حذف كل الصفوف التي بها قيم مفقودة فوراً",
+      "فهم سبب فقدان القيم وحجمها قبل اختيار طريقة المعالجة",
+      "تعويض كل القيم المفقودة بالصفر"
+     ],
+     "answer": 2,
+     "explain": "سبب الفقدان يحدد العلاج: قيمة لم تُسجل، أو خطأ إدخال، أو سؤال لم يُطرح أصلاً. وبعد الفهم يُختار الحذف أو التعويض بما يناسب التحليل.",
+     "source": "Microsoft Learn – Power Query documentation"
+    },
+    {
+     "q": "في جدول بيانات منظم، ماذا يعني مبدأ أن يحمل كل عمود متغيراً واحداً؟",
+     "options": [
+      "أن يحتوي الجدول على عمود واحد فقط",
+      "أن تكون كل القيم نصية",
+      "أن يُقسَّم الجدول إلى ملفات منفصلة",
+      "أن يحتوي العمود على نوع واحد من القيم مثل التاريخ أو المبلغ، لا خليطاً منها"
+     ],
+     "answer": 3,
+     "explain": "العمود يحمل متغيراً واحداً بنوع واحد، والصف يمثل مشاهدة واحدة. خلط أنواع أو قيم متعددة في عمود واحد يعطّل التجميع والتحليل.",
+     "source": "Wickham, Tidy Data – Journal of Statistical Software (2014)"
+    },
+    {
+     "q": "أي استعلام يعرض عدد الموظفين في كل قسم؟",
+     "options": [
+      "SELECT department, COUNT(*) FROM employees GROUP BY department;",
+      "SELECT COUNT(department) FROM employees GROUP BY name;",
+      "SELECT department, COUNT(*) FROM employees;",
+      "SELECT * FROM employees GROUP BY department;"
+     ],
+     "answer": 0,
+     "explain": "GROUP BY department يجمع الصفوف حسب القسم، وCOUNT(*) يعدّ صفوف كل مجموعة. وبدون GROUP BY يعطي COUNT رقماً واحداً للجدول كله.",
+     "source": "PostgreSQL Documentation – Aggregate Functions"
+    },
+    {
+     "q": "ماذا يطابق النمط A% في جملة LIKE؟",
+     "options": [
+      "أي نص ينتهي بحرف A",
+      "أي نص يبدأ بحرف A ثم أي عدد من الأحرف",
+      "أي نص يحتوي حرف A في أي موضع",
+      "النص A فقط"
+     ],
+     "answer": 1,
+     "explain": "علامة % تعني أي عدد من الأحرف بما فيها صفر، فالنمط A% يعني نصاً يبدأ بحرف A. أما علامة _ فتعني حرفاً واحداً فقط.",
+     "source": "PostgreSQL Documentation – Pattern Matching (LIKE)"
+    },
+    {
+     "q": "ما أثر إنشاء فهرس (Index) على عمود في جدول كبير؟",
+     "options": [
+      "يمنع تكرار القيم في العمود دائماً",
+      "يقلل حجم الجدول",
+      "يسرّع القراءة والبحث في العمود ويزيد تكلفة الإدخال والتحديث",
+      "يسرّع القراءة والإدخال معاً بلا تكلفة"
+     ],
+     "answer": 2,
+     "explain": "الفهرس بنية إضافية تُسرّع البحث والربط، لكنه يُحدَّث مع كل إدخال أو تعديل ويستهلك مساحة. لذلك يُنشأ على الأعمدة التي تُستخدم في الشروط والربط.",
+     "source": "PostgreSQL Documentation – Indexes"
+    },
+    {
+     "q": "ما الفرق بين DELETE وTRUNCATE في SQL؟",
+     "options": [
+      "DELETE تحذف الجدول نفسه",
+      "لا فرق بينهما",
+      "TRUNCATE تحذف صفوفاً وفق شرط",
+      "DELETE تحذف صفوفاً وفق شرط، وTRUNCATE تُفرّغ كل صفوف الجدول بسرعة"
+     ],
+     "answer": 3,
+     "explain": "DELETE يمكن أن تحمل شرط WHERE وتُسجَّل صفاً صفاً، وTRUNCATE تُفرّغ الجدول كله بسرعة أكبر ولا تقبل شرطاً. الاثنان يحتاجان حذراً ونسخة احتياطية.",
+     "source": "PostgreSQL Documentation – TRUNCATE"
+    },
+    {
+     "q": "ما وظيفة Slicer في تقرير Power BI؟",
+     "options": [
+      "تصفية الرسوم في الصفحة حسب القيم التي يختارها المستخدم",
+      "تغيير نوع الرسم البياني",
+      "تصدير التقرير إلى PDF",
+      "إنشاء مقياس جديد"
+     ],
+     "answer": 0,
+     "explain": "Slicer أداة تصفية مرئية على الصفحة، يختار منها المستخدم قيمة مثل السنة أو المنطقة أو المنتج فتتأثر الرسوم المرتبطة بها. أما تغيير نوع الرسم وحساب المقاييس فخطوات أخرى.",
+     "source": "Microsoft Learn – Slicers in Power BI"
+    },
+    {
+     "q": "ما الفرق بين وضع Import وDirectQuery في Power BI؟",
+     "options": [
+      "DirectQuery يخزّن البيانات في الذاكرة دائماً",
+      "Import يخزّن نسخة من البيانات ويحدّثها دورياً، وDirectQuery يرسل الاستعلامات إلى المصدر مباشرة",
+      "Import يعمل مع قواعد البيانات فقط",
+      "لا فرق بينهما في الأداء"
+     ],
+     "answer": 1,
+     "explain": "Import أسرع في التصفح لأنه يقرأ من الذاكرة، لكنه يحتاج تحديثاً دورياً. أما DirectQuery فيقرأ من المصدر في كل مرة فيعطي بيانات لحظية لكنه أبطأ ويعتمد على أداء المصدر.",
+     "source": "Microsoft Learn – DirectQuery in Power BI"
+    },
+    {
+     "q": "في نموذج بيانات Power BI، ما اتجاه العلاقة المعتاد بين جدول الأبعاد وجدول الحقائق؟",
+     "options": [
+      "بلا علاقات",
+      "واحد إلى واحد فقط",
+      "واحد إلى متعدد (One to Many) من البعد إلى الحقائق",
+      "متعدد إلى متعدد بين كل الجداول"
+     ],
+     "answer": 2,
+     "explain": "كل صف في جدول الأبعاد مثل المنتج يقابله صفوف كثيرة في جدول الحقائق مثل المبيعات، فالعلاقة واحد إلى متعدد، وتُصفّي الأبعادُ الحقائقَ في التقارير.",
+     "source": "Microsoft Learn – Understand star schema and the importance for Power BI"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "title": "Excel لتحليل البيانات",
+   "questions": [
+    {
+     "q": "ما وظيفة PivotTable؟",
+     "options": [
+      "حساب وتلخيص وتحليل البيانات لإظهار مقارنات وأنماط واتجاهات",
+      "حفظ نسخة احتياطية من الورقة",
+      "تحويل الملف إلى PDF",
+      "تشفير أعمدة الجدول"
+     ],
+     "answer": 0,
+     "explain": "توثيق Microsoft: PivotTable أداة قوية لحساب وتلخيص وتحليل البيانات تتيح رؤية المقارنات والأنماط والاتجاهات.",
+     "source": "Create a PivotTable",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data"
+    },
+    {
+     "q": "قبل إنشاء PivotTable، كيف يجب أن تكون البيانات؟",
+     "options": [
+      "منظمة فى أعمدة بعنوان واحد للعمود (single header row)",
+      "مدمجة فى خلية واحدة كبيرة",
+      "بلا عناوين أعمدة",
+      "موزعة على عدة ملفات"
+     ],
+     "answer": 0,
+     "explain": "التوثيق يشترط أن تكون البيانات منظمة فى أعمدة بعنوان واحد لكل عمود قبل إنشاء PivotTable.",
+     "source": "Create a PivotTable — Data format",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data"
+    },
+    {
+     "q": "من أين يُنشأ PivotTable فى Excel؟",
+     "options": [
+      "بتحديد الخلايا ثم Insert ثم PivotTable",
+      "من Review ثم Track Changes",
+      "من Data ثم Remove Duplicates",
+      "من Formulas ثم Name Manager"
+     ],
+     "answer": 0,
+     "explain": "خطوات التوثيق تبدأ بتحديد الخلايا التى ستُبنى منها الجدول ثم إدراج PivotTable من تبويب Insert.",
+     "source": "Create a PivotTable — steps",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data"
+    },
+    {
+     "q": "ما وظيفة SUMIFS؟",
+     "options": [
+      "جمع القيم التى تحقق عدة شروط فى الوقت نفسه",
+      "عدّ الخلايا الفارغة",
+      "ترتيب الجدول تنازليًا",
+      "حذف الصفوف المكررة"
+     ],
+     "answer": 0,
+     "explain": "التوثيق: SUMIFS يجمع كل الوسائط التى تحقق عدة معايير، مثل جمع مبيعات بائع معين فى منطقة معينة.",
+     "source": "SUMIFS function",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/functions/sumifs-function"
+    },
+    {
+     "q": "ما الترتيب الصحيح لوسائط SUMIFS؟",
+     "options": [
+      "SUMIFS(sum_range, criteria_range1, criteria1, ...)",
+      "SUMIFS(criteria1, criteria_range1, sum_range)",
+      "SUMIFS(sum_range, criteria1, criteria_range1)",
+      "SUMIFS(criteria_range1, sum_range, criteria1)"
+     ],
+     "answer": 0,
+     "explain": "التوثيق: SUMIFS(sum_range, criteria_range1, criteria1, [criteria_range2, criteria2], …).",
+     "source": "SUMIFS function — syntax",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/functions/sumifs-function"
+    },
+    {
+     "q": "فى SUMIFS، ماذا يعنى المعيار \"=A*\"؟",
+     "options": [
+      "القيم النصية التى تبدأ بحرف A",
+      "القيم التى تساوى A فقط",
+      "القيم التى لا تحتوى A",
+      "القيم الرقمية الأكبر من A"
+     ],
+     "answer": 0,
+     "explain": "النجمة * محرف بديل يمثل أى سلسلة، فـ\"=A*\" تطابق ما يبدأ بحرف A، ومثال التوثيق: =SUMIFS(A2:A9,B2:B9,\"=A*\",C2:C9,\"Tom\").",
+     "source": "SUMIFS function — examples",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/functions/sumifs-function"
+    },
+    {
+     "q": "فى SUMIFS، ماذا يعنى المعيار \"<>Bananas\"؟",
+     "options": [
+      "كل القيم ما عدا Bananas",
+      "القيم التى تساوى Bananas",
+      "القيم الفارغة فقط",
+      "القيم التى تحتوى Bananas"
+     ],
+     "answer": 0,
+     "explain": "الرمز <> يعنى «لا يساوى»، فالمعيار يستثنى Bananas ويجمع الباقى.",
+     "source": "SUMIFS function — examples",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/functions/sumifs-function"
+    },
+    {
+     "q": "لماذا تُنظَّف البيانات قبل بنائها فى PivotTable؟",
+     "options": [
+      "لأن المسافات الزائدة والتكرار واختلاف الصيغ تُفسد التجميع والتحليل",
+      "لأن PivotTable يرفض الملفات الكبيرة",
+      "لأن التنظيف يقلل حجم الملف فقط",
+      "لأن Excel لا يقبل النصوص"
+     ],
+     "answer": 0,
+     "explain": "المسافات الزائدة والحروف غير المرئية والتكرار تجعل القيم المتطابقة تبدو مختلفة، فتُنظَّف بـTRIM وإزالة التكرار قبل التحليل.",
+     "source": "Top ten ways to clean your data",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/top-ten-ways-to-clean-your-data"
+    },
+    {
+     "q": "ما الخطر فى Remove Duplicates قبل التحليل؟",
+     "options": [
+      "أن الحذف نهائى، فيجب أخذ نسخة احتياطية أولًا",
+      "أنه يحذف الصيغ فقط",
+      "أنه يغير ترتيب الأعمدة",
+      "أنه يوقف عمل PivotTable دائمًا"
+     ],
+     "answer": 0,
+     "explain": "التوثيق: البيانات المكررة تُحذف نهائيًا عند Remove Duplicates، ولذلك يُنصح بالنسخ الاحتياطى قبل التنفيذ.",
+     "source": "Find and remove duplicates",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates"
+    },
+    {
+     "q": "كيف تُبرز القيم المكررة قبل حذفها؟",
+     "options": [
+      "Conditional Formatting ثم Highlight Cells Rules ثم Duplicate Values",
+      "Data ثم Sort",
+      "Insert ثم Chart",
+      "Review ثم Protect Sheet"
+     ],
+     "answer": 0,
+     "explain": "التوثيق: يُستخدم Conditional Formatting لتظليل القيم المكررة ومراجعتها قبل قرار الحذف.",
+     "source": "Find and remove duplicates",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates"
+    }
+   ],
+   "desc": "PivotTable، الدالة SUMIFS وشروطها، وتهيئة البيانات قبل التحليل.",
+   "minutes": 12,
+   "pass": 70,
+   "src": {
+    "label": "Microsoft Support — Excel",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data"
+   }
+  },
+  {
+   "id": "d2",
+   "title": "Power BI وأساسيات التحليل",
+   "questions": [
+    {
+     "q": "ما تعريف Power BI كما يذكره Microsoft؟",
+     "options": [
+      "منصة تحليلات أعمال من Microsoft تساعد على تحويل البيانات إلى رؤى قابلة للتنفيذ",
+      "لغة برمجة لتحليل البيانات",
+      "قاعدة بيانات علائقية فقط",
+      "نظام تشغيل للأجهزة اللوحية"
+     ],
+     "answer": 0,
+     "explain": "التوثيق: Power BI منصة تحليلات أعمال من Microsoft تساعد على تحويل البيانات إلى رؤى قابلة للتنفيذ.",
+     "source": "What is Power BI?",
+     "sourceUrl": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview"
+    },
+    {
+     "q": "أى ثلاث قدرات أساسية تتيحها Power BI للمؤسسة؟",
+     "options": [
+      "الاتصال بالبيانات وتصوّرها ومشاركتها",
+      "تشفير الملفات وضغطها وأرشفتها",
+      "كتابة البريد وإدارة التقويم",
+      "تصميم المواقع وإدارة الخوادم"
+     ],
+     "answer": 0,
+     "explain": "التوثيق: Power BI تقدم أدوات وخدمات متكاملة للاتصال بالبيانات وتصوّرها ومشاركتها عبر المؤسسة.",
+     "source": "What is Power BI?",
+     "sourceUrl": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview"
+    },
+    {
+     "q": "من ينشئ التقارير وي publishesها فى Power BI؟",
+     "options": [
+      "منشئ التقرير باستخدام Power BI Desktop",
+      "المستخدم التجارى من الخدمة",
+      "المسؤول من إعدادات الإدارة",
+      "المطور من بوابة Azure"
+     ],
+     "answer": 0,
+     "explain": "التوثيق يوجه «منشئ التقرير» إلى البدء بـPower BI Desktop لبناء التقارير ونشرها.",
+     "source": "What is Power BI? — Find what you need",
+     "sourceUrl": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview"
+    },
+    {
+     "q": "من يستعرض التقارير ويستكشفها فى Power BI؟",
+     "options": [
+      "المستخدم التجارى من خدمة Power BI",
+      "منشئ التقرير من Desktop",
+      "المسؤول من سطر الأوامر",
+      "المطور من Visual Studio"
+     ],
+     "answer": 0,
+     "explain": "التوثيق يوجه «المستخدم التجارى» الذى يستعرض التقارير ويستكشفها إلى أساسيات خدمة Power BI.",
+     "source": "What is Power BI? — Find what you need",
+     "sourceUrl": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview"
+    },
+    {
+     "q": "أى الأدوار يبدأ من إعدادات الإدارة فى Power BI؟",
+     "options": [
+      "مسؤول النظام الذى يهيّئ Power BI للمؤسسة",
+      "منشئ التقرير",
+      "المستخدم التجارى",
+      "محلل البيانات المبتدئ"
+     ],
+     "answer": 0,
+     "explain": "التوثيق: المسؤول الذى يهيّئ Power BI للمؤسسة يبدأ من إعدادات الإدارة.",
+     "source": "What is Power BI? — Find what you need",
+     "sourceUrl": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview"
+    },
+    {
+     "q": "أى أدوات تحليل بيانات تذكرها وحدة Microsoft Learn لمفاهيم تحليل البيانات؟",
+     "options": [
+      "Power BI وAzure SQL Database وAzure Synapse Analytics",
+      "Word وPowerPoint وOutlook",
+      "Photoshop وIllustrator",
+      "Notepad وCalculator"
+     ],
+     "answer": 0,
+     "explain": "الوحدة تذكر Power BI وAzure SQL Database وAzure Synapse Analytics ضمن أدوات ومنصات التحليل.",
+     "source": "Understand concepts of data analytics",
+     "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/understand-concepts-of-data-analytics/"
+    },
+    {
+     "q": "ما هدف وحدة «Understand concepts of data analytics»؟",
+     "options": [
+      "وصف أنواع تحليل البيانات وفهم عملية التحليل",
+      "تعليم تصميم قواعد البيانات من الصفر",
+      "تعليم برمجة الويب",
+      "إدارة الشبكات"
+     ],
+     "answer": 0,
+     "explain": "أهداف الوحدة: وصف أنواع تحليل البيانات وفهم عملية التحليل وأدواته.",
+     "source": "Understand concepts of data analytics — objectives",
+     "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/understand-concepts-of-data-analytics/"
+    },
+    {
+     "q": "ما الفرق العملى بين PivotTable فى Excel وPower BI؟",
+     "options": [
+      "PivotTable يلخّص بيانات ورقة داخل Excel، وPower BI منصة لبناء تقارير ولوحات ومشاركتها عبر المؤسسة",
+      "PivotTable يحتاج إنترنت وPower BI لا يحتاج",
+      "PivotTable للملفات النصية فقط",
+      "لا فرق بينهما"
+     ],
+     "answer": 0,
+     "explain": "PivotTable أداة تلخيص داخل ورقة Excel، أما Power BI فمنصة تحليلات تتصل بالبيانات وتبنى تقارير وتشاركها عبر المؤسسة.",
+     "source": "Create a PivotTable + What is Power BI?",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data"
+    },
+    {
+     "q": "ما أول خطوة عملية قبل بناء تقرير على بيانات مستوردة؟",
+     "options": [
+      "تنظيف البيانات والتحقق من أعمدتها وعناوينها",
+      "إضافة ألوان للجدول",
+      "طباعة الورقة",
+      "حذف كل الصفوف الفارغة يدويًا بلا مراجعة"
+     ],
+     "answer": 0,
+     "explain": "البيانات المستوردة تحتاج تنظيفًا للصيغ والمسافات والتكرار، وتهيئة أعمدة بعنوان واحد، قبل بناء التحليل أو التقرير.",
+     "source": "Top ten ways to clean your data",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/top-ten-ways-to-clean-your-data"
+    },
+    {
+     "q": "لماذا تُستخدم المقارنة بين المجاميع قبل التنظيف وبعده؟",
+     "options": [
+      "للتأكد من عدم حذف بيانات صحيحة بالخطأ",
+      "لتحسين ألوان التقرير",
+      "لتسريع فتح الملف",
+      "لأن Excel يطلب ذلك"
+     ],
+     "answer": 0,
+     "explain": "مقارنة عدد الصفوف ومجاميع الأعمدة قبل التنظيف وبعده تكشف أى حذف غير مقصود، خصوصًا بعد Remove Duplicates الذى يحذف نهائيًا.",
+     "source": "Find and remove duplicates",
+     "sourceUrl": "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates"
+    }
+   ],
+   "desc": "ما هى Power BI، الفرق بين Desktop والخدمة، ومكان تحليل البيانات فى دورة العمل.",
+   "minutes": 12,
+   "pass": 70,
+   "src": {
+    "label": "Microsoft Learn — Power BI",
+    "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview"
+   }
+  }
+ ],
+ "desc": "PivotTable وSUMIFS وتنظيف البيانات، ومفاهيم تحليل البيانات وPower BI.",
+ "short": "البيانات"
+}

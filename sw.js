@@ -1,15 +1,10 @@
-/* عامل الخدمة — عمل بلا إنترنت مع تحديث تلقائى للصفحات */
-var CACHE = "train-v4";
-var FILES = [
-  "./", "index.html", "section.html", "exam.html", "result.html", "certificate.html", "search.html",
-  "style.v3.css", "app.v3.js", "sections.v3.js", "cns.v3.js", "office.v3.js",
-  "manifest.webmanifest",
-  "plex-arabic-400.woff2", "plex-arabic-600.woff2", "plex-arabic-700.woff2",
-  "plex-latin-400.woff2", "plex-latin-600.woff2", "plex-latin-700.woff2",
-  "icon-192.png", "icon-512.png"
-];
+/* عامل الخدمة v8 — عمل بلا إنترنت مع تحديث تلقائى للصفحات والبيانات */
+var CACHE = "train-v8";
+var FILES = ["index.html","sections.html","section.html","model.html","exam.html","result.html","bookmarks.html","glossary.html","cards.html","articles.html","article.html","plan.html","search.html","certificate.html","style.v7.css","core.v7.js","learn.v7.js","more.v7.js","content.v7.js","manifest.webmanifest","plex-arabic-400.woff2","plex-arabic-600.woff2","plex-arabic-700.woff2","plex-latin-400.woff2","plex-latin-600.woff2","plex-latin-700.woff2","icon-192.png","icon-512.png","data/accounting.json","data/ai.json","data/aptitude.json","data/articles.json","data/cns.json","data/customer-service.json","data/cv.json","data/cyber.json","data/data.json","data/electronics.json","data/english.json","data/flashcards.json","data/freelance.json","data/glossary.json","data/index.json","data/interviews.json","data/marketing.json","data/office.json","data/plan.json","data/pm.json","data/protection.json","data/telecom.json"];
 self.addEventListener("install", function (e) {
-  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
+  e.waitUntil(caches.open(CACHE).then(function (c) {
+    return Promise.all(FILES.map(function (f) { return c.add(new Request(f, { cache: "reload" })).catch(function () {}); }));
+  }).then(function () { return self.skipWaiting(); }));
 });
 self.addEventListener("activate", function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
@@ -21,26 +16,23 @@ self.addEventListener("fetch", function (e) {
   if (req.method !== "GET") return;
   var url = new URL(req.url);
   if (url.origin !== location.origin) return;
-  var isDoc = req.mode === "navigate" || /\.html$/.test(url.pathname);
-  if (isDoc) {
-    /* الصفحات: الشبكة أولًا حتى يصل أى تحديث فورًا */
-    e.respondWith(
-      fetch(req).then(function (res) {
-        var copy = res.clone();
-        caches.open(CACHE).then(function (c) { c.put(req, copy); });
-        return res;
-      }).catch(function () { return caches.match(req).then(function (h) { return h || caches.match("index.html"); }); })
-    );
+  var fresh = req.mode === "navigate" || /\.html$/.test(url.pathname) || /\.json$/.test(url.pathname);
+  if (fresh) {
+    e.respondWith(fetch(req).then(function (res) {
+      var copy = res.clone();
+      caches.open(CACHE).then(function (c) { c.put(req, copy); });
+      return res;
+    }).catch(function () {
+      return caches.match(req, { ignoreSearch: true }).then(function (h) { return h || caches.match("index.html"); });
+    }));
     return;
   }
-  e.respondWith(
-    caches.match(req, { ignoreSearch: true }).then(function (hit) {
-      if (hit) return hit;
-      return fetch(req).then(function (res) {
-        var copy = res.clone();
-        caches.open(CACHE).then(function (c) { c.put(req, copy); });
-        return res;
-      });
-    })
-  );
+  e.respondWith(caches.match(req, { ignoreSearch: true }).then(function (hit) {
+    if (hit) return hit;
+    return fetch(req).then(function (res) {
+      var copy = res.clone();
+      caches.open(CACHE).then(function (c) { c.put(req, copy); });
+      return res;
+    });
+  }));
 });

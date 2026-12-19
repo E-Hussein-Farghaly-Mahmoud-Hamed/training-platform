@@ -1,5 +1,5 @@
 {
-  "name": "منصة التدريب — اختبارات CNS/ATSEP والوظيفة المكتبية",
+  "name": "منصة التدريب — اختبارات مجابة بالشرح والمصدر",
   "short_name": "منصة التدريب",
   "lang": "ar",
   "dir": "rtl",
@@ -9,10 +9,39 @@
   "orientation": "portrait-primary",
   "background_color": "#f7f8fb",
   "theme_color": "#1552b8",
-  "description": "نماذج اختبارات اختيار من متعدد مجابة بنتيجة فورية ومراجعة كل سؤال.",
+  "description": "اختبارات اختيار من متعدد مجابة بالشرح والمصدر، قاموس مصطلحات، بطاقات مراجعة، وخطة تدريب.",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "اختبار شامل",
+      "url": "./exam.html?s=all&m=__all"
+    },
+    {
+      "name": "القاموس",
+      "url": "./glossary.html"
+    },
+    {
+      "name": "البطاقات",
+      "url": "./cards.html"
+    }
   ]
 }

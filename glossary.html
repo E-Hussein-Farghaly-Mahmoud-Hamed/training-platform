@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>القاموس — منصة التدريب</title>
+<meta name="description" content="قاموس مصطلحات بشرح عربى وتوسيع إنجليزى، بتصفية بالمجال.">
+<meta name="theme-color" content="#1552b8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.v7.css">
+<script>
+  try {
+    var t = localStorage.getItem("train.theme");
+    var sys = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t ? JSON.parse(t) : sys);
+  } catch (e) {}
+</script>
+</head>
+<body data-page="glossary">
+<div id="chrome"></div>
+<main class="wrap"><div id="root"></div></main>
+<footer class="foot" id="foot"></footer>
+<noscript><p style="padding:24px">هذا الموقع يحتاج تشغيل JavaScript فى المتصفح.</p></noscript>
+<script src="core.v7.js"></script>
+<script src="learn.v7.js"></script>
+<script src="more.v7.js"></script>
+<script src="content.v7.js"></script>
+</body>
+</html>

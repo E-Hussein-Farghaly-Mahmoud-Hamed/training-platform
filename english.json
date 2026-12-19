@@ -1,0 +1,997 @@
+{
+ "id": "english",
+ "title": "الإنجليزية للعمل والمقابلات",
+ "titleEn": "English for Work and Interviews",
+ "icon": "globe",
+ "models": [
+  {
+   "id": "english-1",
+   "title": "النموذج الأول",
+   "questions": [
+    {
+     "q": "أكمل الجملة: I ___ in this company since 2021.",
+     "options": [
+      "have worked",
+      "worked",
+      "work",
+      "am working"
+     ],
+     "answer": 0,
+     "explain": "مع since التي تحدد نقطة بداية في الماضي نستخدم المضارع التام have worked، لأن العمل بدأ في الماضي ويستمر حتى الآن.",
+     "source": "Cambridge Dictionary – Grammar: Present perfect (for and since)"
+    },
+    {
+     "q": "أي صياغة صحيحة للتعبير عن الموافقة؟",
+     "options": [
+      "I have agree with you.",
+      "I agree with you.",
+      "I am agreeing you.",
+      "I am agree with you."
+     ],
+     "answer": 1,
+     "explain": "agree فعل وليس صفة، فلا يأتي قبله am. والصواب I agree with you، والخطأ I am agree شائع لدى المتحدثين بالعربية.",
+     "source": "Cambridge Dictionary – Grammar: Agree with, agree on, agree to"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام كلمة information؟",
+     "options": [
+      "I need more informations about the project.",
+      "I need more informationes about the project.",
+      "I need more information about the project.",
+      "I need an information about the project."
+     ],
+     "answer": 2,
+     "explain": "information اسم غير معدود فلا يُجمع ولا يأخذ a. وللتعبير عن كمية محددة نقول a piece of information أو some information.",
+     "source": "Cambridge Dictionary – Grammar: Countable and uncountable nouns"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام الفعل discuss؟",
+     "options": [
+      "We discussed about the budget.",
+      "We discussed on the budget.",
+      "We have discussed about the budget.",
+      "We discussed the budget."
+     ],
+     "answer": 3,
+     "explain": "discuss فعل متعدٍ لا يحتاج حرف جر، فيأتي بعده المفعول مباشرة. أما talk فتحتاج about، نقول we talked about the budget.",
+     "source": "Oxford Learner's Dictionaries – discuss"
+    },
+    {
+     "q": "أي جملة صحيحة في المطابقة بين الفعل والفاعل مع the number of؟",
+     "options": [
+      "The number of applicants is increasing.",
+      "The number of applicant are increasing.",
+      "A number of applicants is increasing.",
+      "The number of applicants are increasing."
+     ],
+     "answer": 0,
+     "explain": "the number of يأخذ فعلاً مفرداً لأنه يشير إلى العدد نفسه، بينما a number of يأخذ فعلاً جمعاً لأنه بمعنى many.",
+     "source": "Cambridge Dictionary – Grammar: Number"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام أدوات التعريف a وan؟",
+     "options": [
+      "He is engineer.",
+      "He is an engineer.",
+      "He is the engineer in a company.",
+      "He is a engineer."
+     ],
+     "answer": 1,
+     "explain": "نستخدم an قبل الكلمة التي تبدأ بصوت متحرك، وengineer تبدأ بصوت متحرك. أما a فقبل الصوت الساكن مثل a manager.",
+     "source": "Cambridge Dictionary – Grammar: A/an and the"
+    },
+    {
+     "q": "أكمل الجملة: I am responsible ___ testing the equipment.",
+     "options": [
+      "of",
+      "to",
+      "for",
+      "about"
+     ],
+     "answer": 2,
+     "explain": "الصيغة الصحيحة responsible for + اسم أو فعل بـ-ing، مثل responsible for testing. أما responsible to فتعني أنك تتبع مسؤولياً شخصاً معيناً.",
+     "source": "Oxford Learner's Dictionaries – responsible"
+    },
+    {
+     "q": "أكمل الجملة: If I had more time, I ___ more practice.",
+     "options": [
+      "would have done",
+      "will do",
+      "did",
+      "would do"
+     ],
+     "answer": 3,
+     "explain": "الشرط الثاني يصف موقفاً غير واقعي في الحاضر: If + past simple ثم would + المصدر. أما would have done فمعها الشرط الثالث الذي يتحدث عن الماضي.",
+     "source": "British Council LearnEnglish – Conditionals"
+    },
+    {
+     "q": "حوّل الجملة إلى الكلام غير المباشر: He said: I am busy today.",
+     "options": [
+      "He said he was busy that day.",
+      "He said he is busy today.",
+      "He says he was busy today.",
+      "He said I was busy that day."
+     ],
+     "answer": 0,
+     "explain": "عند النقل بفعل ماضٍ مثل said يُرجع الزمن خطوة للخلف: am تصبح was، وtoday تصبح that day.",
+     "source": "Cambridge Dictionary – Grammar: Reported speech"
+    },
+    {
+     "q": "أي عبارة أنسب في بريد عمل لطلب تقرير من زميل؟",
+     "options": [
+      "I need the report, fast.",
+      "Could you please send me the report by Thursday?",
+      "You must send the report.",
+      "Send me the report now."
+     ],
+     "answer": 1,
+     "explain": "الصيغة المهذبة Could you please + المصدر تناسب الطلبات في العمل، وتحدد موعداً واضحاً دون أمر مباشر.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "أي جملة تناسب متابعة بريد سابق دون لوم المستلم؟",
+     "options": [
+      "Why you did not answer my email?",
+      "Answer me please now.",
+      "I am following up on my previous email about the report.",
+      "You ignored my message."
+     ],
+     "answer": 2,
+     "explain": "صيغة I am following up on ... مهنية ومحايدة، تذكّر المستلم بالموضوع دون اتهام. والصيغة الأولى فيها خطأ تركيبي أيضاً، فالصواب Why did you not answer.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "ما معنى المصطلح deadline في سياق العمل؟",
+     "options": [
+      "مدة الراحة بين المهام",
+      "الموعد الأول للاجتماع",
+      "قيمة العقد",
+      "الموعد النهائي لتسليم العمل"
+     ],
+     "answer": 3,
+     "explain": "deadline هو آخر موعد مسموح لتسليم عمل أو إنجاز مهمة. ويُستخدم معه meet a deadline بمعنى الالتزام بالموعد.",
+     "source": "Cambridge Dictionary – deadline"
+    },
+    {
+     "q": "من هو stakeholder في المشروع؟",
+     "options": [
+      "أي شخص أو جهة لها مصلحة في المشروع أو تتأثر بنتيجته",
+      "العميل الذي يدفع فقط",
+      "الموظف المسؤول عن الشراء فقط",
+      "المبرمج الوحيد في الفريق"
+     ],
+     "answer": 0,
+     "explain": "stakeholder هو صاحب مصلحة في المشروع: عميل أو مدير أو فريق أو جهة تنظيمية، أي كل من يتأثر بالمشروع لا من يدفع فقط.",
+     "source": "Cambridge Dictionary – stakeholder"
+    },
+    {
+     "q": "ماذا يعني escalate a problem؟",
+     "options": [
+      "حل المشكلة بنفسك فوراً",
+      "رفع المشكلة إلى مستوى أعلى للمتابعة",
+      "تجاهل المشكلة مؤقتاً",
+      "توثيق المشكلة فقط"
+     ],
+     "answer": 1,
+     "explain": "escalate تعني تصعيد الأمر إلى شخص أو مستوى أعلى عندما يتجاوز صلاحيتك أو يحتاج قراراً. أما حلّها بنفسك فليس تصعيداً.",
+     "source": "Cambridge Dictionary – escalate"
+    },
+    {
+     "q": "ما معنى deliverable في إدارة المشروع؟",
+     "options": [
+      "الميزانية المخصصة للمشروع",
+      "عدد أعضاء الفريق",
+      "ناتج ملموس يجب تسليمه ضمن المشروع",
+      "الموعد النهائي للمشروع"
+     ],
+     "answer": 2,
+     "explain": "deliverable هو الناتج أو المستند أو النظام الذي يُسلَّم في نهاية مرحلة، ويُحدَّد في نطاق العمل قبل البدء.",
+     "source": "Cambridge Dictionary – deliverable"
+    }
+   ]
+  },
+  {
+   "id": "english-2",
+   "title": "النموذج الثاني",
+   "questions": [
+    {
+     "q": "أكمل الجملة: I ___ at Huawei from 2024 to 2025.",
+     "options": [
+      "worked",
+      "have worked",
+      "work",
+      "am working"
+     ],
+     "answer": 0,
+     "explain": "المدة المنتهية from 2024 to 2025 تحتاج الماضي البسيط worked لأن الحدث انتهى. والمضارع التام يُستخدم عندما تستمر المدة أو نتيجتها حتى الآن.",
+     "source": "Cambridge Dictionary – Grammar: Past simple or present perfect"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام كلمة advice؟",
+     "options": [
+      "He gave me good advices.",
+      "He gave me some good advice.",
+      "He gave me a good advice.",
+      "He gave me some good advices."
+     ],
+     "answer": 1,
+     "explain": "advice غير معدود فلا يُجمع ولا يأخذ a. وللإشارة إلى نصيحة واحدة نقول a piece of advice.",
+     "source": "Cambridge Dictionary – Grammar: Countable and uncountable nouns"
+    },
+    {
+     "q": "أي جملة صحيحة للتعبير عن خبرتك؟",
+     "options": [
+      "I have 5 years experiences in data analysis.",
+      "I have 5 years of experiences in data analysis.",
+      "I have 5 years of experience in data analysis.",
+      "I am having 5 years of experience in data analysis."
+     ],
+     "answer": 2,
+     "explain": "experience بمعنى الخبرة اسم غير معدود: 5 years of experience. أما experience بمعنى تجربة معينة فمعدود: a good experience.",
+     "source": "Oxford Learner's Dictionaries – experience"
+    },
+    {
+     "q": "أكمل الجملة: I look forward to ___ from you.",
+     "options": [
+      "heard",
+      "hear",
+      "be hearing",
+      "hearing"
+     ],
+     "answer": 3,
+     "explain": "في look forward to تكون to حرف جر لا جزءاً من المصدر، وبعد حروف الجر يأتي الفعل بـ-ing، فالصواب hearing.",
+     "source": "Cambridge Dictionary – Grammar: Verb patterns (verb + -ing)"
+    },
+    {
+     "q": "أكمل الجملة: The system provides users ___ real-time data.",
+     "options": [
+      "with",
+      "of",
+      "for",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "الصيغة الشائعة provide someone with something، ويجوز provide something to someone. الصيغة الأولى هي الأنسب هنا.",
+     "source": "Oxford Learner's Dictionaries – provide"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام الفعل explain؟",
+     "options": [
+      "Can you explain to the process me?",
+      "Can you explain the process to me?",
+      "Can you explain me the process?",
+      "Can you explain me about the process?"
+     ],
+     "answer": 1,
+     "explain": "explain لا تأخذ مفعولين مباشرين مثل give، بل الصيغة explain something to someone. لذلك نقول explain the process to me.",
+     "source": "Oxford Learner's Dictionaries – explain"
+    },
+    {
+     "q": "أكمل الجملة: This dashboard is ___ than the old one.",
+     "options": [
+      "most efficient",
+      "the more efficient",
+      "more efficient",
+      "efficienter"
+     ],
+     "answer": 2,
+     "explain": "الصفات الطويلة مثل efficient تأخذ more في المقارنة ولا تأخذ er. وصيغة most للتفضيل لا للمقارنة بين اثنين.",
+     "source": "Cambridge Dictionary – Grammar: Comparative and superlative adjectives"
+    },
+    {
+     "q": "أي جملة تعطي نصيحة مهنية بصيغة صحيحة؟",
+     "options": [
+      "You should checking the numbers.",
+      "You should to check the numbers.",
+      "You should checked the numbers.",
+      "You should check the numbers."
+     ],
+     "answer": 3,
+     "explain": "بعد should يأتي الفعل في المصدر بلا to وبلا أي إضافة: should check. والأخطاء الثلاثة الأخرى في صيغة الفعل نفسه.",
+     "source": "Cambridge Dictionary – Grammar: Should"
+    },
+    {
+     "q": "أكمل الجملة: ___ the delay, we delivered the report on time.",
+     "options": [
+      "Despite",
+      "Although",
+      "Even though",
+      "However"
+     ],
+     "answer": 0,
+     "explain": "Despite يأتي بعده اسم أو فعل بـ-ing، أما although وeven though فيحتاجان جملة كاملة بفعل. وHowever ظرف لا يربط الجملتين بهذه الصورة.",
+     "source": "Cambridge Dictionary – Grammar: Although or though"
+    },
+    {
+     "q": "أي ختام أنسب لبريد عمل رسمي؟",
+     "options": [
+      "See ya,",
+      "Best regards,",
+      "Bye bye,",
+      "Thanks a lot buddy,"
+     ],
+     "answer": 1,
+     "explain": "Best regards ختام مهني محايد يصلح لمعظم مراسلات العمل، ويأتي بعده اسمك في سطر جديد.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "أي جملة أنسب لاقتراح موعد اجتماع؟",
+     "options": [
+      "We meet Tuesday 10.",
+      "You must come Tuesday 10.",
+      "Would Tuesday at 10 a.m. work for you?",
+      "Tuesday 10 is the meeting."
+     ],
+     "answer": 2,
+     "explain": "صيغة Would ... work for you? مهذبة، تقترح موعداً محدداً وتترك الخيار للطرف الآخر بدلاً من إعلان الموعد عليه.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "أي جملة أنسب لطلب تمديد موعد التسليم؟",
+     "options": [
+      "You must give me more time.",
+      "The deadline is not suitable.",
+      "I need more time.",
+      "Would it be possible to extend the deadline to Monday?"
+     ],
+     "answer": 3,
+     "explain": "طلب التمديد المهني يحدد الموعد المقترح بوضوح، ويُفضّل أن يسبقه سبب مختصر وخطة لإكمال العمل.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "ما معنى milestone في خطة المشروع؟",
+     "options": [
+      "مرحلة رئيسية أو نقطة إنجاز في الجدول الزمني",
+      "اجتماع يومي قصير",
+      "عقد قانوني مع المورد",
+      "خطأ في الخطة"
+     ],
+     "answer": 0,
+     "explain": "milestone نقطة إنجاز محددة تُستخدم لقياس التقدم. أما الاجتماع اليومي القصير فهو stand-up.",
+     "source": "Cambridge Dictionary – milestone"
+    },
+    {
+     "q": "ماذا يعني الاختصار KPI؟",
+     "options": [
+      "خطة استثمار رأس المال",
+      "مؤشر أداء رئيسي (Key Performance Indicator)",
+      "برنامج تدريب داخلي",
+      "تقرير مالي ربع سنوي"
+     ],
+     "answer": 1,
+     "explain": "KPI مقياس يوضح مدى تحقيق هدف محدد، مثل زمن الاستجابة أو نسبة الأخطاء، ويجب أن يرتبط بهدف من أهداف العمل.",
+     "source": "Cambridge Business English Dictionary – key performance indicator"
+    },
+    {
+     "q": "ما معنى follow up في سياق العمل؟",
+     "options": [
+      "تحويل العمل إلى زميل",
+      "تسليم العمل النهائي",
+      "متابعة موضوع سابق للتأكد من تقدمه",
+      "إلغاء المهمة"
+     ],
+     "answer": 2,
+     "explain": "follow up تعني متابعة موضوع أو رسالة سابقة لمعرفة الرد أو التقدم. ويُكتب الفعل منفصلاً follow up، والاسم follow-up بشرطة.",
+     "source": "Cambridge Dictionary – follow up"
+    }
+   ]
+  },
+  {
+   "id": "english-3",
+   "title": "النموذج الثالث",
+   "questions": [
+    {
+     "q": "أكمل الجملة: I ___ the client tomorrow at 10.",
+     "options": [
+      "am meeting",
+      "will met",
+      "meeting",
+      "meet"
+     ],
+     "answer": 0,
+     "explain": "الترتيب المستقبلي المؤكد يأخذ المضارع المستمر: am meeting. أما will فتصلح للقرار اللحظي أو التوقع غير المرتب.",
+     "source": "Cambridge Dictionary – Grammar: Present continuous (future arrangements)"
+    },
+    {
+     "q": "أكمل الجملة: How long ___ in this field?",
+     "options": [
+      "are you working",
+      "have you been working",
+      "did you work",
+      "do you work"
+     ],
+     "answer": 1,
+     "explain": "السؤال عن مدة مستمرة حتى الآن يحتاج المضارع التام المستمر: have you been working. وhow long مع المضارع البسيط تكون عادة عن المستقبل.",
+     "source": "Cambridge Dictionary – Grammar: Present perfect continuous"
+    },
+    {
+     "q": "أكمل الجملة: I ___ work night shifts, but I stopped two years ago.",
+     "options": [
+      "use to",
+      "am used to",
+      "used to",
+      "was used to"
+     ],
+     "answer": 2,
+     "explain": "used to + المصدر تعني عادة في الماضي توقفت. أما be used to + -ing فتعني أنك معتاد على شيء الآن.",
+     "source": "Cambridge Dictionary – Grammar: Used to"
+    },
+    {
+     "q": "أكمل الجملة: Would you mind ___ the file again?",
+     "options": [
+      "to send",
+      "send",
+      "sent",
+      "sending"
+     ],
+     "answer": 3,
+     "explain": "بعد Would you mind يأتي الفعل بـ-ing: sending. والرد بالموافقة يكون No, not at all بمعنى لا مانع.",
+     "source": "Cambridge Dictionary – Grammar: Verb patterns (verb + -ing)"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام الفعل recommend؟",
+     "options": [
+      "I recommend reviewing the data first.",
+      "I recommend you reviewing the data first.",
+      "I recommend to review the data first.",
+      "I recommend review the data first."
+     ],
+     "answer": 0,
+     "explain": "recommend يأتي بعدها فعل بـ-ing أو جملة بـthat: recommend reviewing أو recommend that we review. ولا تأخذ to + المصدر.",
+     "source": "Oxford Learner's Dictionaries – recommend"
+    },
+    {
+     "q": "أكمل الجملة: I am in charge ___ the testing team.",
+     "options": [
+      "to",
+      "of",
+      "for",
+      "with"
+     ],
+     "answer": 1,
+     "explain": "in charge of + اسم أو فعل بـ-ing تعني المسؤولية عن شيء أو فريق. وصيغة قريبة المعنى هي responsible for.",
+     "source": "Oxford Learner's Dictionaries – charge"
+    },
+    {
+     "q": "أي جملة صحيحة في استخدام according to؟",
+     "options": [
+      "According to me, the report is late.",
+      "According to I think, sales increased.",
+      "According to the report, sales increased in Q3.",
+      "According to my opinion, sales increased."
+     ],
+     "answer": 2,
+     "explain": "according to تُنسب المعلومة إلى مصدر مثل تقرير أو دراسة، ولا تُستخدم مع me أو my opinion. وللتعبير عن رأيك قل In my opinion.",
+     "source": "Oxford Learner's Dictionaries – according to"
+    },
+    {
+     "q": "أكمل الجملة: We need to ___ a decision before Friday.",
+     "options": [
+      "do",
+      "take",
+      "give",
+      "make"
+     ],
+     "answer": 3,
+     "explain": "التعبير الصحيح make a decision، وmake تُستخدم مع decision وplan وreport. أما do فمع الأنشطة والمهام مثل do the analysis.",
+     "source": "Cambridge Dictionary – Grammar: Do or make"
+    },
+    {
+     "q": "أكمل الجملة: I ___ the report. Here it is.",
+     "options": [
+      "have finished",
+      "am finishing",
+      "finish",
+      "will finish"
+     ],
+     "answer": 0,
+     "explain": "المضارع التام يناسب نتيجة حديثة تهم الآن: have finished. وHere it is تؤكد أن العمل انتهى فعلاً قبل لحظات.",
+     "source": "Cambridge Dictionary – Grammar: Present perfect"
+    },
+    {
+     "q": "أي عبارة أنسب للتأكد من فهمك في اجتماع؟",
+     "options": [
+      "Repeat again.",
+      "Just to make sure I understand, do you mean we deliver on Monday?",
+      "I do not understand anything.",
+      "What?"
+     ],
+     "answer": 1,
+     "explain": "صيغة Just to make sure I understand تعيد صياغة ما سمعته وتطلب التأكيد بأدب، وهي أنسب من الطلب المباشر بإعادة الكلام.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "ما معنى scope في سياق المشروع؟",
+     "options": [
+      "اسم العميل",
+      "عدد ساعات العمل اليومية",
+      "نطاق العمل وحدوده وما يشمله وما لا يشمله",
+      "ميزانية المشروع"
+     ],
+     "answer": 2,
+     "explain": "scope هو نطاق العمل المتفق عليه: المهام والمخرجات والحدود. وأي إضافة خارجه تُسمى scope creep وتحتاج اتفاقاً جديداً على الوقت والسعر.",
+     "source": "Cambridge Dictionary – scope"
+    },
+    {
+     "q": "ما معنى onboarding؟",
+     "options": [
+      "نقل موظف إلى فرع آخر",
+      "تقييم سنوي للأداء",
+      "إنهاء خدمة موظف",
+      "تهيئة الموظف الجديد وتعريفه بالعمل والفريق"
+     ],
+     "answer": 3,
+     "explain": "onboarding هي مرحلة استقبال الموظف الجديد وتدريبه على الأدوات والسياسات، وتؤثر في سرعة إنتاجه واستمراره في العمل.",
+     "source": "Cambridge Business English Dictionary – onboarding"
+    },
+    {
+     "q": "ما معنى brief في العمل؟",
+     "options": [
+      "ملخص قصير للتعليمات والخلفية قبل البدء في مهمة",
+      "تقرير مالي مفصل",
+      "عقد عمل",
+      "اجتماع سنوي"
+     ],
+     "answer": 0,
+     "explain": "brief هو ملخص موجز للمطلوب: الهدف والجمهور والموعد والقيود. وطلب brief واضح قبل التنفيذ يقلل إعادة العمل.",
+     "source": "Cambridge Dictionary – brief"
+    },
+    {
+     "q": "أكمل الجملة: I will ___ with the client tomorrow.",
+     "options": [
+      "following up",
+      "follow up",
+      "followup",
+      "follow-up"
+     ],
+     "answer": 1,
+     "explain": "follow up فعل مركب يُكتب منفصلاً، أما follow-up فاسم أو صفة. وبعد will يأتي المصدر بلا إضافات.",
+     "source": "Cambridge Dictionary – follow up"
+    },
+    {
+     "q": "أي جملة صحيحة في بريد عمل؟",
+     "options": [
+      "Kindly please finding attached file.",
+      "Please find attached is the file.",
+      "Please find the attached file.",
+      "Please kindly find the attached file."
+     ],
+     "answer": 2,
+     "explain": "الصيغة القياسية Please find the attached file. وجمع please مع kindly تكرار غير ضروري في الإنجليزية الحديثة.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "title": "قواعد إنجليزية عملية",
+   "questions": [
+    {
+     "q": "She works as ___ engineer.",
+     "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+     ],
+     "answer": 0,
+     "explain": "قاعدة British Council: عند ذكر مهنة شخص نستخدم a/an، ونختار an قبل الصوت المتحرك، وengineer تبدأ بصوت متحرك.",
+     "source": "Articles: a, an, the — Jobs",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    },
+    {
+     "q": "I need ___ umbrella before I go out.",
+     "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+     ],
+     "answer": 0,
+     "explain": "نستخدم an قبل الكلمات التى تبدأ بصوت متحرك، وumbrella تبدأ بصوت /ʌ/.",
+     "source": "Articles: a, an, the — examples",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    },
+    {
+     "q": "Have you heard ___ news about the merger?",
+     "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+     ],
+     "answer": 0,
+     "explain": "نستخدم the مع ما هو معروف أو محدد للقارئ، ومثال British Council نفسه: Have you heard the news?",
+     "source": "Articles: a, an, the — examples",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    },
+    {
+     "q": "I don't like ___ spiders.",
+     "options": [
+      "no article",
+      "the",
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "مع الجمع العام (حديث عن جنس الشيء عمومًا) لا نستخدم أداة، ومثال British Council: I don't like spiders.",
+     "source": "Articles: a, an, the — examples",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    },
+    {
+     "q": "The meeting starts ___ 5 o'clock.",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "حروف الجر الزمنية: at مع الساعة والأوقات المحددة (at 5 o'clock)، وin مع الشهور والفصول وأجزاء اليوم، وon مع الأيام والتواريخ.",
+     "source": "Prepositions of time: at, in, on",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on"
+    },
+    {
+     "q": "The training programme starts ___ spring.",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "نستخدم in مع الفصول والشهور (in spring)، ومثال British Council: In spring, the weather is warmer.",
+     "source": "Prepositions of time: at, in, on",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on"
+    },
+    {
+     "q": "I work from home ___ Mondays.",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "نستخدم on مع أيام الأسبوع (on Mondays)، ومثال British Council: On Mondays, I work from home.",
+     "source": "Prepositions of time: at, in, on",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on"
+    },
+    {
+     "q": "I do most of my writing ___ the afternoon.",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "نستخدم in مع أجزاء اليوم (in the afternoon)، ومثال British Council: In the afternoon, I do activities.",
+     "source": "Prepositions of time: at, in, on",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on"
+    },
+    {
+     "q": "كيف يُبنى المضارع التام (present perfect)؟",
+     "options": [
+      "have/has + past participle",
+      "have/has + past simple",
+      "be + verb-ing",
+      "will + verb"
+     ],
+     "answer": 0,
+     "explain": "British Council: المضارع التام يتكون من المضارع للفعل have مع past participle للفعل الأساسى.",
+     "source": "Present perfect — form",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+    },
+    {
+     "q": "أى جملة تستخدم المضارع التام للتعبير عن خبرة حتى الآن؟",
+     "options": [
+      "I have seen that film before.",
+      "I saw that film tomorrow.",
+      "I am seeing that film yesterday.",
+      "I see that film last week."
+     ],
+     "answer": 0,
+     "explain": "المضارع التام يُستخدم للخبرة حتى اللحظة الحاضرة، وغالبًا مع ever/never/before، ومثال British Council: I've seen that film before.",
+     "source": "Present perfect — experience",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+    }
+   ],
+   "desc": "أدوات التعريف a/an/the، حروف الجر الزمنية at/in/on، والمضارع التام فى الاستخدام اليومى والمهنى.",
+   "minutes": 12,
+   "pass": 70,
+   "src": {
+    "label": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+   }
+  },
+  {
+   "id": "e2",
+   "title": "البريد والمحادثة المهنية",
+   "questions": [
+    {
+     "q": "ترسل بريدًا مهنيًا لشخص لا تعرفه. أى افتتاحية أنسب؟",
+     "options": [
+      "Dear Sir or Madam,",
+      "Hi buddy,",
+      "Hey there!",
+      "Yo,"
+     ],
+     "answer": 0,
+     "explain": "British Council: نكتب بريدًا رسميًا حين نريد الأدب أو لا نعرف القارئ جيدًا، وكثير من بريد العمل رسمى؛ والافتتاحية الرسمية تناسب من لا تعرفه.",
+     "source": "Starting and finishing emails",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-4-starting-finishing-emails"
+    },
+    {
+     "q": "أى ختام يناسب بريدًا رسميًا؟",
+     "options": [
+      "Yours sincerely,",
+      "Cheers,",
+      "Bye!",
+      "Talk soon"
+     ],
+     "answer": 0,
+     "explain": "الختام الرسمى (Yours sincerely / Yours faithfully) يناسب البريد الرسمى، أما Cheers وBye فغير رسمية.",
+     "source": "Starting and finishing emails",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-4-starting-finishing-emails"
+    },
+    {
+     "q": "ما أفضل صياغة لطلب مهذب فى بريد عمل؟",
+     "options": [
+      "Could you please send the report by Thursday?",
+      "Send the report now.",
+      "You must send the report.",
+      "Report. Thursday. Thanks."
+     ],
+     "answer": 0,
+     "explain": "الطلب المهذب المحدد (Could you please … by …) يوضح المطلوب والموعد بنبرة مناسبة، وهو ما يوصى به دليل Microsoft فى الوضوح واللغة البسيطة.",
+     "source": "Microsoft Writing Style Guide — Top 10 tips",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice"
+    },
+    {
+     "q": "لماذا يوصى دليل Microsoft باستخدام الاختصارات مثل you'll وit's فى المراسلات؟",
+     "options": [
+      "لإضفاء ودّ وطبيعية على النص",
+      "لتقصير عدد الكلمات فقط",
+      "لأنها إلزامية فى الإنجليزية الرسمية",
+      "لأنها تمنع الأخطاء الإملائية"
+     ],
+     "answer": 0,
+     "explain": "الدليل: استخدم الاختصارات (it's, you'll, we're) لإضفاء الودّ والطبيعية على الأسلوب.",
+     "source": "Top 10 tips — Project friendliness",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice"
+    },
+    {
+     "q": "ما المقصود بـ«اكتب كما تتكلم» فى دليل Microsoft؟",
+     "options": [
+      "لغة بسيطة قريبة من الحوار بلا مصطلحات معقدة",
+      "استخدام العامية فى كل بريد",
+      "كتابة كل ما تقوله حرفيًا",
+      "تجنب كل الكلمات التقنية"
+     ],
+     "answer": 0,
+     "explain": "الدليل: اكتب كما تتكلم، واقرأ النص بصوت عالٍ، وتجنب المصطلحات واللغة التقنية المعقدة.",
+     "source": "Top 10 tips — Write like you speak",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice"
+    },
+    {
+     "q": "لماذا يُفضَّل تجنب التعبيرات الاصطلاحية (idioms) فى بريد دولى؟",
+     "options": [
+      "لأن كثيرًا من القراء ليست الإنجليزية لغتهم الأولى وقد تُترجم حرفيًا",
+      "لأنها أطول من اللازم",
+      "لأنها أخطاء نحوية",
+      "لأن البريد لا يقبلها تقنيًا"
+     ],
+     "answer": 0,
+     "explain": "دليل التواصل الدولى: من الآمن افتراض أن المحتوى سيُقرأ فى بلاد كثيرة وبلغات أولى مختلفة، فتُكتب لغة واضحة قابلة للترجمة.",
+     "source": "Global communications",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/global-communications/"
+    },
+    {
+     "q": "أى عنوان بريد أوضح؟",
+     "options": [
+      "Invoice 4471 — approval needed by Thursday",
+      "Important!!!",
+      "Quick question",
+      "Update"
+     ],
+     "answer": 0,
+     "explain": "العنوان الواضح يحدد الموضوع والمطلوب والموعد، فيُفهم من السطر الأول ويُسهّل البحث لاحقًا؛ وهذا تطبيق لمبدأ الوضوح فى الدليل.",
+     "source": "Top 10 tips — Use bigger ideas, fewer words",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice"
+    },
+    {
+     "q": "أى صياغة أوضح لمستخدم غير متخصص؟",
+     "options": [
+      "You need an ID that looks like this: someone@example.com",
+      "Invalid ID",
+      "Error 4012: credential format mismatch",
+      "Authentication failure: see policy"
+     ],
+     "answer": 0,
+     "explain": "الدليل يعطى هذا المثال نفسه: استبدل Invalid ID بصياغة تخبر المستخدم بما يحتاجه بالضبط.",
+     "source": "Top 10 tips — Write like you speak",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice"
+    },
+    {
+     "q": "كيف تُكتب الأرقام فى متن بريد إنجليزى حسب دليل Microsoft؟",
+     "options": [
+      "بالحروف من صفر إلى تسعة، وبالأرقام من 10 فأكثر",
+      "بالأرقام دائمًا",
+      "بالحروف دائمًا",
+      "بأى شكل بشرط الثبات"
+     ],
+     "answer": 0,
+     "explain": "الدليل: فى متن النص تُكتب الأعداد الكاملة من zero إلى nine بالحروف، وتُستخدم الأرقام من 10 فأكثر.",
+     "source": "Numbers — Numerals vs. words",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/numbers"
+    },
+    {
+     "q": "أى بديل محايد لغويًا يذكره الدليل بدلًا من salesman؟",
+     "options": [
+      "sales representative",
+      "salesman team",
+      "sales man",
+      "sales guy"
+     ],
+     "answer": 0,
+     "explain": "دليل التواصل المحايد: استخدم sales representative بدل salesman، وchair أو moderator بدل chairman.",
+     "source": "Bias-free communication",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/bias-free-communication"
+    }
+   ],
+   "desc": "الافتتاح والختام الرسمى وغير الرسمى، والوضوح والإيجاز فى المراسلات المهنية بالإنجليزية.",
+   "minutes": 12,
+   "pass": 70,
+   "src": {
+    "label": "British Council — English emails",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-4-starting-finishing-emails"
+   }
+  },
+  {
+   "id": "e3",
+   "title": "تصحيح الجمل الشائعة",
+   "questions": [
+    {
+     "q": "صحّح: «He is engineer.»",
+     "options": [
+      "He is an engineer.",
+      "He is engineer.",
+      "He is the engineer of company.",
+      "He are an engineer."
+     ],
+     "answer": 0,
+     "explain": "عند ذكر المهنة نستخدم a/an، وengineer تبدأ بصوت متحرك فنستخدم an.",
+     "source": "Articles: a, an, the — Jobs",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    },
+    {
+     "q": "صحّح: «I have saw the report.»",
+     "options": [
+      "I have seen the report.",
+      "I have see the report.",
+      "I saw have the report.",
+      "I has seen the report."
+     ],
+     "answer": 0,
+     "explain": "المضارع التام = have/has + past participle، وpast participle من see هو seen لا saw.",
+     "source": "Present perfect — form",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+    },
+    {
+     "q": "صحّح: «We meet in Monday.»",
+     "options": [
+      "We meet on Monday.",
+      "We meet at Monday.",
+      "We meet by Monday.",
+      "We meet in Mondays."
+     ],
+     "answer": 0,
+     "explain": "مع أيام الأسبوع نستخدم on (on Monday)، وin للشهور والفصول وأجزاء اليوم.",
+     "source": "Prepositions of time: at, in, on",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on"
+    },
+    {
+     "q": "صحّح: «I will call you in 5 o'clock.»",
+     "options": [
+      "I will call you at 5 o'clock.",
+      "I will call you on 5 o'clock.",
+      "I will call you by 5 o'clock in.",
+      "I will call you in 5 o'clock sharp."
+     ],
+     "answer": 0,
+     "explain": "مع الساعة نستخدم at (at 5 o'clock)، وin تُستخدم مع المدد الزمنية لا مع نقطة زمنية.",
+     "source": "Prepositions of time: at, in, on",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on"
+    },
+    {
+     "q": "صحّح: «I am working here since 2020.»",
+     "options": [
+      "I have worked here since 2020.",
+      "I work here since 2020.",
+      "I am work here since 2020.",
+      "I worked here since 2020 tomorrow."
+     ],
+     "answer": 0,
+     "explain": "المضارع التام يُستخدم لشيء بدأ فى الماضى ويستمر حتى الحاضر، ومثال British Council: She has lived in Liverpool all her life.",
+     "source": "Present perfect — started in the past, continues",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+    },
+    {
+     "q": "صحّح الأسلوب: «She has 3 years experience.»",
+     "options": [
+      "She has three years' experience.",
+      "She has 3 year experience.",
+      "She have three years experience.",
+      "She has three year's experiences."
+     ],
+     "answer": 0,
+     "explain": "دليل Microsoft: الأعداد من صفر إلى تسعة تُكتب بالحروف، فتُكتب three؛ والتعبير الصحيح three years' experience.",
+     "source": "Numbers — Numerals vs. words",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/numbers"
+    },
+    {
+     "q": "أى صياغة أوضح وأقصر بدلًا من «Please revert back to me at the earliest.»؟",
+     "options": [
+      "Please reply by Thursday.",
+      "Please revert back soonest.",
+      "Kindly do the needful and revert.",
+      "Please do the needful reply."
+     ],
+     "answer": 0,
+     "explain": "revert back تكرار غير لازم، و«at the earliest» غامضة؛ والصياغة الواضحة تحدد الفعل والموعد، وهو مبدأ الإيجاز والوضوح فى دليل Microsoft.",
+     "source": "Top 10 tips — Use bigger ideas, fewer words",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice"
+    },
+    {
+     "q": "صحّح: «The team is consist of five members.»",
+     "options": [
+      "The team consists of five members.",
+      "The team is consists of five members.",
+      "The team consist of five members.",
+      "The team is consisting of five members."
+     ],
+     "answer": 0,
+     "explain": "consist فعل لا يُستخدم مع is؛ والصياغة الصحيحة: consists of، ولأن team مفرد نستخدم consists.",
+     "source": "British Council — verb forms",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+    },
+    {
+     "q": "صحّح: «He don't have access to the shared folder.»",
+     "options": [
+      "He doesn't have access to the shared folder.",
+      "He don't has access to the shared folder.",
+      "He not have access to the shared folder.",
+      "He doesn't has access to the shared folder."
+     ],
+     "answer": 0,
+     "explain": "مع he/she/it نستخدم doesn't، والفعل بعدها يبقى فى المصدر have.",
+     "source": "British Council — present simple",
+     "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    },
+    {
+     "q": "أى جملة تتبع قاعدة الأعداد عند ذكر عنصرين مختلفين؟",
+     "options": [
+      "We published fifteen 20-page articles.",
+      "We published 15 20-page articles.",
+      "We published fifteen twenty-page articles.",
+      "We published 15 twenty page articles."
+     ],
+     "answer": 0,
+     "explain": "عند اجتماع رقمين لشيئين مختلفين: رقم لأحدهما وكلمة للآخر، مثل fifteen 20-page articles.",
+     "source": "Numbers — Numerals vs. words",
+     "sourceUrl": "https://learn.microsoft.com/en-us/style-guide/numbers"
+    }
+   ],
+   "desc": "أخطاء متكررة فى الإنجليزية العملية: الأدوات، حروف الجر، المضارع التام، والاتساق فى الأعداد.",
+   "minutes": 12,
+   "pass": 70,
+   "src": {
+    "label": "British Council + Microsoft Style Guide",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+   }
+  }
+ ],
+ "desc": "قواعد عملية، بريد ومحادثة مهنية، ومفردات المقابلات — الشرح بالعربية.",
+ "short": "الإنجليزية"
+}
