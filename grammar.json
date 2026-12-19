@@ -2409,6 +2409,936 @@
      "source": "Purdue OWL — Grammar and mechanics · owl.purdue.edu"
     }
    ]
+  },
+  {
+   "id": "grammar-14",
+   "title": "الجملة العربية: أنواعها وإعرابها",
+   "questions": [
+    {
+     "q": "بماذا تبدأ الجملة الاسمية؟",
+     "options": [
+      "باسم",
+      "بأداة استفهام",
+      "بفعل",
+      "بحرف جر"
+     ],
+     "answer": 0,
+     "explain": "الجملة الاسمية تبدأ باسم وتتكون من مبتدأ وخبر: العلمُ نورٌ (Nominal Sentence).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "بماذا تبدأ الجملة الفعلية؟",
+     "options": [
+      "باسم",
+      "بفعل",
+      "بضمير",
+      "بحرف"
+     ],
+     "answer": 1,
+     "explain": "الجملة الفعلية تبدأ بفعل ثم فاعل وقد يتبعه مفعول به: كتب الطالبُ الدرسَ (Verbal Sentence).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما نوع جملة «الطالبُ مجتهدٌ»؟",
+     "options": [
+      "جملة فعلية",
+      "جملة شرطية",
+      "جملة اسمية",
+      "شبه جملة"
+     ],
+     "answer": 2,
+     "explain": "بدأت باسم «الطالب» فهو مبتدأ، و«مجتهد» خبر مرفوع (Nominal Sentence).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما نوع جملة «كتب الطالبُ الدرسَ»؟",
+     "options": [
+      "جملة استفهامية",
+      "جملة اسمية",
+      "جملة شرطية",
+      "جملة فعلية"
+     ],
+     "answer": 3,
+     "explain": "بدأت بفعل «كتب»، فالطالب فاعل مرفوع والدرس مفعول به منصوب (Verbal Sentence).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "فى «الجوُّ جميلٌ»، ما إعراب «جميلٌ»؟",
+     "options": [
+      "خبر مرفوع",
+      "مفعول به منصوب",
+      "فاعل مرفوع",
+      "حال منصوب"
+     ],
+     "answer": 0,
+     "explain": "«جميل» خبر المبتدأ «الجو» مرفوع وعلامة رفعه الضمة (Predicate).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما إعراب الفاعل فى الجملة الفعلية؟",
+     "options": [
+      "مبنى على السكون",
+      "مرفوع دائمًا",
+      "مجرور دائمًا",
+      "منصوب دائمًا"
+     ],
+     "answer": 1,
+     "explain": "الفاعل مرفوع دائمًا: نجح الطالبُ، نجح الطالبان، نجح الطلابُ (Subject in the Nominative).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما إعراب المفعول به؟",
+     "options": [
+      "مجزوم",
+      "مرفوع",
+      "منصوب",
+      "مجرور"
+     ],
+     "answer": 2,
+     "explain": "المفعول به منصوب دائمًا: قرأتُ الكتابَ (Direct Object in the Accusative).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «فى البيتِ رجلٌ»، ما إعراب «رجلٌ»؟",
+     "options": [
+      "فاعل مرفوع",
+      "مفعول به",
+      "خبر مرفوع",
+      "مبتدأ مؤخر مرفوع"
+     ],
+     "answer": 3,
+     "explain": "شبه الجملة «فى البيت» خبر مقدم، و«رجل» مبتدأ مؤخر مرفوع (Fronted Predicate).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما نوع الخبر فى «الكتابُ على المكتبِ»؟",
+     "options": [
+      "خبر شبه جملة",
+      "خبر مفرد",
+      "خبر فعلى",
+      "خبر جملة"
+     ],
+     "answer": 0,
+     "explain": "«على المكتب» جار ومجرور فى محل رفع خبر، فهو خبر شبه جملة (Prepositional Predicate).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «إنّ الطالبَ مجتهدٌ»، ما إعراب «الطالبَ»؟",
+     "options": [
+      "خبر إنّ مرفوع",
+      "اسم إنّ منصوب",
+      "فاعل مرفوع",
+      "مبتدأ مرفوع"
+     ],
+     "answer": 1,
+     "explain": "«إنّ» تنصب الاسم وترفع الخبر، فالطالب اسم إنّ منصوب، ومجتهد خبرها مرفوع.",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "كيف يتبع النعت (الصفة) المنعوت؟",
+     "options": [
+      "فى المعنى فقط",
+      "لا يتبعه",
+      "فى الإعراب والتعريف والتنكير والتذكير والتأنيث",
+      "فى الإعراب فقط"
+     ],
+     "answer": 2,
+     "explain": "النعت يطابق المنعوت فى الإعراب والتعريف والتنكير والنوع والعدد: الطالبُ المجتهدُ (Adjective Agreement).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما إعراب الحال فى «عاد المسافرُ مسرورًا»؟",
+     "options": [
+      "مبنى",
+      "مرفوع",
+      "مجرور",
+      "منصوب"
+     ],
+     "answer": 3,
+     "explain": "«مسرورًا» حال منصوب يبين هيئة صاحب الحال عند وقوع الفعل (Circumstantial Accusative).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «عندى عشرون كتابًا»، ما إعراب «كتابًا»؟",
+     "options": [
+      "تمييز منصوب",
+      "خبر",
+      "مفعول به",
+      "حال"
+     ],
+     "answer": 0,
+     "explain": "«كتابًا» تمييز منصوب يوضح المقصود من العدد (Specification).",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    },
+    {
+     "q": "ما الجملة التى لا محل لها من الإعراب؟",
+     "options": [
+      "جملة جواب الشرط",
+      "الجملة الابتدائية فى أول الكلام",
+      "الجملة الواقعة خبرًا",
+      "جملة الصلة"
+     ],
+     "answer": 1,
+     "explain": "الجملة الابتدائية لا تسبقها جملة تُعرب محلها، فلا محل لها من الإعراب (Unattached Sentence).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "فى «جاء الذى نجح»، ما محل الجملة «نجح» من الإعراب؟",
+     "options": [
+      "فى محل نصب",
+      "فى محل جر",
+      "لا محل لها من الإعراب",
+      "فى محل رفع لأنها صلة الموصول"
+     ],
+     "answer": 2,
+     "explain": "جملة الصلة بعد الاسم الموصول لا محل لها من الإعراب، لأن الاسم الموصول نفسه يشغل الموقع الإعرابى.",
+     "source": "النحو الواضح — على الجارم ومصطفى أمين (دار المعارف)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-15",
+   "title": "بنية الجملة الإنجليزية",
+   "questions": [
+    {
+     "q": "ما تعريف الجملة البسيطة (Simple Sentence)؟",
+     "options": [
+      "جملتان مستقلتان",
+      "جملة بلا فعل",
+      "جملة تابعة فقط",
+      "جملة بها جملة مستقلة واحدة"
+     ],
+     "answer": 3,
+     "explain": "الجملة البسيطة تحتوى فكرة واحدة وجملة مستقلة واحدة، وقد تضم أكثر من فاعل أو فعل معطوف (Simple Sentence).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما تعريف الجملة المركبة بالعطف (Compound Sentence)؟",
+     "options": [
+      "جملتان مستقلتان تُربطان بحرف عطف أو فاصلة منقوطة",
+      "جملة بلا فاعل",
+      "جملة استفهامية",
+      "جملة تابعة فقط"
+     ],
+     "answer": 0,
+     "explain": "الجملة المركبة بالعطف تجمع جملتين مستقلتين بروابط مثل and وbut وor (Compound Sentence).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما تعريف الجملة المعقدة (Complex Sentence)؟",
+     "options": [
+      "جملة قصيرة",
+      "جملة مستقلة مع جملة تابعة أو أكثر",
+      "جملتان مستقلتان",
+      "جملة بلا فعل"
+     ],
+     "answer": 1,
+     "explain": "الجملة المعقدة تضم جملة رئيسية وجملة أو أكثر تابعة تبدأ بأدوات مثل because وalthough (Complex Sentence).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى مما يلى جملة كاملة (Complete Sentence)؟",
+     "options": [
+      "Finishing the report quickly.",
+      "Because the engineer finished.",
+      "The engineer finished the report.",
+      "When the report was finished."
+     ],
+     "answer": 2,
+     "explain": "الجملة الكاملة تحتاج فاعلًا وفعلًا رئيسيًا ومعنى تامًا، أما الباقى فجمل تابعة أو عبارات (Sentence Completeness).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بجملة مبتورة (Fragment)؟",
+     "options": [
+      "جملة استفهامية",
+      "جملة بها فاعل وفعل",
+      "جملة طويلة جدًا",
+      "جزء من جملة يُكتب كأنه جملة كاملة"
+     ],
+     "answer": 3,
+     "explain": "الجزء المبتور ينقصه فاعل أو فعل رئيسى أو معنى مكتمل (Sentence Fragment).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالجملة المتصلة خطأً (Run-on Sentence)؟",
+     "options": [
+      "جملتان مستقلتان تُوصلان بلا رابط أو ترقيم صحيح",
+      "جملة تابعة",
+      "جملة بلا فاعل",
+      "جملة طويلة صحيحة"
+     ],
+     "answer": 0,
+     "explain": "الوصل الخاطئ يربط جملتين مستقلتين بلا رابط أو علامة ترقيم مناسبة (Run-on).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بفاصلة الوصل الخاطئ (Comma Splice)؟",
+     "options": [
+      "استخدام الفاصلة بعد الظرف",
+      "ربط جملتين مستقلتين بفاصلة فقط",
+      "استخدام الفاصلة فى القائمة",
+      "حذف الفاصلة"
+     ],
+     "answer": 1,
+     "explain": "الفاصلة وحدها لا تصلح للربط بين جملتين مستقلتين؛ تُستخدم نقطة أو فاصلة منقوطة أو رابط (Comma Splice).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "أى الأدوات تبدأ جملة تابعة (Dependent Clause)؟",
+     "options": [
+      "but",
+      "and",
+      "because",
+      "or"
+     ],
+     "answer": 2,
+     "explain": "because أداة ربط تابعة تجعل الجملة غير قائمة بذاتها، بخلاف and وbut العاطفتين (Subordinating Conjunction).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما المقصود بالتوازى فى البناء (Parallel Structure)؟",
+     "options": [
+      "استخدام جمل طويلة",
+      "تكرار الكلمات نفسها",
+      "حذف الأفعال",
+      "استخدام صيغ نحوية متشابهة فى العناصر المعطوفة"
+     ],
+     "answer": 3,
+     "explain": "التوازى يجعل العناصر المعطوفة بالصيغة نفسها: reading, writing and speaking (Parallelism).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "أى الجمل صحيحة فى موضع المعدِّل (Modifier)؟",
+     "options": [
+      "Walking to the office, she saw the accident.",
+      "Walking to the office, the accident was seen by her.",
+      "The accident was seen walking to the office.",
+      "She walking to the office the accident saw."
+     ],
+     "answer": 0,
+     "explain": "المعدِّل يجب أن يصف الفاعل الفعلى، وإلا صار معلقًا (Dangling Modifier).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى ترتيب الكلمات؟",
+     "options": [
+      "Gave she him the report yesterday.",
+      "She gave him the report yesterday.",
+      "She him gave the report yesterday.",
+      "She gave yesterday him the report."
+     ],
+     "answer": 1,
+     "explain": "الترتيب القياسى: فاعل + فعل + مفعول غير مباشر + مفعول مباشر + ظرف الزمان (Word Order).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما الفرق بين الجملة التوصيلية المحددة وغير المحددة (Defining vs Non-defining)؟",
+     "options": [
+      "المحددة تبدأ بفاصلة",
+      "لا فرق بينهما",
+      "المحددة ضرورية لتحديد المعنى بلا فواصل، وغير المحددة إضافية بين فواصل",
+      "غير المحددة بلا فواصل"
+     ],
+     "answer": 2,
+     "explain": "The students who passed... تحدد مجموعة، أما The students, who passed,... فمعلومة إضافية عن الجميع (Relative Clauses).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما المقصود بالجملة الاستفهامية غير المباشرة؟",
+     "options": [
+      "تعجب",
+      "أمر",
+      "سؤال مباشر بعلامة استفهام",
+      "سؤال مضمّن داخل جملة بترتيب خبرى"
+     ],
+     "answer": 3,
+     "explain": "فى السؤال غير المباشر يعود ترتيب الجملة خبرىًا: He asked where the office was (Indirect Question).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الجمل بها خطأ فى المطابقة بين الفاعل والفعل؟",
+     "options": [
+      "The list of items are on the desk.",
+      "The list of items is on the desk.",
+      "The items are on the desk.",
+      "The list is on the desk."
+     ],
+     "answer": 0,
+     "explain": "الفاعل الحقيقى «list» مفرد فالفعل is، وعبارة of items لا تغيّر الفاعل (Subject–Verb Agreement).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما وظيفة النقطة (Full Stop) فى نهاية الجملة؟",
+     "options": [
+      "بدء جملة جديدة",
+      "إغلاق جملة خبرية تامة",
+      "التعبير عن التعجب",
+      "الفصل بين عناصر القائمة"
+     ],
+     "answer": 1,
+     "explain": "النقطة تُنهى الجملة الخبرية، ويبدأ بعدها حرف كبير (Full Stop).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    }
+   ]
+  },
+  {
+   "id": "grammar-16",
+   "title": "أخطاء شائعة فى الإنجليزية والترجمة",
+   "questions": [
+    {
+     "q": "ماذا تعنى كلمة «Actually» فى الإنجليزية؟",
+     "options": [
+      "مؤخرًا",
+      "حاليًا",
+      "فى الواقع",
+      "بالتأكيد"
+     ],
+     "answer": 2,
+     "explain": "Actually تعنى «فى الواقع/فعلًا»، وليس «حاليًا» التى تُترجم currently (False Friend).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما الترجمة الصحيحة لكلمة «eventually»؟",
+     "options": [
+      "أحيانًا",
+      "بالتأكيد",
+      "بشكل عاجل",
+      "فى النهاية/فى نهاية المطاف"
+     ],
+     "answer": 3,
+     "explain": "Eventually تعنى فى النهاية بعد سلسلة أحداث، وليست «عاجلًا» (False Friend).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "ما المقصود بكلمة «library»؟",
+     "options": [
+      "مكتبة عامة للإعارة والقراءة",
+      "مكتبة لبيع الكتب",
+      "مطبعة",
+      "مكتب عمل"
+     ],
+     "answer": 0,
+     "explain": "Library هى المكتبة العامة، أما مكتبة بيع الكتب فهى bookshop (False Friend).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى استخدام agree؟",
+     "options": [
+      "I am agreeing you.",
+      "I agree with you.",
+      "I am agree with you.",
+      "I agree you."
+     ],
+     "answer": 1,
+     "explain": "agree فعل لا يحتاج am، ويُتبع بحرف الجر with (Common Error).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى استخدام discuss؟",
+     "options": [
+      "We discussed on the plan.",
+      "We discussed about the plan.",
+      "We discussed the plan.",
+      "We discussed to the plan."
+     ],
+     "answer": 2,
+     "explain": "discuss فعل متعدٍ لا يحتاج about (Common Error).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى التعبير عن الزواج؟",
+     "options": [
+      "She is married for an engineer.",
+      "She married with an engineer.",
+      "She is married with an engineer.",
+      "She is married to an engineer."
+     ],
+     "answer": 3,
+     "explain": "الصيغة الصحيحة married to (Fixed Preposition).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى التعبير عن التقاط صورة؟",
+     "options": [
+      "He took a photo of the building.",
+      "He did a photo of the building.",
+      "He made a photo of the building.",
+      "He gave a photo of the building."
+     ],
+     "answer": 0,
+     "explain": "الصيغة الشائعة take a photo وليست make a photo (Collocation).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الصيغ صحيحة لكلمة information؟",
+     "options": [
+      "informations",
+      "information",
+      "an information",
+      "informations many"
+     ],
+     "answer": 1,
+     "explain": "information اسم غير معدود فلا يُجمع ولا يسبقه a (Uncountable Noun).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الصيغ صحيحة لكلمة advice؟",
+     "options": [
+      "an advice",
+      "advices many",
+      "advice",
+      "advices"
+     ],
+     "answer": 2,
+     "explain": "advice غير معدودة، ويُقال a piece of advice عند الحاجة للعدد (Uncountable Noun).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى استخدام since وfor؟",
+     "options": [
+      "I have lived here from two years.",
+      "I live here since two years.",
+      "I have lived here since two years.",
+      "I have lived here for two years."
+     ],
+     "answer": 3,
+     "explain": "for تُستخدم مع المدة، وsince مع نقطة البداية (for vs since).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى التعبير «فى الوقت نفسه»؟",
+     "options": [
+      "At the same time, we finished.",
+      "In the same time, we finished.",
+      "On the same time, we finished.",
+      "By the same time, we finished."
+     ],
+     "answer": 0,
+     "explain": "الصيغة الصحيحة at the same time (Fixed Phrase).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى استخدام depend؟",
+     "options": [
+      "It depends to the weather.",
+      "It depends on the weather.",
+      "It depends from the weather.",
+      "It depends of the weather."
+     ],
+     "answer": 1,
+     "explain": "depend تُتبع بـ on (Fixed Preposition).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة للتعبير عن العمر؟",
+     "options": [
+      "I have 30 years.",
+      "I have 30 years old.",
+      "I am 30 years old.",
+      "I am 30 years."
+     ],
+     "answer": 2,
+     "explain": "العمر يُعبَّر عنه بـ be + years old، وليس بـ have (Age Expression).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    },
+    {
+     "q": "ما الترجمة الصحيحة لـ «بصراحة» فى السياق الرسمى؟",
+     "options": [
+      "Currently",
+      "Actually",
+      "Eventually",
+      "Honestly/frankly"
+     ],
+     "answer": 3,
+     "explain": "«بصراحة» تُترجم honestly أو frankly، أما actually فمعناها «فى الواقع» (Translation Choice).",
+     "source": "Cambridge Grammar of English (Cambridge University Press)"
+    },
+    {
+     "q": "أى الجمل صحيحة فى استخدام explain؟",
+     "options": [
+      "He explained the problem to me.",
+      "He explained to me the problem yesterday.",
+      "He explained me about the problem.",
+      "He explained me the problem."
+     ],
+     "answer": 0,
+     "explain": "explain تُتبع بـ to قبل المستفيد: explain something to someone (Verb Pattern).",
+     "source": "Swan, M. — Practical English Usage (Oxford University Press)"
+    }
+   ]
+  },
+  {
+   "id": "grammar-17",
+   "title": "الكتابة الأكاديمية والمقال",
+   "questions": [
+    {
+     "q": "ما العناصر الأساسية للفقرة الجيدة؟",
+     "options": [
+      "جمل طويلة بلا ترابط",
+      "جملة موضوعية ثم جمل داعمة ثم خاتمة",
+      "قائمة نقاط بلا شرح",
+      "عنوان فقط"
+     ],
+     "answer": 1,
+     "explain": "الفقرة تبدأ بجملة موضوعية تحدد الفكرة، وتدعمها جمل تفصيلية وتُختم بجملة رابطة (Paragraph Structure).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالجملة الموضوعية (Topic Sentence)؟",
+     "options": [
+      "العنوان",
+      "جملة الاقتباس",
+      "الجملة التى تحدد الفكرة الرئيسية للفقرة",
+      "آخر جملة فى الفقرة"
+     ],
+     "answer": 2,
+     "explain": "الجملة الموضوعية تحدد ما ستناقشه الفقرة وتأتى عادة فى بدايتها (Topic Sentence).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "أين توضع أطروحة المقال (Thesis Statement) عادة؟",
+     "options": [
+      "فى وسط العرض",
+      "فى الخاتمة",
+      "فى العنوان",
+      "فى نهاية المقدمة"
+     ],
+     "answer": 3,
+     "explain": "الأطروحة تُعلن الموقف أو الفكرة الرئيسية فى نهاية المقدمة وتُبنى عليها بقية المقال (Thesis Statement).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما وظيفة الاقتباس الموثق؟",
+     "options": [
+      "دعم الفكرة بمصدر موثوق مع نسبة القول لصاحبه",
+      "زيادة عدد الكلمات",
+      "تزيين النص",
+      "إخفاء رأى الكاتب"
+     ],
+     "answer": 0,
+     "explain": "الاقتباس الموثق يقوّى الحجة ويحفظ الأمانة العلمية (Citation).",
+     "source": "APA — Publication Manual of the American Psychological Association"
+    },
+    {
+     "q": "كيف يُوثَّق مصدر بنظام APA داخل النص؟",
+     "options": [
+      "بذكر العنوان فقط",
+      "بذكر اسم المؤلف والسنة",
+      "بلا توثيق",
+      "بذكر رقم الصفحة فقط"
+     ],
+     "answer": 1,
+     "explain": "APA يستخدم (المؤلف، السنة) داخل النص مع قائمة مراجع فى النهاية (In-text Citation).",
+     "source": "APA — Publication Manual of the American Psychological Association"
+    },
+    {
+     "q": "لماذا تُستبعد العامية من الكتابة الأكاديمية؟",
+     "options": [
+      "لأنها أطول",
+      "لأنها تمنع الاقتباس",
+      "لأنها تقلل الرسمية والاتساق وتضعف الدقة",
+      "لأنها أصعب قراءة"
+     ],
+     "answer": 2,
+     "explain": "الأكاديمى يحتاج مستوى لغة موحدًا دقيقًا، والعامية تُربك الاتساق (Academic Register).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالسرقة الأدبية (Plagiarism)؟",
+     "options": [
+      "إعادة الصياغة مع الإسناد",
+      "ذكر المصدر",
+      "الاقتباس الموثق",
+      "نقل نص أو فكرة دون إسناد"
+     ],
+     "answer": 3,
+     "explain": "السرقة الأدبية تشمل النقل الحرفى أو إعادة الصياغة دون إسناد (Plagiarism).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما الترتيب المنطقى للمقال؟",
+     "options": [
+      "مقدمة ثم عرض ثم خاتمة",
+      "خاتمة ثم عرض ثم مقدمة",
+      "مقدمة وخاتمة بلا عرض",
+      "عرض فقط"
+     ],
+     "answer": 0,
+     "explain": "المقال يبنى على مقدمة تحدد الأطروحة، وعرض يدعمها، وخاتمة تلخص وتختم (Essay Structure).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالحشو (Wordiness) فى الكتابة؟",
+     "options": [
+      "الاستشهاد بمصدر",
+      "استخدام كلمات زائدة لا تضيف معنى",
+      "استخدام أمثلة",
+      "استخدام مصطلحات"
+     ],
+     "answer": 1,
+     "explain": "الحشو يطيل النص ويُضعف الوضوح، ويُعالج بالاختصار (Conciseness).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما أفضل طريقة لربط الفقرات؟",
+     "options": [
+      "بدء كل فقرة بكلمة جديدة",
+      "تكرار العنوان",
+      "استخدام روابط وأدوات إحالة تعيد الفكرة السابقة",
+      "حذف الخاتمة"
+     ],
+     "answer": 2,
+     "explain": "الروابط والإحالة (this, these, therefore) تحفظ التماسك بين الفقرات (Cohesion).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا تُراجَع المسودة قبل التسليم؟",
+     "options": [
+      "لحذف المصادر",
+      "لزيادة عدد الصفحات",
+      "لتغيير العنوان",
+      "لكشف أخطاء اللغة والترابط والمنطق"
+     ],
+     "answer": 3,
+     "explain": "المراجعة تكشف الأخطاء وتحسّن البنية والأسلوب (Draft Review).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالمصدر الأولى (Primary Source)؟",
+     "options": [
+      "مصدر أصلى كالتقرير أو الوثيقة الأصلية أو البيانات المباشرة",
+      "ملخص كتاب",
+      "مقال يعرض مصادر أخرى",
+      "رأى شخصى"
+     ],
+     "answer": 0,
+     "explain": "المصدر الأولى يعرض المعلومة من أصلها، والثانوى يعيد عرضها (Primary vs Secondary Source).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "كيف يُكتب عنوان المقال الأكاديمى؟",
+     "options": [
+      "طويل جدًا وشامل",
+      "محدد وموجز يعكس موضوع المقال",
+      "بلا عنوان",
+      "سؤال بلاغى دائمًا"
+     ],
+     "answer": 1,
+     "explain": "العنوان الجيد دقيق وموجز ويوجه القارئ للموضوع (Title).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "ما المقصود بالموضوعية فى الكتابة الأكاديمية؟",
+     "options": [
+      "إهمال الأدلة",
+      "استخدام العامية",
+      "عرض الحجج بالأدلة وتجنب اللغة العاطفية",
+      "إخفاء المصادر"
+     ],
+     "answer": 2,
+     "explain": "الموضوعية تعنى الاعتماد على الأدلة والتحليل لا على الانفعال (Objectivity).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    },
+    {
+     "q": "لماذا تُستخدم الأمثلة فى العرض؟",
+     "options": [
+      "لزيادة عدد الكلمات",
+      "لإخفاء الرأى",
+      "لتغيير الموضوع",
+      "لتوضيح الفكرة وتقويتها بدليل ملموس"
+     ],
+     "answer": 3,
+     "explain": "الأمثلة تحوّل الفكرة المجردة إلى دليل مفهوم (Illustration).",
+     "source": "Purdue OWL — Sentence structure and mechanics · owl.purdue.edu"
+    }
+   ]
+  },
+  {
+   "id": "grammar-18",
+   "title": "الفصحى والعامية واللغة الرسمية",
+   "questions": [
+    {
+     "q": "أى المستويين أنسب للتقارير الرسمية؟",
+     "options": [
+      "الفصحى",
+      "مزيج عشوائى",
+      "العامية",
+      "اللغة الأجنبية"
+     ],
+     "answer": 0,
+     "explain": "الفصحى هى المستوى الرسمى فى الكتابة الإدارية والأكاديمية (Formal Register).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «ما فيش»؟",
+     "options": [
+      "ما كان",
+      "لا يوجد",
+      "ماكو",
+      "مش موجود"
+     ],
+     "answer": 1,
+     "explain": "«لا يوجد» هى الصياغة الفصيحة المناسبة للكتابة الرسمية (Colloquial to Standard).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «عايز»؟",
+     "options": [
+      "أشترى",
+      "أحب",
+      "أريد",
+      "أطلب"
+     ],
+     "answer": 2,
+     "explain": "«أريد» هى المقابل الفصيح لـ «عايز» فى الكتابة الرسمية.",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «كده»؟",
+     "options": [
+      "كذلك فقط",
+      "كذا وكذا",
+      "هناك",
+      "هكذا"
+     ],
+     "answer": 3,
+     "explain": "«هكذا» هى الصياغة الفصيحة لـ «كده» (Demonstrative Adverb).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «بس»؟",
+     "options": [
+      "لكن",
+      "حتى",
+      "ثم",
+      "بل"
+     ],
+     "answer": 0,
+     "explain": "«بس» فى العامية بمعنى «لكن» فى الفصحى (Contrast).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «زي» فى «زي الفل»؟",
+     "options": [
+      "قليل",
+      "مثل",
+      "أكثر",
+      "أحسن"
+     ],
+     "answer": 1,
+     "explain": "«زي» بمعنى «مثل» فى الفصحى (Comparison).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «حاجة»؟",
+     "options": [
+      "مادة",
+      "حاجة ماسة",
+      "شيء",
+      "حقيبة"
+     ],
+     "answer": 2,
+     "explain": "«حاجة» العامية تقابل «شيء» فى الفصحى (Noun).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «دلوقتى»؟",
+     "options": [
+      "اليوم",
+      "بعدين",
+      "قريبًا",
+      "الآن"
+     ],
+     "answer": 3,
+     "explain": "«دلوقتى» تعنى «الآن» فى الفصحى (Time Adverb).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «مش» فى «مش موجود»؟",
+     "options": [
+      "ليس",
+      "لا",
+      "لم",
+      "لن"
+     ],
+     "answer": 0,
+     "explain": "«مش» أداة نفي، ويقابلها «ليس» أو «لا» بحسب التركيب (Negation).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "ما المقابل الفصيح لـ «كتير»؟",
+     "options": [
+      "قليل",
+      "كثير",
+      "كبير",
+      "أكثر"
+     ],
+     "answer": 1,
+     "explain": "«كتير» تعنى «كثيرًا» فى الفصحى (Quantity).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "متى يجوز استخدام العامية فى نص رسمى؟",
+     "options": [
+      "فى العناوين",
+      "فى المقدمة",
+      "عند نقل كلام مباشر بين علامتى تنصيص",
+      "فى الخاتمة"
+     ],
+     "answer": 2,
+     "explain": "العامية تُستخدم داخل اقتباس مباشر لنقل الكلام كما قيل، خارج ذلك تُستبدل بالفصحى (Direct Quotation).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    },
+    {
+     "q": "ما أثر خلط الفصحى والعامية فى التقرير نفسه؟",
+     "options": [
+      "إطالة النص فقط",
+      "زيادة الوضوح",
+      "تحسين الأسلوب",
+      "ضعف الاتساق وإرباك القارئ"
+     ],
+     "answer": 3,
+     "explain": "الاتساق فى المستوى اللغوى شرط للوضوح والاحتراف (Register Consistency).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    },
+    {
+     "q": "أى الصياغات أنسب فى مخاطبة جهة رسمية؟",
+     "options": [
+      "سيادتكم",
+      "أنت",
+      "حضرتك",
+      "إنتوا"
+     ],
+     "answer": 0,
+     "explain": "«سيادتكم» صيغة رسمية معتمدة فى المخاطبة الرسمية (Formal Address).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    },
+    {
+     "q": "أى مما يلى أسلوب غير مناسب فى تقرير رسمى؟",
+     "options": [
+      "ذكر الأرقام والمصادر",
+      "المبالغة العاطفية والتحذير بلا دليل",
+      "الاستنتاج من البيانات",
+      "الترتيب المنطقى"
+     ],
+     "answer": 1,
+     "explain": "التقارير تحتاج لغة محايدة مبنية على الأدلة لا على الانفعال (Neutral Tone).",
+     "source": "مجمع اللغة العربية — قواعد الإملاء والترقيم · alajamy.com"
+    },
+    {
+     "q": "أى الجملتين أفصح فى الكتابة الرسمية؟",
+     "options": [
+      "الفحص اتعمل",
+      "قمنا بإجراء الفحص",
+      "أجرينا الفحص",
+      "عملنا الفحص بتاعنا"
+     ],
+     "answer": 2,
+     "explain": "«أجرينا الفحص» مباشرة وأفصح من الصيغ المطولة أو العامية (Concision and Register).",
+     "source": "الغلايينى، مصطفى — جامع الدروس العربية (المكتبة العصرية)"
+    }
+   ]
   }
  ],
  "desc": "قواعد عملية للعربية والإنجليزية بأمثلة وتصحيح الأخطاء الشائعة.",

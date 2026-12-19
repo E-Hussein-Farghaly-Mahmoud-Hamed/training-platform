@@ -1491,6 +1491,936 @@
      "source": "WHO — Child injury prevention · who.int"
     }
    ]
+  },
+  {
+   "id": "general-14",
+   "title": "اختراعات واكتشافات",
+   "questions": [
+    {
+     "q": "من يُنسب إليه تطوير المصباح الكهربائى العملى القابل للاستخدام التجارى؟",
+     "options": [
+      "توماس إديسون",
+      "نيكولا تسلا",
+      "جيمس وات",
+      "ألكسندر جراهام بيل"
+     ],
+     "answer": 0,
+     "explain": "إديسون طوّر مصباحًا عمليًا بفتيلة كربونية وشبكة توزيع كهرباء فى السبعينيات من القرن التاسع عشر (Incandescent Lamp).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من صاغ قوانين الحركة والجذب العام؟",
+     "options": [
+      "كبلر",
+      "إسحاق نيوتن",
+      "ألبرت أينشتاين",
+      "جاليليو"
+     ],
+     "answer": 1,
+     "explain": "نيوتن صاغ قوانين الحركة الثلاثة وقانون الجذب العام فى القرن السابع عشر (Newtonian Mechanics).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من اكتشف البنسلين؟",
+     "options": [
+      "إدوارد جينر",
+      "روبرت كوخ",
+      "ألكسندر فليمنج",
+      "لويس باستور"
+     ],
+     "answer": 2,
+     "explain": "فليمنج لاحظ أثر فطر البنيسيليوم على البكتيريا عام 1928، وهو بداية عصر المضادات الحيوية (Penicillin).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "من يُنسب إليه اختراع الهاتف؟",
+     "options": [
+      "صامويل مورس",
+      "توماس إديسون",
+      "نيكولا تسلا",
+      "ألكسندر جراهام بيل"
+     ],
+     "answer": 3,
+     "explain": "بيل حصل على براءة اختراع الهاتف عام 1876، مع مساهمات متنازع عليها لتسلا وجراى (Telephone).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من طوّر أول لقاح فعّال لشلل الأطفال؟",
+     "options": [
+      "جوناس سالك",
+      "روبرت كوخ",
+      "ألكسندر فليمنج",
+      "لويس باستور"
+     ],
+     "answer": 0,
+     "explain": "سالك طوّر اللقاح المعطّل عام 1955، وتلاه لقاح سابين الفموى (Polio Vaccine).",
+     "source": "World Health Organization · who.int"
+    },
+    {
+     "q": "من اكتشف الأشعة السينية (X-rays)؟",
+     "options": [
+      "إنريكو فيرمى",
+      "فيلهلم رونتجن",
+      "مارى كورى",
+      "نيلز بور"
+     ],
+     "answer": 1,
+     "explain": "رونتجن اكتشف الأشعة السينية عام 1895 وحصل على أول جائزة نوبل فى الفيزياء (X-rays).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "من يُنسب إليه اختراع الديناميت وإنشاء جائزة نوبل؟",
+     "options": [
+      "مايكل فاراداى",
+      "جون دالتون",
+      "ألفريد نوبل",
+      "ألفريد فيجنر"
+     ],
+     "answer": 2,
+     "explain": "ألفريد نوبل اخترع الديناميت وأوصى بثروته لجوائز نوبل (Dynamite and Nobel Prizes).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "من وضع الأساس الرياضى لما يُعرف بآلة تورينج ونظرية الحوسبة؟",
+     "options": [
+      "كلود شانون",
+      "جون فون نويمان",
+      "تشارلز باباج",
+      "آلان تورينج"
+     ],
+     "answer": 3,
+     "explain": "تورينج قدّم نموذج «آلة تورينج» عام 1936، وهو أساس نظرى للحوسبة (Theory of Computation).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من ساهم فى كشف بنية الحلزون المزدوج للـ DNA عام 1953؟",
+     "options": [
+      "واتسون وكريك",
+      "هوك ودالتون",
+      "مندل وداروين",
+      "باستور وكوخ"
+     ],
+     "answer": 0,
+     "explain": "جيمس واتسون وفرانسيس كريك نشرا النموذج عام 1953 اعتمادًا على صور روزاليند فرانكلين وأعمال أخرى (DNA Structure).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "من يُنسب إليه أول اتصال راديوى عبر المحيط الأطلسى؟",
+     "options": [
+      "نيكولا تسلا",
+      "جولييلمو ماركونى",
+      "ألكسندر بيل",
+      "توماس إديسون"
+     ],
+     "answer": 1,
+     "explain": "ماركونى أرسل إشارة راديوية عبر الأطلسى عام 1901، وحصل على نوبل فى الفيزياء 1909 (Radio).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "من أجرى تجارب الطائرة الورقية فى العواصف لدراسة الكهرباء؟",
+     "options": [
+      "أليساندرو فولتا",
+      "مايكل فاراداى",
+      "بنجامين فرانكلين",
+      "جيمس كلارك ماكسويل"
+     ],
+     "answer": 2,
+     "explain": "فرانكلين درس الشحنات الكهربائية فى العواصف، وارتبط اسمه بمصطلحات الشحنات الموجبة والسالبة (Electricity).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من يُنسب إليه تطوير أول مجهر يكشف الكائنات الدقيقة؟",
+     "options": [
+      "لويس باستور",
+      "روبرت كوخ",
+      "روبرت هوك",
+      "أنتونى فان ليوفنهوك"
+     ],
+     "answer": 3,
+     "explain": "ليوفنهوك صنع مجاهر قوية ورصد الكائنات الدقيقة فى القرن السابع عشر (Microscope).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من أثبت أن مرض الإسقربوط مرتبط بالغذاء ويمكن علاجه بالحمضيات؟",
+     "options": [
+      "جيمس ليند",
+      "لويس باستور",
+      "إدوارد جينر",
+      "روبرت كوخ"
+     ],
+     "answer": 0,
+     "explain": "ليند أجرى تجربة مقارنة على البحارة عام 1747، وهى من أوائل التجارب السريرية المنضبطة (Scurvy Trial).",
+     "source": "James Lind — A Treatise of the Scurvy (1753) · rcpe.ac.uk"
+    },
+    {
+     "q": "من يُنسب إليه تطوير شفرة التلغراف الكهربائى؟",
+     "options": [
+      "ألكسندر بيل",
+      "صامويل مورس",
+      "جولييلمو ماركونى",
+      "توماس إديسون"
+     ],
+     "answer": 1,
+     "explain": "مورس طوّر شفرة النقاط والشرطات التى حملت اسمه (Morse Code).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من اكتشف ظاهرة الحث الكهرومغناطيسى؟",
+     "options": [
+      "جيمس وات",
+      "أندريه مارى أمبير",
+      "مايكل فاراداى",
+      "نيكولا تسلا"
+     ],
+     "answer": 2,
+     "explain": "فاراداى اكتشف الحث الكهرومغناطيسى عام 1831، وهو أساس المولدات والمحركات الكهربائية (Electromagnetic Induction).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    }
+   ]
+  },
+  {
+   "id": "general-15",
+   "title": "أعلام وشخصيات مؤثرة",
+   "questions": [
+    {
+     "q": "من صاحب نظرية النسبية؟",
+     "options": [
+      "نيلز بور",
+      "إسحاق نيوتن",
+      "ماكس بلانك",
+      "ألبرت أينشتاين"
+     ],
+     "answer": 3,
+     "explain": "أينشتاين قدّم النسبية الخاصة (1905) والعامة (1915)، وحصل على نوبل فى الفيزياء 1921 (Relativity).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "من أول رئيس لمصر بعد ثورة 1952؟",
+     "options": [
+      "محمد نجيب",
+      "جمال عبد الناصر",
+      "أنور السادات",
+      "حسنى مبارك"
+     ],
+     "answer": 0,
+     "explain": "محمد نجيب تولى الرئاسة بعد الثورة، وتلاه جمال عبد الناصر (Egyptian Presidency).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من قاد حركة الوفد المصرى فى ثورة 1919؟",
+     "options": [
+      "محمد فريد",
+      "سعد زغلول",
+      "مصطفى كامل",
+      "أحمد عرابى"
+     ],
+     "answer": 1,
+     "explain": "سعد زغلول قاد الوفد المصرى وحركة 1919، وصار رئيس الوزراء لاحقًا (Egyptian National Movement).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من أول امرأة تفوز بجائزة نوبل؟",
+     "options": [
+      "دوروثى هودجكين",
+      "روزاليند فرانكلين",
+      "مارى كورى",
+      "أدا لوفلايس"
+     ],
+     "answer": 2,
+     "explain": "مارى كورى فازت بنوبل فى الفيزياء 1903 ثم الكيمياء 1911 (Marie Curie).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "فى أى مجال اشتهر محمد بن موسى الخوارزمى؟",
+     "options": [
+      "الطب",
+      "الشعر",
+      "الفلك فقط",
+      "الرياضيات والخوارزميات"
+     ],
+     "answer": 3,
+     "explain": "الخوارزمى أسهم فى الجبر والخوارزميات، ومن اسمه اشتُق مصطلح algorithm (Al-Khwarizmi).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من قاد النضال ضد نظام الفصل العنصرى فى جنوب أفريقيا وأصبح رئيسًا لها؟",
+     "options": [
+      "نيلسون مانديلا",
+      "ديزموند توتو",
+      "كواكى نكروما",
+      "روبرت موغابى"
+     ],
+     "answer": 0,
+     "explain": "مانديلا قاد النضال وسُجن 27 عامًا ثم صار رئيسًا 1994 وحصل على نوبل للسلام 1993 (Nelson Mandela).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "من قاد حركة الاستقلال الهندية بالمقاومة السلمية؟",
+     "options": [
+      "أمبركار",
+      "المهاتما غاندى",
+      "محمد على جناح",
+      "جواهر لال نهرو"
+     ],
+     "answer": 1,
+     "explain": "غاندى قاد العصيان المدنى واللاعنف فى حركة الاستقلال الهندية (Mahatma Gandhi).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "فى أى مجال اشتهر الدكتور مجدى يعقوب؟",
+     "options": [
+      "الاقتصاد",
+      "الفيزياء",
+      "جراحة القلب",
+      "الكيمياء"
+     ],
+     "answer": 2,
+     "explain": "مجدى يعقوب جراح قلب مصرى عالمى، عمل فى بريطانيا واشتهر بجراحات قلب الأطفال (Cardiac Surgery).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من أول امرأة تتولى رئاسة الوزراء فى بريطانيا؟",
+     "options": [
+      "أنجيلا ميركل",
+      "تيريزا ماى",
+      "إليزابيث الثانية",
+      "مارجريت تاتشر"
+     ],
+     "answer": 3,
+     "explain": "تاتشر تولت رئاسة الوزراء 1979–1990 (Margaret Thatcher).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من صاحب نظرية التطور بالانتخاب الطبيعى؟",
+     "options": [
+      "تشارلز داروين",
+      "كارل لينيوس",
+      "جريجور مندل",
+      "لويس باستور"
+     ],
+     "answer": 0,
+     "explain": "داروين طرح نظرية التطور بالانتخاب الطبيعى فى «أصل الأنواع» 1859 (Natural Selection).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من القائد المسلم الذى استعاد القدس فى معركة حطين؟",
+     "options": [
+      "نور الدين زنكى",
+      "صلاح الدين الأيوبى",
+      "قطز",
+      "بيبرس"
+     ],
+     "answer": 1,
+     "explain": "صلاح الدين الأيوبى انتصر فى حطين 1187 واستعاد القدس (Battle of Hattin).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "فى أى مجال برز أحمد زويل؟",
+     "options": [
+      "الهندسة المدنية",
+      "الطب",
+      "الكيمياء (كيمياء الفيمتو)",
+      "الفيزياء الفلكية"
+     ],
+     "answer": 2,
+     "explain": "أحمد زويل حصل على نوبل فى الكيمياء 1999 عن تقنية الفيمتوثانية (Femtochemistry).",
+     "source": "Nobel Prize — Laureates and prizes · nobelprize.org"
+    },
+    {
+     "q": "من مؤسس علم النفس التحليلى؟",
+     "options": [
+      "جان بياجيه",
+      "إيفان بافلوف",
+      "بى إف سكينر",
+      "سيجموند فرويد"
+     ],
+     "answer": 3,
+     "explain": "فرويد أسس التحليل النفسى، وله مساهمات مثيرة للجدل لكنها مؤثرة فى علم النفس (Psychoanalysis).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من الموسيقار المصرى الملقب بـ«موسيقار الأجيال»؟",
+     "options": [
+      "محمد عبد الوهاب",
+      "رياض السنباطى",
+      "سيد درويش",
+      "بليغ حمدى"
+     ],
+     "answer": 0,
+     "explain": "محمد عبد الوهاب لُقّب بموسيقار الأجيال وأسهم فى تطوير الموسيقى العربية (Egyptian Music).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "من العالم المسلم الذى وضع أسس علم البصريات فى كتاب «المناظر»؟",
+     "options": [
+      "ابن سينا",
+      "الحسن بن الهيثم",
+      "ابن رشد",
+      "الخوارزمى"
+     ],
+     "answer": 1,
+     "explain": "ابن الهيثم درس الإبصار والضوء تجريبيًا فى «المناظر»، وأثّر فى العلم الأوروبى (Optics).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    }
+   ]
+  },
+  {
+   "id": "general-16",
+   "title": "مدن وعواصم ومعالم",
+   "questions": [
+    {
+     "q": "ما عاصمة اليابان؟",
+     "options": [
+      "كيوتو",
+      "أوساكا",
+      "طوكيو",
+      "ناجويا"
+     ],
+     "answer": 2,
+     "explain": "طوكيو هى عاصمة اليابان وأكبر مدنها (Tokyo).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما عاصمة البرازيل؟",
+     "options": [
+      "ريو دى جانيرو",
+      "ساو باولو",
+      "سالفادور",
+      "برازيليا"
+     ],
+     "answer": 3,
+     "explain": "برازيليا هى العاصمة منذ 1960، وليست ريو دى جانيرو (Brasília).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما عاصمة أستراليا؟",
+     "options": [
+      "كانبرا",
+      "سيدنى",
+      "ملبورن",
+      "بيرث"
+     ],
+     "answer": 0,
+     "explain": "كانبرا هى العاصمة، أما سيدنى فالمدينة الأكبر (Canberra).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما عاصمة تركيا؟",
+     "options": [
+      "إزمير",
+      "أنقرة",
+      "إسطنبول",
+      "بورصة"
+     ],
+     "answer": 1,
+     "explain": "أنقرة هى العاصمة، وإسطنبول المدينة الأكبر (Ankara).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما عاصمة كندا؟",
+     "options": [
+      "مونتريال",
+      "فانكوفر",
+      "أوتاوا",
+      "تورنتو"
+     ],
+     "answer": 2,
+     "explain": "أوتاوا هى العاصمة الفيدرالية، وتورونتو المدينة الأكبر (Ottawa).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما عاصمة الأردن؟",
+     "options": [
+      "الزرقاء",
+      "إربد",
+      "العقبة",
+      "عمّان"
+     ],
+     "answer": 3,
+     "explain": "عمّان هى عاصمة الأردن وأكبر مدنه (Amman).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "فى أى مدينة يقع برج إيفل؟",
+     "options": [
+      "باريس",
+      "مارسيليا",
+      "ليون",
+      "نيس"
+     ],
+     "answer": 0,
+     "explain": "برج إيفل فى باريس، وشُيّد للمعرض العالمى 1889 (Eiffel Tower).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "فى أى مدينة يقع الكولوسيوم؟",
+     "options": [
+      "مدريد",
+      "روما",
+      "إسطنبول",
+      "أثينا"
+     ],
+     "answer": 1,
+     "explain": "الكولوسيوم فى روما، وهو مدرج رومانى قديم (Colosseum).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "فى أى دولة يقع تاج محل؟",
+     "options": [
+      "باكستان",
+      "نيبال",
+      "الهند",
+      "بنغلاديش"
+     ],
+     "answer": 2,
+     "explain": "تاج محل فى أجرا بالهند، وشُيّد كضريح (Taj Mahal).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما عاصمة إسبانيا؟",
+     "options": [
+      "إشبيلية",
+      "برشلونة",
+      "فالنسيا",
+      "مدريد"
+     ],
+     "answer": 3,
+     "explain": "مدريد هى العاصمة، وبرشلونة عاصمة إقليم كتالونيا (Madrid).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما عاصمة ألمانيا؟",
+     "options": [
+      "برلين",
+      "ميونخ",
+      "فرانكفورت",
+      "هامبورغ"
+     ],
+     "answer": 0,
+     "explain": "برلين هى العاصمة منذ إعادة التوحيد 1990 (Berlin).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما المدينة التى تُعد العاصمة الإدارية لجنوب أفريقيا؟",
+     "options": [
+      "جوهانسبرغ",
+      "بريتوريا",
+      "ديربان",
+      "كيب تاون"
+     ],
+     "answer": 1,
+     "explain": "بريتوريا العاصمة الإدارية، وكيب تاون التشريعية، وبلومفونتين القضائية (South Africa Capitals).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "بماذا تشتهر مدينة الأقصر؟",
+     "options": [
+      "الموانئ الكبرى",
+      "الصناعات الثقيلة",
+      "معابد ومقابر فرعونية",
+      "الغابات"
+     ],
+     "answer": 2,
+     "explain": "الأقصر تضم معابد الكرنك والأقصر ومقابر وادى الملوك (Luxor).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما عاصمة السعودية؟",
+     "options": [
+      "مكة المكرمة",
+      "جدة",
+      "الدمام",
+      "الرياض"
+     ],
+     "answer": 3,
+     "explain": "الرياض هى العاصمة، وجدة المدينة الاقتصادية الرئيسية (Riyadh).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "فى أى قارة تقع مدينة لشبونة؟",
+     "options": [
+      "أوروبا",
+      "أفريقيا",
+      "آسيا",
+      "أمريكا الجنوبية"
+     ],
+     "answer": 0,
+     "explain": "لشبونة عاصمة البرتغال وتقع فى جنوب أوروبا (Lisbon).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    }
+   ]
+  },
+  {
+   "id": "general-17",
+   "title": "أرقام ومقاييس فى العالم",
+   "questions": [
+    {
+     "q": "ما أكبر دولة فى العالم من حيث المساحة؟",
+     "options": [
+      "كندا",
+      "روسيا",
+      "الولايات المتحدة",
+      "الصين"
+     ],
+     "answer": 1,
+     "explain": "روسيا أكبر دولة مساحة، وتليها كندا ثم الصين والولايات المتحدة (Largest Country by Area).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أصغر دولة فى العالم مساحة وسكانًا؟",
+     "options": [
+      "موناكو",
+      "مالطا",
+      "الفاتيكان",
+      "سان مارينو"
+     ],
+     "answer": 2,
+     "explain": "دولة الفاتيكان أصغر دولة فى العالم (Vatican City).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أكبر صحراء حارة فى العالم؟",
+     "options": [
+      "صحراء كالاهارى",
+      "صحراء العرب",
+      "صحراء جوبى",
+      "الصحراء الكبرى"
+     ],
+     "answer": 3,
+     "explain": "الصحراء الكبرى فى شمال أفريقيا هى أكبر صحراء حارة (Sahara).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أعلى قمة جبلية فى العالم؟",
+     "options": [
+      "إيفرست",
+      "مونت بلانك",
+      "كيه تو",
+      "كانشنجونجا"
+     ],
+     "answer": 0,
+     "explain": "قمة إيفرست فى سلسلة الهيمالايا هى الأعلى فوق سطح البحر (Mount Everest).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أعمق خندق محيطى معروف؟",
+     "options": [
+      "خندق جاوة",
+      "خندق ماريانا",
+      "خندق تونجا",
+      "خندق بورتوريكو"
+     ],
+     "answer": 1,
+     "explain": "خندق ماريانا فى المحيط الهادئ هو الأعمق المعروف (Mariana Trench).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أكبر غابة مطيرة استوائية فى العالم؟",
+     "options": [
+      "الكونغو",
+      "غينيا الجديدة",
+      "أمازون",
+      "بورنيو"
+     ],
+     "answer": 2,
+     "explain": "غابة الأمازون أكبر الغابات المطيرة الاستوائية مساحة (Amazon Rainforest).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أطول سلسلة جبال قارية فى العالم؟",
+     "options": [
+      "الألب",
+      "روكى",
+      "الهيمالايا",
+      "الأنديز"
+     ],
+     "answer": 3,
+     "explain": "سلسلة الأنديز فى أمريكا الجنوبية هى الأطول قاريًا (Andes).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أصغر قارة فى العالم مساحة؟",
+     "options": [
+      "أستراليا",
+      "أوروبا",
+      "أنتاركتيكا",
+      "أمريكا الجنوبية"
+     ],
+     "answer": 0,
+     "explain": "أستراليا أصغر القارات مساحة (Australia).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أكبر دولة عربية من حيث المساحة؟",
+     "options": [
+      "السودان",
+      "الجزائر",
+      "ليبيا",
+      "السعودية"
+     ],
+     "answer": 1,
+     "explain": "الجزائر أكبر الدول العربية مساحة، وتليها السعودية ثم السودان وليبيا (Largest Arab Country).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "كم عدد القارات فى العالم وفق التقسيم الشائع؟",
+     "options": [
+      "8",
+      "6",
+      "7",
+      "5"
+     ],
+     "answer": 2,
+     "explain": "التقسيم الشائع سبع قارات: آسيا وأفريقيا وأوروبا وأمريكا الشمالية وأمريكا الجنوبية وأستراليا وأنتاركتيكا (Continents).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أكبر جزيرة فى البحر المتوسط؟",
+     "options": [
+      "سردينيا",
+      "كريت",
+      "قبرص",
+      "صقلية"
+     ],
+     "answer": 3,
+     "explain": "صقلية أكبر جزر البحر المتوسط (Sicily).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أكبر بحيرة عذبة فى العالم من حيث المساحة؟",
+     "options": [
+      "بحيرة سوبيريور",
+      "بحيرة ميشيغان",
+      "بحيرة فيكتوريا",
+      "بحيرة بايكال"
+     ],
+     "answer": 0,
+     "explain": "بحيرة سوبيريور أكبر البحيرات العذبة مساحة، وبايكال الأعمق والأكبر حجمًا (Lake Superior).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما الدولة الأكثر سكانًا فى العالم حاليًا؟",
+     "options": [
+      "إندونيسيا",
+      "الهند",
+      "الولايات المتحدة",
+      "الصين"
+     ],
+     "answer": 1,
+     "explain": "تجاوزت الهند الصين فى عدد السكان عام 2023 وفق تقديرات الأمم المتحدة (Most Populous Country).",
+     "source": "United Nations — World Population Prospects · population.un.org"
+    },
+    {
+     "q": "ما أكبر محيط من حيث المساحة والعمق؟",
+     "options": [
+      "الهندى",
+      "المتجمد الشمالى",
+      "الهادئ",
+      "الأطلسى"
+     ],
+     "answer": 2,
+     "explain": "المحيط الهادئ أكبر وأعمق المحيطات (Pacific Ocean).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "ما أعلى شلال فى العالم؟",
+     "options": [
+      "شلالات إجوازو",
+      "شلالات فيكتوريا",
+      "شلالات نياجرا",
+      "شلالات أنجل"
+     ],
+     "answer": 3,
+     "explain": "شلال أنجل فى فنزويلا هو الأعلى فى العالم (Angel Falls).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    }
+   ]
+  },
+  {
+   "id": "general-18",
+   "title": "الإعلام والمهارات المعلوماتية",
+   "questions": [
+    {
+     "q": "ما المقصود بالتحقق من المعلومات (Fact-checking)؟",
+     "options": [
+      "مطابقة الادعاء بمصادر موثوقة قبل نشره",
+      "حذف الخبر",
+      "تغيير العنوان",
+      "إعادة نشر الخبر"
+     ],
+     "answer": 0,
+     "explain": "التحقق يقارن الادعاء بمصادر أولية موثوقة ويبحث عن دليل مستقل (Fact-checking).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    },
+    {
+     "q": "ما الفرق بين الخبر والرأى؟",
+     "options": [
+      "الخبر رأى مؤكد",
+      "الخبر يقدم وقائع، والرأى يعبر عن تقييم شخصى",
+      "الرأى أدق دائمًا",
+      "لا فرق بينهما"
+     ],
+     "answer": 1,
+     "explain": "الخبر يسرد ما حدث، والرأى يعبّر عن موقف الكاتب (News vs Opinion).",
+     "source": "Reuters Institute — Digital news report and media literacy · reutersinstitute.politics.ox.ac.uk"
+    },
+    {
+     "q": "ما المقصود بالعنوان المضلل (Clickbait)؟",
+     "options": [
+      "عنوان بلا صورة",
+      "عنوان مختصر دقيق",
+      "عنوان مبالغ يهدف لجذب النقر دون مطابقة المحتوى",
+      "عنوان علمى"
+     ],
+     "answer": 2,
+     "explain": "العناوين المضللة تبالغ أو تُخفي المعلومة الأساسية لجذب النقرات (Clickbait).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    },
+    {
+     "q": "لماذا يُهم التحقق من تاريخ نشر الخبر؟",
+     "options": [
+      "لا يهم",
+      "لأن التاريخ يمنع القراءة",
+      "لأن التاريخ يحدد لون الصفحة",
+      "لأن خبرًا قديمًا قد يُعاد نشره كأنه جديد"
+     ],
+     "answer": 3,
+     "explain": "إعادة نشر أخبار قديمة دون تاريخ يضلل القارئ حول الوضع الحالى (Recency).",
+     "source": "Reuters Institute — Digital news report and media literacy · reutersinstitute.politics.ox.ac.uk"
+    },
+    {
+     "q": "ما المقصود بالمصدر الأولى؟",
+     "options": [
+      "المصدر الأصلى للحدث كالوثيقة أو الشاهد المباشر",
+      "مقال يعيد صياغة مصادر أخرى",
+      "تعليق قارئ",
+      "منشور على وسائل التواصل"
+     ],
+     "answer": 0,
+     "explain": "المصدر الأولى هو الأصل الذى يُستقى منه الخبر مباشرة (Primary Source).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    },
+    {
+     "q": "كيف تُقيَّم موثوقية موقع إخبارى؟",
+     "options": [
+      "بعدد المتابعين فقط",
+      "بسمعته وشفافية مصادره وسياسة التصحيح",
+      "بعدد الإعلانات",
+      "بتصميم الصفحة"
+     ],
+     "answer": 1,
+     "explain": "الشفافية والمصادر المعروفة وسياسة تصحيح الأخطاء مؤشرات موثوقية (Source Credibility).",
+     "source": "Reuters Institute — Digital news report and media literacy · reutersinstitute.politics.ox.ac.uk"
+    },
+    {
+     "q": "ما خطر مشاركة خبر دون تحقق؟",
+     "options": [
+      "لا خطر",
+      "زيادة سرعة الإنترنت",
+      "انتشار التضليل وتضخم أثره الاجتماعى",
+      "تحسين دقة الخبر"
+     ],
+     "answer": 2,
+     "explain": "المشاركة السريعة تضاعف انتشار المعلومات الخاطئة قبل تصحيحها (Misinformation Spread).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    },
+    {
+     "q": "ما المقصود بالتحيز الإعلامى؟",
+     "options": [
+      "تأخر النشر",
+      "نقص الصور",
+      "خطأ مطبعى",
+      "ميل التغطية لوجهة نظر معينة"
+     ],
+     "answer": 3,
+     "explain": "التحيز يظهر فى اختيار الأخبار وصياغتها وزاوية التغطية (Media Bias).",
+     "source": "Reuters Institute — Digital news report and media literacy · reutersinstitute.politics.ox.ac.uk"
+    },
+    {
+     "q": "ما وظيفة وكالات الأنباء؟",
+     "options": [
+      "جمع الأخبار وتوزيعها على وسائل الإعلام",
+      "إنتاج الأفلام",
+      "تنظيم الإنترنت",
+      "بيع الإعلانات"
+     ],
+     "answer": 0,
+     "explain": "وكالات الأنباء توفر تغطية أولية تعتمد عليها وسائل الإعلام (News Agencies).",
+     "source": "Encyclopaedia Britannica · britannica.com"
+    },
+    {
+     "q": "كيف يُتحقق من صورة يُشك فى صحتها؟",
+     "options": [
+      "بحذفها",
+      "بالبحث العكسى عن الصورة وفحص مصدرها الأول",
+      "بتكبيرها فقط",
+      "بمشاركتها للسؤال"
+     ],
+     "answer": 1,
+     "explain": "البحث العكسى يكشف أصل الصورة وتاريخ نشرها وسياقها (Reverse Image Search).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    },
+    {
+     "q": "ما الفرق بين التضليل غير المتعمد والمعلومات المضللة المتعمدة؟",
+     "options": [
+      "الثانى أخطأ مطبعيًا",
+      "لا فرق بينهما",
+      "الأول نشر خطأ بحسن نية، والثانى نشر خطأ بقصد التضليل",
+      "الأول متعمد"
+     ],
+     "answer": 2,
+     "explain": "Misinformation خطأ غير متعمد، وDisinformation تضليل مقصود (Information Disorder).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    },
+    {
+     "q": "لماذا تُهم حقوق الصور عند النشر؟",
+     "options": [
+      "لأنها تغيّر النص",
+      "لأنها تزيد حجم الملف",
+      "لأن الصور تُبطئ الموقع",
+      "لأن استخدام صورة بلا إذن قد يخالف حقوق المؤلف"
+     ],
+     "answer": 3,
+     "explain": "حقوق الصور تحمى المصور وتُفرض قانونًا، ويُستخدم بديل مرخص (Copyright).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    },
+    {
+     "q": "ما المقصود بالخصوصية عند نشر صور الآخرين؟",
+     "options": [
+      "عدم نشر صورهم دون إذن فى سياقات حساسة",
+      "حذف التعليقات",
+      "تغيير الإعدادات",
+      "نشر كل الصور"
+     ],
+     "answer": 0,
+     "explain": "نشر صور الآخرين بلا إذن قد ينتهك خصوصيتهم وقوانين حماية البيانات (Image Privacy).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    },
+    {
+     "q": "كيف تُكتشف الحسابات المنتحلة على وسائل التواصل؟",
+     "options": [
+      "بلون الصورة",
+      "بفحص تاريخ الإنشاء والروابط والتحقق الرسمى",
+      "بسرعة الرد",
+      "بعدد المنشورات فقط"
+     ],
+     "answer": 1,
+     "explain": "علامات التحقق الرسمية وتاريخ الحساب والروابط المتسقة تكشف الانتحال (Account Verification).",
+     "source": "Reuters Institute — Digital news report and media literacy · reutersinstitute.politics.ox.ac.uk"
+    },
+    {
+     "q": "ما أفضل سلوك عند قراءة خبر مثير للغضب؟",
+     "options": [
+      "التعليق بغضب",
+      "مشاركته فورًا",
+      "التحقق من المصدر قبل التفاعل أو المشاركة",
+      "حذف التطبيق"
+     ],
+     "answer": 2,
+     "explain": "المحتوى المثير للانفعال أكثر عرضة للتضليل، والتحقق يمنع انتشاره (Verification Before Sharing).",
+     "source": "UNESCO — Media and information literacy · unesco.org"
+    }
+   ]
   }
  ],
  "desc": "جغرافيا وتاريخ وعلوم ومعلومات عامة موثّقة المصدر.",

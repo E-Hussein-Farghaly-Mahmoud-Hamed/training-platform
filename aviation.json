@@ -1491,6 +1491,936 @@
      "source": "Encyclopaedia Britannica · britannica.com"
     }
    ]
+  },
+  {
+   "id": "aviation-14",
+   "title": "الرخص والتصنيفات والعمليات",
+   "questions": [
+    {
+     "q": "ما المقصود برخصة الطيار الخاص (PPL)؟",
+     "options": [
+      "رخصة تسمح بالطيران غير المأجور مع نقل الركاب بلا مقابل",
+      "رخصة للطيران التجارى بأجر",
+      "رخصة للطائرات الكبيرة فقط",
+      "رخصة للمهندسين"
+     ],
+     "answer": 0,
+     "explain": "PPL تسمح بالطيران الخاص غير المأجور، ولا يجوز العمل بها مقابل أجر (Private Pilot Licence).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما الفرق بين PPL وCPL؟",
+     "options": [
+      "لا فرق بينهما",
+      "CPL تسمح بالعمل بأجر كطيار، وPPL للطيران غير المأجور",
+      "PPL أعلى مستوى",
+      "CPL للطائرات الشراعية فقط"
+     ],
+     "answer": 1,
+     "explain": "CPL رخصة طيار تجارى تسمح بالعمل مقابل أجر، وPPL للطيران غير المأجور (Commercial Pilot Licence).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما المقصود برخصة طيار النقل الجوى (ATPL)؟",
+     "options": [
+      "رخصة للطيران الشراعى",
+      "رخصة للمراقب الجوى",
+      "أعلى مستوى رخص الطيارين وتؤهل لقائد طائرة فى النقل الجوى",
+      "رخصة للمضيفين"
+     ],
+     "answer": 2,
+     "explain": "ATPL هى رخصة النقل الجوى وتشترط ساعات خبرة كبيرة وتؤهل لقيادة الطائرات فى النقل التجارى (Airline Transport Pilot Licence).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما المقصود بتصنيف النوع (Type Rating)؟",
+     "options": [
+      "تصريح هبوط فى مطار",
+      "رخصة عامة للطيران",
+      "شهادة صحة",
+      "تصريح للطيران على نوع محدد من الطائرات"
+     ],
+     "answer": 3,
+     "explain": "Type Rating مطلوب للطيران على نوع معين من الطائرات، ويشمل تدريبًا واختبارًا (Type Rating).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما وظيفة الشهادة الطبية للطيار؟",
+     "options": [
+      "إثبات اللياقة الطبية للطيران وفق فئة الرخصة",
+      "تأمين الرحلة",
+      "تصريح العمل",
+      "تصريح السفر"
+     ],
+     "answer": 0,
+     "explain": "الشهادة الطبية تصدر بعد فحص طبى معتمد وتشترط للطيران، وتختلف فئاتها بحسب نوع الرخصة (Medical Certificate).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما المقصود بتصنيف الطيران الآلى (Instrument Rating)؟",
+     "options": [
+      "تصريح للطائرات المائية",
+      "تصريح للطيران وفق قواعد الطيران الآلى فى ظروف رؤية محدودة",
+      "تصريح للطيران الليلى فقط",
+      "تصريح للشحن"
+     ],
+     "answer": 1,
+     "explain": "IR يشترط تدريبًا على الطيران بالأجهزة ويسمح بالطيران فى ظروف IFR (Instrument Rating).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما المقصود بتصنيف المحركات المتعددة (Multi-engine Rating)؟",
+     "options": [
+      "تصريح للطائرات الشراعية",
+      "تصريح للمروحيات",
+      "تصريح للطيران على طائرات بأكثر من محرك",
+      "تصريح للطائرات النفاثة فقط"
+     ],
+     "answer": 2,
+     "explain": "التصنيف يشترط تدريبًا خاصًا على الطائرات متعددة المحركات وإدارة المحرك المتعطل (Multi-engine Rating).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما وظيفة رخصة مدرب الطيران (Flight Instructor Rating)؟",
+     "options": [
+      "تسمح بالطيران التجارى فقط",
+      "تسمح بالصيانة",
+      "تسمح بالمراقبة الجوية",
+      "تسمح بتدريب الطيارين والإشراف على تدريبهم"
+     ],
+     "answer": 3,
+     "explain": "مدرب الطيران يحتاج رخصة وتصنيفًا خاصًا يتيح التدريب والإشراف (Flight Instructor).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما المقصود بمتطلبات الحداثة (Currency) للطيار؟",
+     "options": [
+      "إجراء عدد محدد من الإقلاعات والهبوطات أو تدريب فى فترة زمنية محددة",
+      "تغيير الشركة",
+      "الحصول على رخصة جديدة",
+      "دفع رسوم سنوية فقط"
+     ],
+     "answer": 0,
+     "explain": "الحداثة تشترط خبرة حديثة للحفاظ على صلاحية الامتيازات، وتختلف بحسب التشريع والرخصة (Recency Requirements).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما وظيفة سجل الطيار (Pilot Logbook)؟",
+     "options": [
+      "تسجيل أسعار التذاكر",
+      "توثيق ساعات الطيران وأنواع الطائرات والظروف",
+      "توثيق صيانة الطائرة",
+      "تسجيل الركاب"
+     ],
+     "answer": 1,
+     "explain": "السجل يوثق خبرة الطيار ويُستخدم لإثبات المتطلبات والامتيازات (Pilot Logbook).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "ما المقصود بمشغل القاعدة الثابتة (FBO) فى مطارات الطيران العام؟",
+     "options": [
+      "شركة طيران منتظم",
+      "شركة تأمين",
+      "منشأة تقدم خدمات مثل التزود والصيانة والإرشاد للطائرات العامة",
+      "برج مراقبة"
+     ],
+     "answer": 2,
+     "explain": "FBO تقدم خدمات الوقود والصيانة وخدمات الركاب لطيران العام (Fixed-Base Operator).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما الفرق بين الطيران الخاص والطيران التجارى غير المنتظم (Charter)؟",
+     "options": [
+      "الشارتر للشحن فقط",
+      "الخاص للشركات فقط",
+      "لا فرق بينهما",
+      "الطيران الخاص غير مأجور، والشارتر خدمة تجارية بأجر"
+     ],
+     "answer": 3,
+     "explain": "الطيران الخاص شخصى غير مأجور، والشارتر تشغيل تجارى بترخيص مقابل أجر (Private vs Charter).",
+     "source": "ICAO Annex 6 — Operation of Aircraft · icao.int"
+    },
+    {
+     "q": "ما المقصود بالطائرة الخفيفة الرياضية (Light Sport Aircraft)؟",
+     "options": [
+      "فئة طائرات خفيفة بحدود وزن وسرعة محددة",
+      "طائرة نقل كبيرة",
+      "طائرة عسكرية",
+      "طائرة بلا محرك فقط"
+     ],
+     "answer": 0,
+     "explain": "فئة LSA محدودة الوزن والسرعة وتُستخدم فى التدريب والطيران الرياضى وفق تنظيم محلى (Light Sport Aircraft).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود باختبار الصلاحية الدورية (Checkride / Proficiency Check)؟",
+     "options": [
+      "تفتيش أمنى",
+      "اختبار عملى دورى يثبت كفاءة الطيار",
+      "اختبار طبى",
+      "فحص طائرة"
+     ],
+     "answer": 1,
+     "explain": "اختبار الكفاءة العملى يُجرى مع ممتحن معتمد ويُثبت استمرار الكفاءة (Proficiency Check).",
+     "source": "ICAO Annex 1 — Personnel Licensing · icao.int"
+    },
+    {
+     "q": "لماذا يُستخدم جهاز محاكاة الطيران فى التدريب؟",
+     "options": [
+      "لحساب الوقود فقط",
+      "لاستبدال الطيران كليًا",
+      "لتدريب الإجراءات والطوارئ بأمان وبتكلفة أقل",
+      "لصيانة الطائرة"
+     ],
+     "answer": 2,
+     "explain": "المحاكى يتيح تكرار السيناريوهات الصعبة والطوارئ دون مخاطر (Flight Simulator Training).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    }
+   ]
+  },
+  {
+   "id": "aviation-15",
+   "title": "الطائرات بدون طيار (Drones)",
+   "questions": [
+    {
+     "q": "ما المقصود بالطائرة بدون طيار (UAV)؟",
+     "options": [
+      "مروحية عادية",
+      "منطاد",
+      "طائرة ركاب صغيرة",
+      "مركبة جوية تُدار عن بُعد أو آليًا دون طيار على متنها"
+     ],
+     "answer": 3,
+     "explain": "الطائرة بدون طيار مركبة جوية بلا طيار على متنها، وتُدار عن بعد أو عبر أنظمة آلية (Unmanned Aircraft).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "ما المقصود بالتشغيل خارج مدى الرؤية (BVLOS)؟",
+     "options": [
+      "تشغيل الطائرة بدون طيار خارج مدى رؤية المشغل المباشرة",
+      "تشغيل داخل المبنى",
+      "تشغيل ليلى فقط",
+      "تشغيل آلى بالكامل"
+     ],
+     "answer": 0,
+     "explain": "BVLOS يعنى عدم قدرة المشغل على رؤية الطائرة مباشرة، ويحتاج ترخيصًا وتجهيزات إضافية (Beyond Visual Line of Sight).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "لماذا تُسجَّل الطائرات بدون طيار فى كثير من الدول؟",
+     "options": [
+      "لزيادة سرعتها",
+      "لتعريف المالك وتسهيل المساءلة والرقابة",
+      "لتقليل استهلاك البطارية",
+      "لتحسين الكاميرا"
+     ],
+     "answer": 1,
+     "explain": "التسجيل يربط الطائرة بمالك مسؤول ويسهل الالتزام بالتنظيم (Drone Registration).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "ما القاعدة العامة بشأن التشغيل قرب المطارات؟",
+     "options": [
+      "مسموح إذا كانت الطائرة صغيرة",
+      "مسموح دائمًا",
+      "يُحظر أو يُقيَّد بشدة دون تنسيق مع الجهة المختصة",
+      "مسموح بعد الساعة العاشرة"
+     ],
+     "answer": 2,
+     "explain": "التشغيل قرب المطارات خطر على الطيران ويتطلب تصريحًا وتنسيقًا (Airport Proximity Restrictions).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "ما المقصود بالسياج الجغرافى (Geofencing) فى الطائرات بدون طيار؟",
+     "options": [
+      "قياس سرعة الريح",
+      "تتبع البطارية",
+      "تحديد موقع الهبوط",
+      "قيود برمجية تمنع الطيران فى مناطق محظورة"
+     ],
+     "answer": 3,
+     "explain": "Geofencing يستخدم بيانات الموقع لمنع الدخول إلى مناطق حساسة (Geofencing).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "ما الخطر الأساسى من تشغيل طائرة بدون طيار قرب طائرة مأهولة؟",
+     "options": [
+      "احتمال التصادم أو دخولها إلى محرك الطائرة",
+      "تغيير مسار الريح",
+      "تعطيل الرادار فقط",
+      "زيادة استهلاك وقود الطائرة"
+     ],
+     "answer": 0,
+     "explain": "الاصطدام أو الشفط فى المحرك يهدد سلامة الطائرة المأهولة (Mid-air Collision Risk).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "ما المقصود برخصة الطيار البعيد (Remote Pilot Licence)؟",
+     "options": [
+      "رخصة قيادة سيارة",
+      "تصريح يثبت كفاءة مشغل الطائرة بدون طيار",
+      "شهادة صيانة",
+      "رخصة طيار تجارى"
+     ],
+     "answer": 1,
+     "explain": "معظم التشريعات تشترط إثبات كفاءة أو اختبارًا معرفيًا لمشغل الطائرة بدون طيار (Remote Pilot Certificate).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "فى أى مجال تُستخدم الطائرات بدون طيار فى فحص البنية التحتية؟",
+     "options": [
+      "التحكم فى الحركة الجوية",
+      "نقل الركاب",
+      "فحص الأبراج والخطوط والجسور عن قرب دون صعود",
+      "تزويد الطائرات بالوقود"
+     ],
+     "answer": 2,
+     "explain": "الطائرات بدون طيار تتيح فحصًا بصريًا وحرارياً للمنشآت مع تقليل المخاطر والتكلفة (Infrastructure Inspection).",
+     "source": "ICAO — Drone enablement / UTM guidance · icao.int"
+    },
+    {
+     "q": "ما الاعتبار الأساسى عند تصوير الأماكن العامة بطائرة بدون طيار؟",
+     "options": [
+      "نشر الصور دون إذن",
+      "التصوير بأى وقت",
+      "التصوير قرب النوافذ",
+      "احترام خصوصية الأشخاص والقيود التنظيمية على التصوير"
+     ],
+     "answer": 3,
+     "explain": "التصوير الجوى يخضع لقواعد الخصوصية والتصاريح المحلية (Aerial Privacy).",
+     "source": "ICAO — Drone enablement / UTM guidance · icao.int"
+    },
+    {
+     "q": "ما المقصود بالحمولة (Payload) فى الطائرة بدون طيار؟",
+     "options": [
+      "الوزن الذى تحمله الطائرة مثل الكاميرا أو الحمولة التجارية",
+      "سعة البطارية",
+      "وزن الطائرة نفسها",
+      "مدى الإرسال"
+     ],
+     "answer": 0,
+     "explain": "الحمولة تؤثر فى التوازن والمدى وزمن الطيران (Payload Capacity).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "كيف تؤثر الريح على الطائرات بدون طيار الصغيرة؟",
+     "options": [
+      "تزيد المدى دائمًا",
+      "تقلل الثبات والمدى وتستهلك البطارية أسرع",
+      "لا تؤثر مطلقًا",
+      "تحسن جودة التصوير"
+     ],
+     "answer": 1,
+     "explain": "الطائرات الصغيرة حساسة للريح، ويُحدد المشغل حدًا أقصى للريح للعمل الآمن (Wind Limits).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "ما المقصود بفقد الاتصال (Lost Link) فى الطائرات بدون طيار؟",
+     "options": [
+      "نفاد الوقود",
+      "تلف الكاميرا",
+      "انقطاع الاتصال بين الطائرة وجهاز التحكم",
+      "إيقاف التسجيل"
+     ],
+     "answer": 2,
+     "explain": "إجراءات Lost Link تحدّد سلوك الطائرة عند الانقطاع مثل العودة لنقطة البداية أو الهبوط (Lost Link Procedure).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "لماذا يُفحص مستوى البطارية قبل كل طيران؟",
+     "options": [
+      "لأنها تؤثر فى الاتصالات فقط",
+      "لأنها تُبطئ الطيران",
+      "لأنها تحدد جودة التصوير فقط",
+      "لأن نفاد البطارية فى الجو قد يؤدى إلى فقدان الطائرة"
+     ],
+     "answer": 3,
+     "explain": "الطاقة هى حد الطيران الأساسى، ويُخطط بهامش احتياطى للعودة والهبوط (Battery Management).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    },
+    {
+     "q": "ما المقصود بمنطقة التشغيل الجغرافية (UTM) فى الطيران بدون طيار؟",
+     "options": [
+      "نظام لإدارة حركة الطائرات بدون طيار ومنع التعارض مع الطيران المأهول",
+      "شبكة اتصالات أرضية",
+      "نظام ملاحة تقليدى",
+      "برج مراقبة جديد"
+     ],
+     "answer": 0,
+     "explain": "UTM نظام لإدارة الحركة غير المأهولة وتكاملها الآمن مع المجال الجوى (Unmanned Traffic Management).",
+     "source": "ICAO — Drone enablement / UTM guidance · icao.int"
+    },
+    {
+     "q": "ما أفضل ممارسة قبل أول طيران فى منطقة جديدة؟",
+     "options": [
+      "زيادة السرعة",
+      "مراجعة القيود الجوية والجغرافية والطقس",
+      "إيقاف أنظمة التحديد",
+      "الطيران فورًا"
+     ],
+     "answer": 1,
+     "explain": "المراجعة المسبقة للمناطق المحظورة والطقس تقلل مخاطر التشغيل (Pre-flight Planning).",
+     "source": "FAA — Small Unmanned Aircraft Systems regulations (Part 107) · faa.gov/uas"
+    }
+   ]
+  },
+  {
+   "id": "aviation-16",
+   "title": "أمن الطيران",
+   "questions": [
+    {
+     "q": "ما الفرق بين سلامة الطيران وأمن الطيران؟",
+     "options": [
+      "لا فرق بينهما",
+      "السلامة تخص التفتيش",
+      "السلامة تمنع الحوادث غير المتعمدة، والأمن يواجه الأفعال المتعمدة",
+      "الأمن يخص الطقس"
+     ],
+     "answer": 2,
+     "explain": "Safety تعنى منع الحوادث والإصابات، وSecurity تعنى الحماية من التدخل غير المشروع (Safety vs Security).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما وظيفة أجهزة الأشعة فى تفتيش الأمتعة؟",
+     "options": [
+      "وزن الأمتعة",
+      "تعقيم الأمتعة",
+      "ترتيب الأمتعة",
+      "كشف المحتويات المحظورة داخل الأمتعة دون فتحها"
+     ],
+     "answer": 3,
+     "explain": "أجهزة الأشعة تُظهر صورة للمحتويات وتكشف الأجسام المحظورة (X-ray Screening).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما المقصود بقائمة المواد المحظورة؟",
+     "options": [
+      "قائمة بالأجسام التى لا يجوز حملها إلى منطقة الطيران أو الطائرة",
+      "قائمة الشركات",
+      "قائمة الوجهات",
+      "قائمة أسعار التذاكر"
+     ],
+     "answer": 0,
+     "explain": "القوائم تحدد المواد الخطرة أو الممنوعة وتُحدَّث تنظيميًا (Prohibited Items).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما وظيفة بطاقة الدخول للمناطق المحظورة؟",
+     "options": [
+      "تحديد موعد الرحلة",
+      "إثبات تصريح حاملها بالدخول إلى منطقة محددة",
+      "تسجيل الأمتعة",
+      "دفع الرسوم"
+     ],
+     "answer": 1,
+     "explain": "بطاقات الدخول تُصدر بعد تحقق أمنى وتُسحب عند فقد الصلاحية (Access Control Badge).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما الإجراء الصحيح عند العثور على جسم مشبوه فى المطار؟",
+     "options": [
+      "تجاهله",
+      "فتحه للتحقق",
+      "عدم لمسه وإبلاغ الأمن فورًا وإخلاء المنطقة",
+      "نقله إلى المكتب"
+     ],
+     "answer": 2,
+     "explain": "السلامة تقتضى عدم اللمس والإبلاغ والإخلاء بانتظار الجهة المختصة (Suspicious Object).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما المقصود بالراكب المشاغب (Unruly Passenger)؟",
+     "options": [
+      "راكب متأخر",
+      "راكب مسافر لأول مرة",
+      "راكب بلا حقيبة",
+      "راكب يعطل النظام أو يهدد السلامة على متن الطائرة"
+     ],
+     "answer": 3,
+     "explain": "السلوك المشاغب قد يهدد السلامة ويستدعى تدخل الطاقم وإجراءات قانونية (Unruly Passenger).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما وظيفة أنظمة المراقبة بالكاميرات فى المطار؟",
+     "options": [
+      "مراقبة المناطق الحساسة وكشف السلوك غير المصرح به",
+      "قياس الحرارة",
+      "تسجيل الرحلات",
+      "بيع التذاكر"
+     ],
+     "answer": 0,
+     "explain": "الكاميرات تدعم المراقبة والتحقيق وتكشف الدخول غير المصرح به (CCTV).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "لماذا تُجرى تفتيشات عشوائية إضافية؟",
+     "options": [
+      "لتحصيل رسوم",
+      "لزيادة عدم القدرة على التنبؤ ورفع مستوى الأمن",
+      "لتسريع الإجراءات",
+      "لتقليل عدد الركاب"
+     ],
+     "answer": 1,
+     "explain": "العشوائية تمنع التخطيط لتجاوز الإجراءات الأمنية (Random Screening).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما المقصود بالشاحن المعتمد (Regulated Agent / Known Consignor) فى الشحن الجوى؟",
+     "options": [
+      "شركة تأمين",
+      "وكيل حجوزات",
+      "جهة معتمدة تتبع إجراءات أمنية معتمدة للشحن",
+      "شركة نقل أرضى"
+     ],
+     "answer": 2,
+     "explain": "الشحن من جهة معتمدة يقلل الحاجة لتفتيش إضافى ويثبت الالتزام الأمنى (Regulated Agent).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما الإجراء الصحيح عند فقد بطاقة الدخول؟",
+     "options": [
+      "عدم الإبلاغ",
+      "الاستمرار باستخدامها إن وُجدت",
+      "طلب نسخة من زميل",
+      "الإبلاغ الفورى لإلغائها وإصدار بديل"
+     ],
+     "answer": 3,
+     "explain": "البطاقة المفقودة قد تُستغل للدخول غير المصرح به، فتُلغى فورًا (Lost Access Card).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما دور طاقم الطائرة فى الأمن؟",
+     "options": [
+      "مراقبة الكابينة والإبلاغ عن السلوك المشبوه وتنفيذ إجراءات الأمن",
+      "إصدار التأشيرات",
+      "التفتيش الجمركى",
+      "بيع التذاكر"
+     ],
+     "answer": 0,
+     "explain": "الطاقم خط الدفاع الأخير داخل الطائرة، ويُنفذ إجراءات أمنية معتمدة (Crew Security Role).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما المقصود بالتهديد الكاذب (Hoax Threat)؟",
+     "options": [
+      "تهديد حقيقى",
+      "بلاغ عن تهديد لا أساس له يسبب إجراءات وتعطيلًا",
+      "إعلان رحلة",
+      "إنذار طقس"
+     ],
+     "answer": 1,
+     "explain": "التهديد الكاذب يُعامل بجدية كاملة حتى يُستبعد، ويعاقب عليه القانون (Hoax Threat).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "لماذا يُقيَّد دخول غير المصرح لهم إلى منطقة الحركة الجوية؟",
+     "options": [
+      "لتوفير الكهرباء",
+      "لتقليل الازدحام فقط",
+      "لمنع التدخل فى تشغيل الطائرات أو الوصول للمناطق الحساسة",
+      "لتنظيم المواقف"
+     ],
+     "answer": 2,
+     "explain": "منطقة الحركة الجوية حساسة، ودخول غير المصرح لهم يمثل خطرًا أمنيًا وسلامة (Airside Access).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما المقصود بأمن الشحن الجوى؟",
+     "options": [
+      "تتبع الشحنة",
+      "تأمين البضائع ضد التلف فقط",
+      "تسعير الشحن",
+      "إجراءات تمنع إدخال مواد خطرة أو أجهزة عبر الشحن"
+     ],
+     "answer": 3,
+     "explain": "أمن الشحن يشمل الفحص وسلسلة الأمان المعتمدة والمراقبة (Air Cargo Security).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    },
+    {
+     "q": "ما المقصود بخطة أمن المطار؟",
+     "options": [
+      "وثيقة تحدد الإجراءات والمسؤوليات والموارد لمواجهة التهديدات",
+      "جدول الرحلات",
+      "خطة الصيانة",
+      "خطة تسويقية"
+     ],
+     "answer": 0,
+     "explain": "خطة الأمن تحدد التدابير والمسؤوليات والتنسيق مع الجهات المعنية (Airport Security Programme).",
+     "source": "ICAO Annex 17 — Aviation Security · icao.int"
+    }
+   ]
+  },
+  {
+   "id": "aviation-17",
+   "title": "العوامل البشرية فى الطيران",
+   "questions": [
+    {
+     "q": "ما المقصود بالعوامل البشرية (Human Factors) فى الطيران؟",
+     "options": [
+      "دراسة الطقس",
+      "دراسة تأثير قدرات الإنسان وحدوده فى الأداء والسلامة",
+      "دراسة المحركات",
+      "دراسة الاقتصاد"
+     ],
+     "answer": 1,
+     "explain": "العوامل البشرية تبحث فى الإدراك والقرار والتواصل والإجهاد وأثرها فى الأداء (Human Factors).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "كيف يؤثر التعب المزمن على الطيار؟",
+     "options": [
+      "يزيد الدقة",
+      "يحسن الذاكرة",
+      "يقلل التركيز ويزيد زمن الاستجابة وأخطاء القرار",
+      "لا يؤثر"
+     ],
+     "answer": 2,
+     "explain": "الإجهاد يضعف اليقظة والانتباه ويُبطئ الاستجابة، ويُدار بتنظيم فترات الراحة (Fatigue).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما المقصود بنموذج «الجبن السويسرى» فى تحليل الحوادث؟",
+     "options": [
+      "الحادث نتيجة الطقس فقط",
+      "الحادث عشوائى",
+      "الحادث سببه فرد واحد دائمًا",
+      "الحادث يحدث عند تراصف ثغرات فى عدة حواجز دفاعية"
+     ],
+     "answer": 3,
+     "explain": "النموذج يوضح أن الحوادث تنتج عن تراكم إخفاقات فى طبقات متعددة من الدفاعات (Swiss Cheese Model).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما المقصود بإدارة القرار فى الطيران (ADM)؟",
+     "options": [
+      "عملية منظمة لتقييم الموقف واختيار أفضل قرار وتنفيذه ومتابعته",
+      "إدارة الحجوزات",
+      "إدارة الأمتعة",
+      "إدارة الصيانة"
+     ],
+     "answer": 0,
+     "explain": "ADM تجمع الوعى بالموقف وتقييم الخيارات واتخاذ القرار وتنفيذه (Aeronautical Decision Making).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "ما المقصود بإدارة عبء العمل (Workload Management)؟",
+     "options": [
+      "تجاهل المهام الثانوية",
+      "توزيع المهام والأولويات بما يتناسب مع القدرة المتاحة",
+      "تقليل عدد الطاقم",
+      "زيادة المهام دائمًا"
+     ],
+     "answer": 1,
+     "explain": "إدارة عبء العمل تمنع الإغراق وتحافظ على الأداء فى المراحل الحرجة (Workload).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما المقصود بالرضا الزائد (Complacency)؟",
+     "options": [
+      "تعب جسدى",
+      "توتر شديد",
+      "ثقة مفرطة تؤدى إلى إهمال الفحص والانتباه",
+      "خبرة عالية"
+     ],
+     "answer": 2,
+     "explain": "الرضا يقلل اليقظة ويجعل الإجراءات الروتينية تُنفذ بلا انتباه (Complacency).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما الخطر من الاعتماد المفرط على الأتمتة؟",
+     "options": [
+      "انخفاض استهلاك الوقود",
+      "زيادة الدقة دائمًا",
+      "تحسن التواصل",
+      "تراجع مهارات المراقبة اليدوية والانتباه للتغيرات"
+     ],
+     "answer": 3,
+     "explain": "الأتمتة قد تُضعف المراقبة الفعالة وتُسبب ارتباكًا عند الخلل (Automation Complacency).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما المقصود بالحزم (Assertiveness) فى عمل الطاقم؟",
+     "options": [
+      "التعبير الواضح عن القلق أو المعلومة المهمة باحترام",
+      "الصمت دائمًا",
+      "فرض الرأى بقوة",
+      "رفض التعليمات دائمًا"
+     ],
+     "answer": 0,
+     "explain": "الحزم يساعد على تصحيح الأخطاء قبل تفاقمها ويحفظ تسلسل القيادة (Assertiveness).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما أهم مبدأ فى التواصل الفعال داخل الكابينة؟",
+     "options": [
+      "استخدام الإشارات فقط",
+      "الوضوح والتأكيد المتبادل للمعلومة المهمة",
+      "اختصار الكلام دائمًا",
+      "تجنب الأسئلة"
+     ],
+     "answer": 1,
+     "explain": "التأكيد المتبادل (Closed-loop) يمنع سوء الفهم فى التعليمات الحرجة (Effective Communication).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما المقصود بنموذج DECIDE لاتخاذ القرار؟",
+     "options": [
+      "نموذج للطقس",
+      "نموذج للوقود",
+      "خطوات منظمة: اكتشف، قيّم، اختر، حدد الإجراء، نفّذ، قيّم النتيجة",
+      "نموذج للصيانة"
+     ],
+     "answer": 2,
+     "explain": "DECIDE يوجه الطيار عبر خطوات متسلسلة لاتخاذ قرار واعٍ وتقييم نتائجه (DECIDE Model).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "كيف يؤثر الجفاف على أداء الطيار؟",
+     "options": [
+      "يحسن اليقظة",
+      "لا يؤثر",
+      "يزيد سرعة الاستجابة",
+      "يقلل التركيز ويزيد الإجهاد ويمكن أن يسبب صداعًا"
+     ],
+     "answer": 3,
+     "explain": "نقص السوائل يؤثر فى الإدراك والانتباه، ويُوصى بشرب الماء بانتظام (Dehydration).",
+     "source": "FAA — Aviation physiology and dehydration guidance · faa.gov"
+    },
+    {
+     "q": "ما المقصود بالتحيز التأكيدى (Confirmation Bias)؟",
+     "options": [
+      "الميل لقبول المعلومة التى تؤكد ما نعتقده وتجاهل ما يخالفه",
+      "طلب رأى ثانٍ",
+      "تحليل كل الاحتمالات",
+      "الاعتماد على الأجهزة"
+     ],
+     "answer": 0,
+     "explain": "التحيز التأكيدى يدفع لتجاهل مؤشرات الخطر المخالفة للتوقع (Confirmation Bias).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما المقصود بالتدريب على الطيران الموجّه (LOFT)؟",
+     "options": [
+      "تدريب على الأجهزة فقط",
+      "تدريب على سيناريوهات واقعية كاملة لإدارة الرحلات والقرارات",
+      "تدريب على اللغة",
+      "تدريب أرضى نظرى"
+     ],
+     "answer": 1,
+     "explain": "LOFT يدرب الطاقم على سيناريوهات واقعية تشمل التواصل والقرار وإدارة الموارد (Line-Oriented Flight Training).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما أثر التوتر الشديد على القرار فى الطوارئ؟",
+     "options": [
+      "لا يؤثر",
+      "يزيد الخيارات المتاحة",
+      "يضيّق الانتباه ويُسرّع القرارات غير المدروسة",
+      "يحسن كل القرارات"
+     ],
+     "answer": 2,
+     "explain": "التوتر يقلل سعة الانتباه، والتدريب المتكرر يقلل أثره (Stress and Performance).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    },
+    {
+     "q": "ما وظيفة مراجعة ما بعد الرحلة (Debrief)؟",
+     "options": [
+      "تحديد الركاب",
+      "تسجيل الوقود فقط",
+      "حساب التكلفة",
+      "تحليل الأداء واستخلاص دروس للتحسين"
+     ],
+     "answer": 3,
+     "explain": "المراجعة تكشف نقاط القوة والضعف وتُدعم التحسين المستمر (Debriefing).",
+     "source": "ICAO Doc 9683 — Human Factors Training Manual · icao.int"
+    }
+   ]
+  },
+  {
+   "id": "aviation-18",
+   "title": "الملاحة بالأقمار وRNAV",
+   "questions": [
+    {
+     "q": "ما المقصود بـ GNSS؟",
+     "options": [
+      "نظام ملاحة عالمى بالأقمار الصناعية يحدد الموقع والزمن",
+      "نظام هبوط آلى",
+      "نظام رادار أرضى",
+      "نظام اتصالات صوتية"
+     ],
+     "answer": 0,
+     "explain": "GNSS اسم عام لأنظمة الملاحة بالأقمار مثل GPS وGalileo وGLONASS وBeiDou (Global Navigation Satellite System).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما نظام GNSS الأمريكى؟",
+     "options": [
+      "Galileo",
+      "GPS",
+      "GLONASS",
+      "BeiDou"
+     ],
+     "answer": 1,
+     "explain": "GPS هو النظام الأمريكى، وGalileo أوروبى وGLONASS روسى وBeiDou صينى (GPS).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بـ RAIM فى الملاحة بالأقمار؟",
+     "options": [
+      "نظام وقود",
+      "نظام هبوط",
+      "خاصية داخل المستقبل لمراقبة سلامة الإشارات وكشف الأعطال",
+      "نظام اتصالات"
+     ],
+     "answer": 2,
+     "explain": "RAIM تكشف إشارة قمر معطوبة وتنذر بعدم كفاية الدقة للملاحة (Receiver Autonomous Integrity Monitoring).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بـ RNAV؟",
+     "options": [
+      "ملاحة بخرائط ورقية",
+      "ملاحة بالبوصلة فقط",
+      "ملاحة بالنجوم",
+      "ملاحة حسب المسار تعتمد على أنظمة ملاحة متعددة وليس على محطات أرضية محددة"
+     ],
+     "answer": 3,
+     "explain": "RNAV تسمح بالطيران على مسارات محددة بدقة عبر أنظمة ملاحة متعددة (Area Navigation).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بـ PBN؟",
+     "options": [
+      "إطار تنظيمى لتحديد أداء الملاحة المطلوب للمسارات والإجراءات",
+      "برنامج تدريب",
+      "نظام اتصال",
+      "نظام رادار"
+     ],
+     "answer": 0,
+     "explain": "PBN يحدد متطلبات الأداء للطيران على مسارات وإجراءات RNAV/RNP (Performance-Based Navigation).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما الفرق بين RNAV وRNP؟",
+     "options": [
+      "RNAV أدق دائمًا",
+      "RNP يشترط مراقبة أداء داخلية وتنبيهًا عند تجاوز الحدود",
+      "RNP لا يحتاج أقمارًا",
+      "لا فرق بينهما"
+     ],
+     "answer": 1,
+     "explain": "RNP يتضمن مراقبة أداء على متن الطائرة (On-board Performance Monitoring and Alerting) بخلاف RNAV الأساسى.",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بإجراء RNP AR (المسارات المطلوبة للأداء)?",
+     "options": [
+      "إجراء اتصال",
+      "إجراء هبوط بصرى",
+      "إجراءات اقتراب تتطلب دقة عالية وتسمح بمسارات منحنية قرب المطار",
+      "إجراء صيانة"
+     ],
+     "answer": 2,
+     "explain": "RNP AR تتطلب دقة عالية وتدريبًا خاصًا وتتيح مسارات اقتراب منحنية (Authorisation Required).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بنظام WAAS/SBAS؟",
+     "options": [
+      "نظام رادار ثانوى",
+      "نظام اتصالات صوتية",
+      "نظام وقود",
+      "نظام تعزيز للأقمار يحسن الدقة والسلامة فى منطقة تغطية محددة"
+     ],
+     "answer": 3,
+     "explain": "SBAS يرسل تصحيحات عبر قمر ثابت فيحسن الدقة ويتيح اقترابات دقيقة (Satellite-Based Augmentation).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما وظيفة ADS-B؟",
+     "options": [
+      "بث تلقائى لبيانات الموقع والارتفاع والسرعة للطائرات والمحطات",
+      "نظام اتصال صوتى",
+      "نظام تزود بالوقود",
+      "نظام هبوط آلى"
+     ],
+     "answer": 0,
+     "explain": "ADS-B يبث بيانات الطائرة تلقائيًا لتعزيز المراقبة والوعى (Automatic Dependent Surveillance–Broadcast).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما الخطر من التشويش (Jamming) على إشارات GNSS؟",
+     "options": [
+      "زيادة الدقة",
+      "فقدان الإشارة وتعذر الاعتماد على الملاحة بالأقمار",
+      "لا خطر",
+      "تحسين الاتصال"
+     ],
+     "answer": 1,
+     "explain": "التشويش يمنع استقبال الإشارة، ويلزم بديل ملاحى عند فقدها (GNSS Jamming).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما المقصود بانتحال الإشارة (Spoofing) فى GNSS؟",
+     "options": [
+      "تغيير التردد الصوتى",
+      "تغيير مسار الريح",
+      "إرسال إشارات مزيفة تُضلل المستقبل عن موقعه الحقيقى",
+      "تعطيل الرادار"
+     ],
+     "answer": 2,
+     "explain": "Spoofing يقدم موقعًا مزيفًا، ويُكتشف بمقارنة مصادر الملاحة والتحقق المتقاطع (GNSS Spoofing).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما وظيفة نظام INS/IRS فى الطائرات؟",
+     "options": [
+      "توفير الاتصالات",
+      "ضخ الوقود",
+      "تبريد الكابينة",
+      "حساب الموقع والاتجاه ذاتيًا دون الاعتماد على إشارات خارجية"
+     ],
+     "answer": 3,
+     "explain": "نظام القصور الذاتى يقيس التسارع والدوران ليحسب الموقع والاتجاه (Inertial Navigation/Reference System).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    },
+    {
+     "q": "لماذا يُشترط وجود وسيلة ملاحة بديلة عند الاعتماد على GNSS؟",
+     "options": [
+      "لأن إشارة الأقمار قد تُفقد أو تُشوَّش",
+      "لأنها أبطأ",
+      "لأنها تحتاج طيارًا ثانيًا",
+      "لأنها أغلى"
+     ],
+     "answer": 0,
+     "explain": "التخطيط لبديل (VOR/DME أو INS أو الملاحة المرئية) يضمن استمرار الملاحة عند فقد GNSS (Alternate Means).",
+     "source": "ICAO Annex 6 — Operation of Aircraft · icao.int"
+    },
+    {
+     "q": "ما المقصود بالملاحة القائمة على الأداء فى المسارات الجوية؟",
+     "options": [
+      "الاعتماد على الرادار الأرضى فقط",
+      "اشتراط دقة وسلامة واستمرارية محددة لأنظمة الملاحة المستخدمة",
+      "الطيران المرئى فقط",
+      "الاعتماد على الخريطة الورقية"
+     ],
+     "answer": 1,
+     "explain": "PBN يحدد متطلبات الأداء (دقة، سلامة، استمرارية، توافر) للمسارات والإجراءات (Performance Requirements).",
+     "source": "ICAO Annex 10 — Aeronautical Telecommunications, Vol. I · icao.int"
+    },
+    {
+     "q": "ما أهم تحقق قبل الرحلة عند الاعتماد على الملاحة بالأقمار؟",
+     "options": [
+      "التحقق من لون الشاشة",
+      "التحقق من سعر الوقود",
+      "التحقق من صلاحية قاعدة البيانات والاستقبال والتخطيط للبديل",
+      "التحقق من عدد الركاب"
+     ],
+     "answer": 2,
+     "explain": "صلاحية قاعدة البيانات وجودة الاستقبال وخطة البديل شروط أساسية لملاحة آمنة (Pre-flight Check).",
+     "source": "FAA — Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25B) · faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    }
+   ]
   }
  ],
  "desc": "مبادئ الطيران، الأرصاد الجوية، أداء الطائرة، وإجراءات السلامة.",
