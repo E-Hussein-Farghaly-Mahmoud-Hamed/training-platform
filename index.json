@@ -173,8 +173,8 @@
    "desc": "النطاق والجدول والمخاطر وأصحاب المصلحة، ومصطلحات إدارة المشروعات.",
    "file": "pm.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "accounting",
@@ -185,8 +185,8 @@
    "desc": "القوائم المالية، القيود، تحليل النسب، وأساسيات التمويل.",
    "file": "accounting.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "marketing",
@@ -197,8 +197,8 @@
    "desc": "SEO، الإعلانات المدفوعة، المحتوى، وإدارة الصفحات والقياس.",
    "file": "marketing.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "customer-service",
@@ -209,8 +209,8 @@
    "desc": "التعامل مع الشكاوى، لغة الخدمة، واتفاقيات مستوى الخدمة.",
    "file": "customer-service.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "ai",
@@ -221,8 +221,8 @@
    "desc": "كتابة الأوامر، حدود النماذج، والاستخدام الآمن لأدوات AI فى العمل.",
    "file": "ai.json",
    "status": "live",
-   "models": 23,
-   "questions": 345
+   "models": 25,
+   "questions": 375
   },
   {
    "id": "aptitude",
