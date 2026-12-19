@@ -29,8 +29,8 @@
    "desc": "الاتصالات الجوية وإجراءات البرج، أعطال الملاحة (VOR/DME/ILS/NDB)، والمراقبة الرادارية وADS-B.",
    "file": "cns.json",
    "status": "live",
-   "models": 4,
-   "questions": 80
+   "models": 9,
+   "questions": 154
   },
   {
    "id": "office",
@@ -41,8 +41,8 @@
    "desc": "Excel وWord وOutlook، دقّة إدخال البيانات، إدارة الوقت وتتبّع المهام، والإنجليزية العملية.",
    "file": "office.json",
    "status": "live",
-   "models": 7,
-   "questions": 70
+   "models": 12,
+   "questions": 145
   },
   {
    "id": "english",
@@ -53,8 +53,8 @@
    "desc": "قواعد عملية، بريد ومحادثة مهنية، ومفردات المقابلات — الشرح بالعربية.",
    "file": "english.json",
    "status": "live",
-   "models": 6,
-   "questions": 75
+   "models": 16,
+   "questions": 224
   },
   {
    "id": "data",
@@ -65,8 +65,8 @@
    "desc": "PivotTable وSUMIFS وتنظيف البيانات، ومفاهيم تحليل البيانات وPower BI.",
    "file": "data.json",
    "status": "live",
-   "models": 5,
-   "questions": 65
+   "models": 15,
+   "questions": 215
   },
   {
    "id": "telecom",
@@ -77,8 +77,8 @@
    "desc": "GSM وLTE، التغطية، الألياف الضوئية، وقياسات الشبكة الميدانية.",
    "file": "telecom.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 8,
+   "questions": 120
   },
   {
    "id": "protection",
@@ -89,8 +89,8 @@
    "desc": "رحلات الحماية، قواطع الجهد المتوسط، اختبارات العزل والتأريض والسلامة.",
    "file": "protection.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 8,
+   "questions": 120
   },
   {
    "id": "electronics",
@@ -125,8 +125,8 @@
    "desc": "مبادئ الطيران، الأرصاد الجوية، أداء الطائرة، وإجراءات السلامة.",
    "file": "aviation.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 8,
+   "questions": 120
   },
   {
    "id": "interviews",
@@ -137,8 +137,8 @@
    "desc": "أسئلة المقابلة الشائعة، إجابات STAR، والتفاوض على الراتب.",
    "file": "interviews.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "cv",
@@ -149,8 +149,8 @@
    "desc": "كتابة السيرة الذاتية، رسالة التغطية، وتحسين ملف LinkedIn.",
    "file": "cv.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "freelance",
@@ -161,8 +161,8 @@
    "desc": "اختيار المنصة، التسعير، العقود، وإدارة العملاء والتسليم.",
    "file": "freelance.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "pm",
@@ -173,8 +173,8 @@
    "desc": "النطاق والجدول والمخاطر وأصحاب المصلحة، ومصطلحات إدارة المشروعات.",
    "file": "pm.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "accounting",
@@ -185,8 +185,8 @@
    "desc": "القوائم المالية، القيود، تحليل النسب، وأساسيات التمويل.",
    "file": "accounting.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "marketing",
@@ -197,8 +197,8 @@
    "desc": "SEO، الإعلانات المدفوعة، المحتوى، وإدارة الصفحات والقياس.",
    "file": "marketing.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "customer-service",
@@ -209,8 +209,8 @@
    "desc": "التعامل مع الشكاوى، لغة الخدمة، واتفاقيات مستوى الخدمة.",
    "file": "customer-service.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "ai",
@@ -221,8 +221,8 @@
    "desc": "كتابة الأوامر، حدود النماذج، والاستخدام الآمن لأدوات AI فى العمل.",
    "file": "ai.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "aptitude",
@@ -233,8 +233,8 @@
    "desc": "منطق وكمي واستدلال لفظي لاختبارات التوظيف.",
    "file": "aptitude.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "typing",
@@ -245,8 +245,8 @@
    "desc": "تمارين واختبارات سرعة ودقة الطباعة وإدخال البيانات.",
    "file": "typing.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 195
   },
   {
    "id": "grammar",
@@ -257,8 +257,8 @@
    "desc": "قواعد عملية للعربية والإنجليزية بأمثلة وتصحيح الأخطاء الشائعة.",
    "file": "grammar.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 13,
+   "questions": 194
   },
   {
    "id": "general",
@@ -269,8 +269,8 @@
    "desc": "جغرافيا وتاريخ وعلوم ومعلومات عامة موثّقة المصدر.",
    "file": "general.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 8,
+   "questions": 120
   },
   {
    "id": "safety",
@@ -281,8 +281,8 @@
    "desc": "مخاطر العمل، معدات الوقاية، الإسعافات الأولية، وإجراءات الطوارئ.",
    "file": "safety.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 8,
+   "questions": 120
   },
   {
    "id": "hr",
@@ -293,8 +293,8 @@
    "desc": "دورة التوظيف، التقييم، حقوق وواجبات العمل، وإدارة الأداء.",
    "file": "hr.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 8,
+   "questions": 120
   },
   {
    "id": "logistics",
@@ -305,8 +305,8 @@
    "desc": "المخزون، الشحن، التخليص، وسلاسل الإمداد من المصدر للمستهلك.",
    "file": "logistics.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 8,
+   "questions": 120
   },
   {
    "id": "translation",
@@ -317,8 +317,8 @@
    "desc": "الترجمة المهنية بين العربية والإنجليزية، المصطلح، والتحرير اللغوى.",
    "file": "translation.json",
    "status": "live",
-   "models": 3,
-   "questions": 45
+   "models": 8,
+   "questions": 120
   }
  ]
 }
