@@ -1006,6 +1006,1011 @@
     "label": "Microsoft Support — Word",
     "url": "https://support.microsoft.com/en-us/word/training/track-changes-in-word"
    }
+  },
+  {
+   "id": "o8",
+   "title": "الجداول المحورية وتحليل البيانات",
+   "questions": [
+    {
+     "q": "ما الوظيفة الأساسية للجدول المحورى (PivotTable) فى Excel؟",
+     "options": [
+      "حماية الملف",
+      "تنسيق الخلايا بالألوان",
+      "طباعة الجداول",
+      "تلخيص كميات كبيرة من البيانات وتجميعها بلا كتابة معادلات"
+     ],
+     "answer": 3,
+     "explain": "الجدول المحورى يجمع البيانات حسب صفوف وأعمدة وقيم، ويتيح التلخيص والتصفية والتجميع بسرعة.",
+     "source": "Microsoft Support — Create a PivotTable to analyze worksheet data",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "أى شرط يجب أن تتوفر فى بيانات المصدر قبل إنشاء PivotTable؟",
+     "options": [
+      "أن تكون جدولاً منظماً: صف عناوين واحد وخلايا غير مدموجة وصفوف كاملة",
+      "أن تكون ملونة",
+      "أن تحتوى صوراً",
+      "أن تكون فى ملف آخر"
+     ],
+     "answer": 0,
+     "explain": "الجدول المحورى يفترض بنية جدولية: عناوين واضحة بلا دمج وبلا صفوف إجماليات وسيطة، وإلا اختلطت البيانات.",
+     "source": "Microsoft Support — PivotTable data source requirements",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "بعد إضافة صفوف جديدة إلى بيانات المصدر، ما الإجراء المطلوب ليظهر أثرها فى PivotTable؟",
+     "options": [
+      "تغيير الاسم",
+      "إعادة تشغيل Excel",
+      "حذف الجدول",
+      "تحديث الجدول (Refresh)"
+     ],
+     "answer": 3,
+     "explain": "الجدول المحورى يقرأ نسخة مخزنة (Cache)، فالتحديث ضرورى لضم البيانات الجديدة؛ ويمكن ضبط التحديث عند الفتح.",
+     "source": "Microsoft Support — Refresh a PivotTable",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "فى أى منطقة يوضع الحقل الذى تريد تلخيص أرقامه؟",
+     "options": [
+      "Rows",
+      "Values",
+      "Filters",
+      "Columns"
+     ],
+     "answer": 1,
+     "explain": "Values منطقة القيم التى تُحسب (مجموع/متوسط/عدد)، وRows وColumns للتصنيف، وFilters للتصفية العامة.",
+     "source": "Microsoft Support — PivotTable fields",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُجمَّع تواريخ المبيعات إلى شهور داخل PivotTable؟",
+     "options": [
+      "باستخدام Group على الحقل وتحديد Months/Years",
+      "بفرز التواريخ",
+      "بحذف العمود",
+      "بتحويل التواريخ يدوياً"
+     ],
+     "answer": 0,
+     "explain": "تجميع حقل التاريخ يتيح تحليل الاتجاه الشهرى أو الربع سنوى دون إضافة أعمدة مساعدة.",
+     "source": "Microsoft Support — Group or ungroup data in a PivotTable",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة أداة التقطيع (Slicer)؟",
+     "options": [
+      "حماية الورقة",
+      "تصفية الجدول المحورى بأزرار مرئية بدل القوائم المنسدلة",
+      "قص الخلايا",
+      "رسم بيانى"
+     ],
+     "answer": 1,
+     "explain": "Slicer يعرض قيماً قابلة للنقر لتصفية الجدول، ويمكن ربطه بأكثر من جدول محورى لعرض متسق.",
+     "source": "Microsoft Support — Use slicers to filter data",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما المقصود بالحقل المحسوب (Calculated Field) فى PivotTable؟",
+     "options": [
+      "نطاق مسمى",
+      "عمود جديد فى المصدر",
+      "حقل يُنشأ داخل الجدول المحورى بمعادلة تستخدم حقولاً أخرى",
+      "تنسيق شرطى"
+     ],
+     "answer": 2,
+     "explain": "الحقل المحسوب يضيف مقياساً مشتقاً (مثل الإيراد ناقص التكلفة) داخل الجدول المحورى دون تعديل المصدر.",
+     "source": "Microsoft Support — Calculate values in a PivotTable",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا لا يُنصح بنسخ قيم من PivotTable واستخدامها فى معادلات ثابتة؟",
+     "options": [
+      "لأنها بطيئة",
+      "لأنها لا تُطبع",
+      "لأنها ممنوعة",
+      "لأنها تُحدَّث فتتغير النتائج ويفقد الربط"
+     ],
+     "answer": 3,
+     "explain": "القيم المنسوخة ثابتة وتنفصل عن المصدر؛ استخدم GETPIVOTDATA أو الإشارة إلى نطاق الجدول لتبقى النتائج متزامنة.",
+     "source": "Microsoft Support — GETPIVOTDATA function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة خيار «إظهار القيم كنسبة من الإجمالى» (Show Values As % of Grand Total)؟",
+     "options": [
+      "تغيير الأرقام الأصلية",
+      "تلوين الجدول",
+      "عرض مساهمة كل بند كنسبة من الإجمالى دون معادلات إضافية",
+      "حذف الصفوف"
+     ],
+     "answer": 2,
+     "explain": "الخيار يحوّل عرض القيم إلى نسب، فيسهل مقارنة مساهمة الفئات داخل الإجمالى.",
+     "source": "Microsoft Support — Show different calculations in PivotTable value fields",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُرتَّب نتائج PivotTable تنازلياً حسب قيمة المبيعات؟",
+     "options": [
+      "بفرز عمود المصدر",
+      "بتغيير التنسيق",
+      "بحذف الصفوف",
+      "بفرز حقل القيم فى الجدول المحورى (Sort Largest to Smallest)"
+     ],
+     "answer": 3,
+     "explain": "فرز حقل القيم يرتب الفئات حسب النتيجة، وهو مختلف عن فرز أعمدة المصدر.",
+     "source": "Microsoft Support — Sort data in a PivotTable",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة تحويل نطاق البيانات إلى جدول (Ctrl+T) قبل التحليل؟",
+     "options": [
+      "منع الفرز",
+      "توسّع تلقائى عند إضافة صفوف واستخدام أسماء حقول فى المعادلات",
+      "تصغير الملف",
+      "تغيير الألوان فقط"
+     ],
+     "answer": 1,
+     "explain": "الجدول المنظم يتمدد تلقائياً ويدعم المراجع المنظمة (Structured References) التى تُقرأ بسهولة وتُحدَّث ذاتياً.",
+     "source": "Microsoft Support — Create and format tables",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الفرق بين PivotTable وSUMIFS؟",
+     "options": [
+      "PivotTable للأرقام فقط",
+      "PivotTable يلخص ويستكشف بسرعة، وSUMIFS يحسب بمعادلة ثابتة حسب شروط محددة",
+      "لا فرق",
+      "SUMIFS أسرع دائماً"
+     ],
+     "answer": 1,
+     "explain": "كلاهما يجمّع، لكن PivotTable مرن للاستكشاف والتغيير السريع، وSUMIFS مناسب للتقارير الثابتة التى تتحدث تلقائياً.",
+     "source": "Microsoft Support — SUMIFS function",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة PivotChart؟",
+     "options": [
+      "إنشاء صورة",
+      "رسم بيانى مرتبط بالجدول المحورى يتغير مع تصفيته",
+      "حماية الملف",
+      "طباعة الجدول"
+     ],
+     "answer": 1,
+     "explain": "PivotChart يربط الرسم بالجدول المحورى، فأى تغيير فى الحقول أو المرشحات ينعكس على الرسم فوراً.",
+     "source": "Microsoft Support — Create a PivotChart",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يظهر خطأ أو نتيجة غير منطقية عند وجود خلايا فارغة أو نصوص فى عمود القيم؟",
+     "options": [
+      "لأن الملف تالف",
+      "لأن الجدول كبير",
+      "لأن PivotTable يحسب الأرقام فقط ويستبعد النصوص والفراغات",
+      "لأن اللغة غير مدعومة"
+     ],
+     "answer": 2,
+     "explain": "حقل القيم يجب أن يكون رقمياً؛ النصوص والفراغات تُستبعد أو تُعامل كصفر، لذا تُنظَّف البيانات أولاً.",
+     "source": "Microsoft Support — PivotTable data types",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل إجراء قبل مشاركة تقرير مبنى على PivotTable؟",
+     "options": [
+      "إرسال الملف كما هو",
+      "حذف الجدول",
+      "تغيير اسم الملف",
+      "تحديث البيانات والتحقق من الفلاتر ثم تحويل التقرير إلى قيم أو حماية الأوراق عند الحاجة"
+     ],
+     "answer": 3,
+     "explain": "التحديث يضمن صدق الأرقام، ومراجعة الفلاتر تمنع عرض جزئى مضلل، والتحويل إلى قيم يمنع التغيير غير المقصود.",
+     "source": "Microsoft Support — PivotTable best practices",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
+  },
+  {
+   "id": "o9",
+   "title": "تنسيق مستندات Word الاحترافية",
+   "questions": [
+    {
+     "q": "لماذا يُفضَّل استخدام الأنماط (Styles) بدل التنسيق اليدوى فى Word؟",
+     "options": [
+      "لمنع الطباعة",
+      "لتطبيق تنسيق متسق وتسهيل التعديل الشامل وبناء فهرس تلقائى",
+      "لتقليل حجم الملف",
+      "لتلوين النص"
+     ],
+     "answer": 1,
+     "explain": "الأنماط تربط النص بمستوى دلالى (عنوان 1، نص)، فتتغير كل العناوين بتعديل واحد ويُبنى الفهرس تلقائياً.",
+     "source": "Microsoft Support — Customize or create new styles",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما شرط إنشاء فهرس المحتويات (Table of Contents) تلقائياً؟",
+     "options": [
+      "كتابة العناوين بخط عريض",
+      "تلوين العناوين",
+      "تطبيق أنماط العناوين (Heading 1/2/3) على العناوين",
+      "إضافة فواصل صفحات"
+     ],
+     "answer": 2,
+     "explain": "الفهرس يقرأ أنماط العناوين، فإن كُتبت العناوين بتنسيق يدوى لن تظهر فيه.",
+     "source": "Microsoft Support — Insert a table of contents",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "بعد إضافة عنوان جديد أو تغيير نصه، كيف يُحدَّث الفهرس؟",
+     "options": [
+      "بالنقر عليه واختيار Update Table ثم Update entire table",
+      "بحذفه",
+      "بإعادة فتح الملف",
+      "يُعاد إنشاؤه من الصفر"
+     ],
+     "answer": 0,
+     "explain": "الفهرس لا يتحدث تلقائياً عند الطباعة فى كل الإصدارات؛ يُحدَّث يدوياً قبل الإرسال أو الطباعة.",
+     "source": "Microsoft Support — Update a table of contents",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الفرق بين فاصل الصفحة (Page Break) وفاصل المقطع (Section Break)؟",
+     "options": [
+      "فاصل الصفحة يحذف النص",
+      "فاصل الصفحة ينقل النص لصفحة جديدة، وفاصل المقطع يسمح باختلاف الترويسات والأعمدة والترقيم",
+      "لا فرق",
+      "فاصل المقطع للطباعة فقط"
+     ],
+     "answer": 1,
+     "explain": "فاصل المقطع يقسم المستند إلى أقسام مستقلة الإعدادات، فيمكن مثلاً ترقيم المقدمة بحروف رومانية والباقى بأرقام.",
+     "source": "Microsoft Support — Insert a section break",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تجعل الترويسة مختلفة فى الصفحة الأولى فقط؟",
+     "options": [
+      "بتغيير الخط",
+      "بفاصل صفحة",
+      "بحذفها يدوياً",
+      "بتفعيل Different First Page فى إعدادات الترويسة"
+     ],
+     "answer": 3,
+     "explain": "الخيار يمنح الصفحة الأولى ترويسة وتذييلاً مستقلين، وهو الشائع فى التقارير ذات صفحة الغلاف.",
+     "source": "Microsoft Support — Configure headers and footers for different sections",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما ترتيب خطوات دمج المراسلات (Mail Merge)؟",
+     "options": [
+      "كتابة المستند الرئيسى ثم اختيار مصدر البيانات ثم إدراج الحقول ثم المعاينة ثم الإنهاء",
+      "إدراج الحقول ثم كتابة المستند",
+      "الطباعة ثم المعاينة",
+      "اختيار المصدر ثم كتابة المستند ثم الطباعة"
+     ],
+     "answer": 0,
+     "explain": "الترتيب المعتاد: المستند الرئيسى، فمصدر البيانات (قائمة/جدول/Excel)، فإدراج حقول الدمج، فالمعاينة، ثم إنهاء بالطباعة أو الإرسال.",
+     "source": "Microsoft Support — Mail merge using an Excel spreadsheet",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة القالب (Template) فى Word؟",
+     "options": [
+      "تسريع الطباعة",
+      "توفير تنسيق وأنماط ومحتوى جاهز لإعادة الاستخدام دون تعديل الأصل",
+      "منع التعديل",
+      "تقليل حجم الملف"
+     ],
+     "answer": 1,
+     "explain": "القالب (.dotx) يثبت الأنماط والترويسات، ويُنشئ نسخة جديدة عند الفتح، فيضمن اتساق مستندات المؤسسة.",
+     "source": "Microsoft Support — Create a template",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة الإحالات المتقاطعة (Cross-reference)؟",
+     "options": [
+      "نسخ نص",
+      "إنشاء رابط إنترنت",
+      "تلوين النص",
+      "إدراج إشارة إلى عنوان أو جدول أو شكل تُحدَّث تلقائياً عند تغيّر ترقيمه"
+     ],
+     "answer": 3,
+     "explain": "الإحالة المتقاطعة تحفظ رقم الجدول أو العنوان وتتحدث مع تغيّر المستند، فتقل الأخطاء فى التقارير الطويلة.",
+     "source": "Microsoft Support — Create a cross-reference",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُضاف تسمية (Caption) تلقائية للأشكال والجداول؟",
+     "options": [
+      "بكتابة النص يدوياً",
+      "بإضافة صورة",
+      "باستخدام Insert Caption واختيار التسمية والترقيم",
+      "بحذف الجدول"
+     ],
+     "answer": 2,
+     "explain": "التسميات تُرقَّم تلقائياً بحسب النوع، ويمكن إدراج قائمة أشكال، وتُحدَّث عند إضافة عناصر جديدة.",
+     "source": "Microsoft Support — Add, format, or delete captions",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة جزء التنقل (Navigation Pane)؟",
+     "options": [
+      "طباعة الصفحات",
+      "حفظ الملف",
+      "التنقل بين العناوين والبحث السريع فى مستند طويل",
+      "تغيير اللغة"
+     ],
+     "answer": 2,
+     "explain": "الجزء يعرض العناوين المبنية على الأنماط ويتيح القفز بين الأقسام وإعادة ترتيبها بالسحب.",
+     "source": "Microsoft Support — Use the Navigation pane",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تستبدل كلمة مع الحفاظ على تنسيقها الأصلى؟",
+     "options": [
+      "باستخدام Find and Replace مع خيارات التنسيق وترك حقل الاستبدال فارغاً",
+      "بنسخ النص",
+      "بالحذف والكتابة",
+      "بإعادة كتابة المستند"
+     ],
+     "answer": 0,
+     "explain": "حقل Replace الفارغ مع البحث عن التنسيق يزيل التنسيق دون تغيير النص، والعكس ممكن بتحديد التنسيق المطلوب.",
+     "source": "Microsoft Support — Find and replace text",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الفرق بين التعليق (Comment) والتغيير المتتبع (Tracked Change)؟",
+     "options": [
+      "التعليق ملاحظة لا تغيّر النص، والتغيير المتتبع تعديل فعلى موثق",
+      "التعليق يحذف النص",
+      "لا فرق",
+      "التغيير المتتبع للطباعة"
+     ],
+     "answer": 0,
+     "explain": "التعليقات للنقاش والملاحظات، أما التغييرات المتتبعة فهى تعديلات على النص يمكن قبولها أو رفضها.",
+     "source": "Microsoft Support — Track changes and comments",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُضمن ظهور المستند بالشكل نفسه على جهاز آخر؟",
+     "options": [
+      "بتغيير حجم الورق",
+      "بحذف الصور",
+      "بتضمين الخطوط (Embed Fonts) أو التصدير إلى PDF",
+      "بإرسال صورة"
+     ],
+     "answer": 2,
+     "explain": "الخطوط غير المثبتة تُستبدل فوربما يتغير التخطيط؛ تضمين الخطوط أو التصدير إلى PDF يحفظ الشكل النهائى.",
+     "source": "Microsoft Support — Embed fonts in a document",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة خصائص المستند (Document Properties)؟",
+     "options": [
+      "تغيير المحتوى",
+      "تغيير الخط",
+      "تسجيل العنوان والمؤلف والموضوع والكلمات المفتاحية للبحث والأرشفة",
+      "زيادة الصفحات"
+     ],
+     "answer": 2,
+     "explain": "الخصائص تُستخدم فى البحث والأرشفة وإدارة الإصدارات، ويجب مراجعتها قبل المشاركة الخارجية.",
+     "source": "Microsoft Support — View or change the properties for an Office file",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل ممارسة قبل إرسال مستند نهائى للعميل؟",
+     "options": [
+      "مراجعة الأنماط والترقيم والفهرس والتدقيق الإملائى وإزالة التعليقات والبيانات الشخصية",
+      "تحويله لصورة",
+      "تصغيره",
+      "إرساله مباشرة"
+     ],
+     "answer": 0,
+     "explain": "المراجعة النهائية تشمل الفهرس والأرقام والترويسات، وإزالة التعليقات والخصائص غير المطلوبة قبل الإرسال.",
+     "source": "Microsoft Support — Document Inspector",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
+  },
+  {
+   "id": "o10",
+   "title": "عروض PowerPoint الفعّالة",
+   "questions": [
+    {
+     "q": "ما وظيفة الشريحة الرئيسية (Slide Master)؟",
+     "options": [
+      "تسجيل الصوت",
+      "إضافة صورة لكل شريحة",
+      "ضبط التنسيق والخطوط والشعار والتخطيطات لكل الشرائح مرة واحدة",
+      "حذف الشرائح"
+     ],
+     "answer": 2,
+     "explain": "التعديل فى Slide Master ينعكس على كل الشرائح المرتبطة به، فيضمن الاتساق ويقلل العمل اليدوى.",
+     "source": "Microsoft Support — What is a slide master?",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الفرق بين التخطيط (Layout) والشريحة الرئيسية؟",
+     "options": [
+      "الرئيسية للصور",
+      "الرئيسية تحدد الهوية العامة، والتخطيطات تحدد ترتيب العناصر لكل نوع شريحة",
+      "التخطيط للطباعة",
+      "لا فرق"
+     ],
+     "answer": 1,
+     "explain": "الرئيسية تضبط الخلفية والخطوط، والتخطيطات (عنوان، عنوان ومحتوى، مقارنة) توزع العناصر وتُختار لكل شريحة.",
+     "source": "Microsoft Support — Apply a slide layout",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "أى نسبة أبعاد هى الشائعة للعروض الحديثة؟",
+     "options": [
+      "4:3",
+      "16:9",
+      "1:1",
+      "3:2"
+     ],
+     "answer": 1,
+     "explain": "16:9 تناسب الشاشات وأجهزة العرض الحديثة، أما 4:3 فكانت للأجهزة القديمة وقد تُترك فراغات.",
+     "source": "Microsoft Support — Change the size of your slides",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الحجم الأدنى المعتاد لخط نص الشريحة ليبقى مقروءاً؟",
+     "options": [
+      "40 نقطة",
+      "8 نقاط",
+      "12 نقطة",
+      "نحو 24 نقطة أو أكثر"
+     ],
+     "answer": 3,
+     "explain": "النص الأصغر من نحو 24 نقطة يصعب قراءته من آخر القاعة؛ ويُقلَّل النص بدلاً من تصغير الخط.",
+     "source": "Microsoft Support — Tips for creating effective presentations",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يتحسن وضوح الشريحة؟",
+     "options": [
+      "بإضافة مؤثرات صوتية",
+      "بألوان متعددة",
+      "بزيادة النص",
+      "بتباين قوى بين النص والخلفية ومساحة بيضاء كافية"
+     ],
+     "answer": 3,
+     "explain": "التباين والمساحة الفارغة وتقليل العناصر يوجهان الانتباه للرسالة، أما الزحام والألوان الكثيرة فيشتتان الانتباه.",
+     "source": "Microsoft Support — Make your PowerPoint presentations accessible",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة النص البديل (Alt Text) للصور؟",
+     "options": [
+      "تلوين الصورة",
+      "تكبير الصورة",
+      "وصف الصورة لقارئات الشاشة ولمن لا تظهر لديه الصورة",
+      "ضغط الصورة"
+     ],
+     "answer": 2,
+     "explain": "النص البديل يوضح مضمون الصورة ووظيفتها، وهو شرط أساسى لإمكانية الوصول.",
+     "source": "Microsoft Support — Add alternative text to a shape, picture, chart",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يُهم ترتيب القراءة (Reading Order) فى الشرائح؟",
+     "options": [
+      "لتقليل حجم الملف",
+      "لتغيير الألوان",
+      "لأن قارئ الشاشة يتبع ترتيب العناصر، والترتيب الخاطئ يربك المستخدم",
+      "لتسريع العرض"
+     ],
+     "answer": 2,
+     "explain": "ترتيب العناصر يحدد تسلسل القراءة الصوتية، ويُضبط من جزء Selection/Pane ليتبع المنطق البصرى.",
+     "source": "Microsoft Support — Make slides accessible (reading order)",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما القاعدة فى استخدام الحركات والانتقالات (Animations/Transitions)؟",
+     "options": [
+      "استخدام أكبر عدد",
+      "منعها تماماً",
+      "استخدامها فى كل سطر",
+      "استخدامها باعتدال لدعم المعنى لا للاستعراض"
+     ],
+     "answer": 3,
+     "explain": "الحركة المفيدة توجه الانتباه لتسلسل أو تغيير، والإكثار منها يبطئ العرض ويشوش على الرسالة.",
+     "source": "Microsoft Support — Animate text or objects",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة عرض المقدم (Presenter View)؟",
+     "options": [
+      "تسجيل العرض",
+      "عرض الملاحظات والوقت والشريحة التالية على شاشة المقدم فقط",
+      "تغيير التصميم",
+      "إخفاء الشرائح"
+     ],
+     "answer": 1,
+     "explain": "Presenter View يمنح المقدم ملاحظاته ومؤقتاً ومعاينة الشريحة التالية، بينما يرى الجمهور الشريحة فقط.",
+     "source": "Microsoft Support — Start the presentation and see your notes (Presenter view)",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما وظيفة ملاحظات المتحدث (Speaker Notes)؟",
+     "options": [
+      "تغيير التنسيق",
+      "تذكير المقدم بالنقاط والتفاصيل دون ازدحام الشريحة",
+      "إضافة صور",
+      "طباعتها للجمهور"
+     ],
+     "answer": 1,
+     "explain": "الملاحظات تحمل التفاصيل والأرقام التى تُقال شفهياً، فتبقى الشريحة موجزة وواضحة.",
+     "source": "Microsoft Support — Add speaker notes to your slides",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُشارك عرضاً بصيغة لا تتغير تنسيقاتها؟",
+     "options": [
+      "إرسال الخطوط",
+      "إرسال ملف PPTX فقط",
+      "إرسال صورة للشاشة",
+      "تصديره إلى PDF أو عرض شرائح (Slide Show) حسب الغرض"
+     ],
+     "answer": 3,
+     "explain": "PDF يحفظ الشكل للنشر والطباعة، أما العرض التقديمى (.ppsx) فيفتح مباشرة بوضع العرض؛ ويُبقى PPTX للتعديل.",
+     "source": "Microsoft Support — Save a presentation as PDF",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما مشكلة عدم توفر خط مستخدم فى العرض على جهاز آخر؟",
+     "options": [
+      "يُستبدل الخط تلقائياً فيتغير التخطيط وقد تنكسر الأسطر",
+      "يُحذف النص",
+      "لا مشكلة",
+      "يتحول النص لصورة"
+     ],
+     "answer": 0,
+     "explain": "استبدال الخطوط يغيّر المقاسات والالتفاف؛ الحل تضمين الخطوط أو استخدام خطوط قياسية أو التصدير إلى PDF.",
+     "source": "Microsoft Support — Benefits of embedding custom fonts",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل طريقة لإعادة ترتيب الشرائح بسرعة؟",
+     "options": [
+      "بالنسخ واللصق",
+      "بحذفها",
+      "من عرض فرز الشرائح (Slide Sorter) بالسحب والإفلات",
+      "بتغيير الحجم"
+     ],
+     "answer": 2,
+     "explain": "Slide Sorter يعرض مصغرات كل الشرائح فيسهل السحب لإعادة الترتيب ومراجعة التسلسل العام.",
+     "source": "Microsoft Support — Use Slide Sorter view",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يُنصح بضغط الصور (Compress Pictures) فى العرض؟",
+     "options": [
+      "لحذف الصور",
+      "لتقليل حجم الملف مع الحفاظ على جودة كافية للعرض",
+      "لزيادة السرعة فقط",
+      "لتحسين الجودة"
+     ],
+     "answer": 1,
+     "explain": "الصور عالية الدقة تُضخم الملف وتُبطئ الفتح والإرسال؛ الضغط المناسب للعرض يقلل الحجم دون أثر ملحوظ.",
+     "source": "Microsoft Support — Reduce the file size of a picture",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل ممارسة قبل تقديم عرض مهم؟",
+     "options": [
+      "الاعتماد على الحفظ الكامل",
+      "معاينة العرض على الجهاز والشاشة الفعليتين واختبار الوقت والوسائط",
+      "تغيير التصميم فى اللحظة الأخيرة",
+      "إضافة شرائح أكثر"
+     ],
+     "answer": 1,
+     "explain": "المعاينة على الجهاز الفعلى تكشف مشاكل الخطوط والدقة والصوت، وتجربة الوقت تضمن الالتزام بالمدة.",
+     "source": "Microsoft Support — Rehearse and set slide timings",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
+  },
+  {
+   "id": "o11",
+   "title": "إدارة التقويم والاجتماعات",
+   "questions": [
+    {
+     "q": "ما وظيفة مساعد الجدولة (Scheduling Assistant) فى Outlook؟",
+     "options": [
+      "عرض أوقات فراغ وانشغال الحاضرين واختيار موعد مناسب",
+      "إرسال البريد",
+      "حذف الاجتماعات",
+      "تسجيل المكالمات"
+     ],
+     "answer": 0,
+     "explain": "المساعد يعرض جدول كل مدعو وحالته (متاح/مشغول) ويقترح أوقاتاً مشتركة، فيقلل التنسيق اليدوى والتعارض.",
+     "source": "Microsoft Support — Use the Scheduling Assistant",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ماذا تعنى حالة «Tentative» فى دعوة اجتماع؟",
+     "options": [
+      "عدم العلم",
+      "رفض الدعوة",
+      "قبول مبدئى غير مؤكد مع إمكانية التغيير",
+      "قبول نهائى"
+     ],
+     "answer": 2,
+     "explain": "Tentative يعنى أن المدعو قد يحضر لكنه غير مؤكد، ويرى المنظم الحالة فيقرر ما إذا كان الموعد مناسباً.",
+     "source": "Microsoft Support — Respond to a meeting invitation",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُعدَّل نسخة واحدة من اجتماع متكرر دون تغيير السلسلة؟",
+     "options": [
+      "بفتح النسخة واختيار «هذا الحدث فقط» عند التعديل",
+      "بحذف السلسلة",
+      "بتغيير العنوان",
+      "بإعادة إنشاء الاجتماع"
+     ],
+     "answer": 0,
+     "explain": "اختيار «This occurrence only» يعدل نسخة واحدة، أما «The entire series» فيغيّر كل التكرارات، ويجب اختيار الصحيح.",
+     "source": "Microsoft Support — Change a recurring appointment or meeting",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يُهم تحديد المنطقة الزمنية فى الدعوة؟",
+     "options": [
+      "لأن التقويم لا يعمل بدونها",
+      "لأن الحاضرين فى مناطق مختلفة وقد يختلف الوقت الفعلى عن المتوقع",
+      "لتقليل التكلفة",
+      "لتحسين الشكل"
+     ],
+     "answer": 1,
+     "explain": "الدعوة تعرض الوقت حسب منطقة كل مدعو؛ تحديد المنطقة يمنع الالتباس ويضمن أن الجميع يحضر فى اللحظة نفسها.",
+     "source": "Microsoft Support — Time zones in Outlook",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الذى يجب أن تتضمنه دعوة الاجتماع؟",
+     "options": [
+      "مرفقات كثيرة",
+      "الموضوع فقط",
+      "الهدف وجدول الأعمال والمدة والمكان/الرابط والمطلوب من الحاضرين",
+      "قائمة الحضور فقط"
+     ],
+     "answer": 2,
+     "explain": "الدعوة الواضحة تحدد الهدف والنتيجة المتوقعة والأدوار، فتقل الاجتماعات غير المنتجة ويأتى الحاضرون مستعدين.",
+     "source": "Microsoft Support — Create a meeting request",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل ممارسة قبل حجز غرفة اجتماعات؟",
+     "options": [
+      "التحقق من توفر الغرفة وسعتها وتجهيزاتها عبر نظام حجز الموارد",
+      "استخدام أى غرفة فاضية",
+      "الحجز ثم الإلغاء",
+      "الحجز بأى اسم"
+     ],
+     "answer": 0,
+     "explain": "حجز المورد (Room Mailbox) يمنع التعارض ويضمن السعة والتجهيزات، ويمكن إضافة المورد كمدعو فى الدعوة.",
+     "source": "Microsoft Support — Add a room or resource mailbox",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يُنصح بترك فاصل زمنى بين الاجتماعات؟",
+     "options": [
+      "لتوفير القاعات",
+      "لأن التقويم يمنع التلاصق",
+      "لتقليل عدد الاجتماعات",
+      "للتنقل والتحضير والراحة وتقليل التأخير"
+     ],
+     "answer": 3,
+     "explain": "الفواصل تسمح بإنهاء الاجتماع السابق وتحضير التالى، وتقلل الإجهاد وتحسّن جودة المشاركة.",
+     "source": "Microsoft Support — Calendar productivity tips",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ماذا يحدث عند تحديث الاجتماع وإرسال التحديث للمدعوين؟",
+     "options": [
+      "يُحذف الاجتماع",
+      "لا يتغير شىء",
+      "يُلغى الحضور",
+      "يتحدث الاجتماع فى تقاويمهم ويُنبَّهون بالتغيير"
+     ],
+     "answer": 3,
+     "explain": "التحديث يغيّر التفاصيل عند الجميع ويُرسل إشعاراً، بينما الإلغاء يزيل الاجتماع من التقاويم مع إشعار.",
+     "source": "Microsoft Support — Update or cancel a meeting",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما العنصر الأهم فى محضر الاجتماع (Minutes)؟",
+     "options": [
+      "التاريخ",
+      "مكان الاجتماع",
+      "أسماء الحضور فقط",
+      "القرارات والمهام والمسؤول والموعد النهائى"
+     ],
+     "answer": 3,
+     "explain": "المحضر القيم يوثق ما اتُّفق عليه ومن ينفذه ومتى، ويُرسل بعد الاجتماع للتأكيد.",
+     "source": "Microsoft Support — Take meeting notes",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الإجراء الصحيح قبل تسجيل الاجتماع أو مكالمة؟",
+     "options": [
+      "إبلاغ الحاضرين والحصول على موافقتهم والالتزام بقواعد المؤسسة",
+      "التسجيل سراً",
+      "التسجيل مباشرة",
+      "تسجيل الصوت فقط"
+     ],
+     "answer": 0,
+     "explain": "التسجيل يمس الخصوصية ويخضع لقوانين ولوائح داخلية؛ الإبلاغ والموافقة يحميان الأطراف ويحددان استخدام التسجيل.",
+     "source": "Microsoft Support — Record a meeting in Teams",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُمنح صلاحية إدارة التقويم لزميل نيابة عنك؟",
+     "options": [
+      "بإرسال الدعوات له",
+      "بحذف التقويم",
+      "عبر Delegate Access بصلاحيات محددة",
+      "بمشاركة كلمة المرور"
+     ],
+     "answer": 2,
+     "explain": "التفويض يمنح صلاحية محددة (قراءة/إنشاء/تعديل) دون مشاركة كلمة المرور، ويُوثق من يمكنه رؤية التفاصيل.",
+     "source": "Microsoft Support — Share and delegate your calendar",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة حالة «Free/Busy» عند مشاركة التقويم؟",
+     "options": [
+      "إظهار أوقات الانشغال دون كشف موضوع الاجتماع",
+      "تغيير المنطقة الزمنية",
+      "حذف الاجتماع",
+      "عرض تفاصيل الاجتماع"
+     ],
+     "answer": 0,
+     "explain": "Free/Busy يحمى الخصوصية: يعرف الآخرون أنك مشغول دون رؤية تفاصيل ما تفعله.",
+     "source": "Microsoft Support — Change calendar permissions",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الاستخدام المناسب لميزة «الرد التلقائى» (Out of Office)؟",
+     "options": [
+      "حذف البريد",
+      "إبلاغ المرسلين بغيابك ومدة الغياب وبديل للتواصل",
+      "تأجيل الاجتماع",
+      "إرسال دعوات"
+     ],
+     "answer": 1,
+     "explain": "الرد التلقائى يحدد المدة وجهة الاتصال البديلة، ويُفعَّل قبل الغياب ويُلغى بعده لتجنب رسائل مضللة.",
+     "source": "Microsoft Support — Send automatic out of office replies",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يُقلَّل خطر تعارض المواعيد (Double Booking)؟",
+     "options": [
+      "بحذف المواعيد القديمة",
+      "بمراجعة التقويم قبل القبول فقط",
+      "بمراجعة التوفر وتجنب قبول اجتماعين فى الوقت نفسه واستخدام مساعد الجدولة",
+      "بإلغاء التنبيهات"
+     ],
+     "answer": 2,
+     "explain": "القبول فى موعد مشغول يخلق تعارضاً؛ الأفضل اقتراح بديل أو تعديل الحالة بدلاً من الالتزام المزدوج.",
+     "source": "Microsoft Support — Calendar best practices",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أفضل ممارسة بعد انتهاء الاجتماع؟",
+     "options": [
+      "الأرشفة الفورية",
+      "إرسال ملخص بالقرارات والمهام والمواعيد النهائية ومتابعة التنفيذ",
+      "حذف الدعوة",
+      "تغيير العنوان"
+     ],
+     "answer": 1,
+     "explain": "الملخص المكتوب يحوّل النقاش إلى التزامات واضحة، والمتابعة تضمن أن المهام لا تُنسى.",
+     "source": "Microsoft Support — Follow up after a meeting",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
+  },
+  {
+   "id": "o12",
+   "title": "تنظيم الملفات وأمن المعلومات المكتبى",
+   "questions": [
+    {
+     "q": "أى نظام تسمية للملفات هو الأنسب للعمل المكتبى؟",
+     "options": [
+      "تاريخ بصيغة YYYY-MM-DD ثم الموضوع ثم الإصدار",
+      "رقم عشوائى",
+      "أسماء طويلة بالجمل",
+      "أسماء عشوائية"
+     ],
+     "answer": 0,
+     "explain": "التاريخ الدولى فى البداية يرتب الملفات زمنياً، والموضوع والإصدار يسهلان البحث والتمييز بين النسخ.",
+     "source": "Microsoft Support — File naming best practices",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة بنية مجلدات ثابتة للمشروع؟",
+     "options": [
+      "تسهيل الوصول والصلاحيات والأرشفة ومنع التكرار",
+      "تقليل المساحة",
+      "زيادة عدد الملفات",
+      "إبطاء البحث"
+     ],
+     "answer": 0,
+     "explain": "التقسيم الواضح (مدخلات، مخرجات، مراجع، أرشيف) يحدد مكان كل ملف ويسمح بضبط الصلاحيات حسب الحاجة.",
+     "source": "Microsoft Support — Organize files in OneDrive",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف يُستعاد إصدار سابق من ملف فى OneDrive/SharePoint؟",
+     "options": [
+      "بإعادة إنشاء الملف",
+      "بنسخ الملف",
+      "بالبحث فى سلة المحذوفات",
+      "من Version History واختيار الإصدار ثم Restore"
+     ],
+     "answer": 3,
+     "explain": "سجل الإصدارات يحفظ نسخاً مؤرخة، ويمكن استعراضها واستعادتها أو تنزيلها عند حدوث خطأ أو تعديل غير مرغوب.",
+     "source": "Microsoft Support — Restore a previous version of a file",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما مبدأ الحد الأدنى من الصلاحيات (Least Privilege) فى مشاركة الملفات؟",
+     "options": [
+      "منح كل شخص ما يحتاجه فقط (عرض أو تعليق أو تحرير)",
+      "منح الجميع تحريراً",
+      "منح صلاحية كاملة مؤقتاً",
+      "إلغاء المشاركة"
+     ],
+     "answer": 0,
+     "explain": "تحديد الصلاحية بحسب الحاجة يقلل خطر التعديل أو الحذف أو التسريب، ويُفضل رابط عرض أو تعليق بدلاً من تحرير.",
+     "source": "Microsoft Support — Share files and set permissions",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يُفضل إرسال رابط إلى ملف بدل مرفق فى كثير من الحالات؟",
+     "options": [
+      "لأن الرابط يعرض النسخة المحدثة ويتحكم فى الصلاحيات ويقلل حجم البريد",
+      "لأن المرفقات لا تصل",
+      "لأن الرابط أسرع دائماً",
+      "لأن المرفقات غير آمنة دائماً"
+     ],
+     "answer": 0,
+     "explain": "الرابط يضمن أن الجميع يرى النسخة الحالية، ويحدد من يستطيع الوصول، ويتجنب نسخاً متعددة متضاربة.",
+     "source": "Microsoft Support — Attach files vs sharing links",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما أهمية المصادقة متعددة العوامل (MFA)؟",
+     "options": [
+      "تقليل عدد الملفات",
+      "تسريع الدخول",
+      "إضافة طبقة تحقق ثانية تمنع الدخول حتى لو سُرقت كلمة المرور",
+      "تشفير البريد"
+     ],
+     "answer": 2,
+     "explain": "MFA يوقف أغلب محاولات الدخول المسروقة لأن المهاجم يحتاج عاملاً ثانياً لا يملكه.",
+     "source": "Microsoft Support — What is: Multifactor authentication",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "لماذا يُنصح باستخدام مدير كلمات مرور؟",
+     "options": [
+      "لحذف الحسابات",
+      "لتسريع الجهاز",
+      "لتوليد كلمات مرور قوية وفريدة وحفظها بأمان دون إعادة استخدام",
+      "لتذكير المواعيد"
+     ],
+     "answer": 2,
+     "explain": "إعادة استخدام كلمة المرور تجعل اختراق موقع خطراً على كل الحسابات؛ المدير يولّد ويحفظ كلمات فريدة.",
+     "source": "Microsoft Support — Password manager guidance",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما قاعدة النسخ الاحتياطى 3-2-1؟",
+     "options": [
+      "ثلاث نسخ على قرص واحد",
+      "نسخة سحابية فقط",
+      "نسختان فقط",
+      "ثلاث نسخ من البيانات على وسيطين مختلفين ونسخة خارج الموقع"
+     ],
+     "answer": 3,
+     "explain": "القاعدة تحمى من تلف الوسيط أو السرقة أو الحريق: ثلاث نسخ، وسيطان مختلفان، واحدة خارج الموقع.",
+     "source": "Microsoft Support — Back up your files",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الفرق بين الحذف والأرشفة؟",
+     "options": [
+      "الحذف للأرشفة",
+      "لا فرق",
+      "الأرشفة تحذف",
+      "الحذف يزيل الملف، والأرشفة تحفظه للرجوع مع إبعاده عن العمل اليومى"
+     ],
+     "answer": 3,
+     "explain": "الأرشفة تحفظ السجل وفق سياسة الاحتفاظ وتقلل الفوضى، أما الحذف فقد يكون نهائياً بعد مدة سلة المحذوفات.",
+     "source": "Microsoft Support — Archive items in Outlook and OneDrive",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُصنَّف البيانات المكتبية من حيث الحساسية؟",
+     "options": [
+      "حسب النوع فقط",
+      "حسب الحجم",
+      "إلى عامة وداخلية وسرية/مقيدة، ولكل فئة قواعد مشاركة",
+      "لا تصنيف"
+     ],
+     "answer": 2,
+     "explain": "التصنيف يحدد من يصل وماذا يُشارك خارجياً، ويمنع تسريب بيانات العملاء أو المعلومات الداخلية.",
+     "source": "Microsoft Purview — Data classification guidance",
+     "sourceUrl": "https://learn.microsoft.com/en-us/purview/"
+    },
+    {
+     "q": "كيف يُحمى ملف يحتوى بيانات حساسة عند إرساله؟",
+     "options": [
+      "بتغيير الاسم",
+      "بتحويله لصورة",
+      "بتشفيره أو حمايته بكلمة مرور وإرسال كلمة المرور بقناة منفصلة",
+      "بضغطه فقط"
+     ],
+     "answer": 2,
+     "explain": "التشفير يمنع القراءة عند الاعتراض، وإرسال كلمة المرور بقناة مختلفة يمنع وصولها مع الملف.",
+     "source": "Microsoft Support — Protect a document with a password",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "متى يُستخدم PDF/A بدل PDF العادى؟",
+     "options": [
+      "للطباعة السريعة",
+      "للأرشفة طويلة الأمد لأنه يحفظ الشكل والخطوط دون اعتماد على برامج أخرى",
+      "للتعديل",
+      "للمشاركة السريعة"
+     ],
+     "answer": 1,
+     "explain": "PDF/A معيار أرشفة يضمن قابلية العرض على المدى الطويل، ويُستخدم للوثائق التى يجب حفظها بصيغتها.",
+     "source": "ISO 19005 - PDF/A / Microsoft Support",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "كيف تُدار المشاركة الخارجية بأمان؟",
+     "options": [
+      "برابط مفتوح للجميع دائماً",
+      "بتحديد أشخاص بعينهم وتاريخ انتهاء وصلاحية عرض فقط",
+      "بمشاركة الحساب",
+      "بإرسال الملف بالبريد فقط"
+     ],
+     "answer": 1,
+     "explain": "روابط «أى شخص» قد تتسرب؛ الأفضل أشخاص محددون وصلاحية محدودة وانتهاء صلاحية وإمكانية الإلغاء.",
+     "source": "Microsoft Support — Manage sharing settings for OneDrive and SharePoint",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما فائدة المزامنة (Sync) بدل الرفع اليدوى المتكرر؟",
+     "options": [
+      "تقليل الأمان",
+      "الحفاظ على نسخة محدثة تلقائياً وإتاحة العمل دون اتصال مع مزامنة التغييرات",
+      "حذف الملفات",
+      "زيادة الاستهلاك"
+     ],
+     "answer": 1,
+     "explain": "المزامنة تنقل التغييرات تلقائياً وتقلل نسخ «final-final»، مع الحاجة لمراقبة مساحة التخزين والتعارضات.",
+     "source": "Microsoft Support — Sync files with OneDrive",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    },
+    {
+     "q": "ما الإجراء الصحيح قبل حذف ملف قد يكون مستخدماً؟",
+     "options": [
+      "إعادة تسميته",
+      "التحقق من عدم وجود مراجع أو مشاركات والرجوع لسياسة الاحتفاظ ثم الأرشفة بدلاً من الحذف",
+      "نقله",
+      "الحذف مباشرة"
+     ],
+     "answer": 1,
+     "explain": "الحذف قد يكسر روابط أو يفقد سجلاً مطلوباً؛ يُراجع الاستخدام وسياسة الاحتفاظ وتُفضل الأرشفة.",
+     "source": "Microsoft Support — Restore deleted files",
+     "sourceUrl": "https://support.microsoft.com/en-us/office"
+    }
+   ]
   }
  ]
 }

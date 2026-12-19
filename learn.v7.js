@@ -56,8 +56,9 @@
             '<a class="btn ghost" href="cards.html?s=' + sec.id + '">بطاقات المراجعة</a></div>' +
           "</div></div>" +
 
-          '<div class="sechead"><h2>النماذج</h2><span class="small muted">' + attempts.length + " محاولة على هذا القسم</span></div>" +
-          '<div class="grid auto">' + sec.models.map(function (m) { return modelCard(sec, m); }).join("") + "</div>" +
+          '<div class="sechead"><h2>النماذج</h2><span class="small muted">' + sec.models.length + " نموذجًا · " + attempts.length + " محاولة على هذا القسم</span></div>" +
+          '<div class="grid auto" id="modelGrid"></div>' +
+          '<div class="center" style="margin-top:16px"><button class="btn ghost" id="moreModels" type="button"></button></div>' +
 
           (sec.models.some(function (m) { return m.src; }) ?
             '<div class="card flat" style="margin-top:20px"><h3>المصادر الأساسية</h3><ul class="list">' +
@@ -65,6 +66,22 @@
               return "<li>" + icon("doc", "ic16") + "<span>" + esc(s.label) + (s.url ? ' — <a href="' + esc(s.url) + '" target="_blank" rel="noopener">فتح</a>' : "") + "</span></li>";
             }).join("") + "</ul></div>" : "");
         U.setHTML(html);
+
+        /* تحميل تدريجى: 12 نموذجًا فى المرة، مهما كان عدد النماذج فى القسم */
+        var PAGE = 12, shown = PAGE;
+        var grid = $("#modelGrid"), more = $("#moreModels");
+        function drawModels() {
+          grid.innerHTML = sec.models.slice(0, shown).map(function (m) { return modelCard(sec, m); }).join("");
+          var left = sec.models.length - shown;
+          if (left > 0) {
+            more.style.display = "";
+            more.textContent = "عرض " + Math.min(PAGE, left) + " نموذجًا إضافيًا (بقى " + left + ")";
+          } else {
+            more.style.display = "none";
+          }
+        }
+        more.onclick = function () { shown += PAGE; drawModels(); };
+        drawModels();
       });
     }).catch(U.fail);
   };

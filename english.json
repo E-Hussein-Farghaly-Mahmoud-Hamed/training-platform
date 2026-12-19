@@ -990,6 +990,1854 @@
     "label": "British Council + Microsoft Style Guide",
     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
    }
+  },
+  {
+   "id": "english-4",
+   "title": "النموذج الرابع: أزمنة الفعل",
+   "questions": [
+    {
+     "q": "أكمل الجملة: The team ___ a progress report every Friday.",
+     "options": [
+      "submits",
+      "submitted",
+      "has submitted",
+      "is submitting"
+     ],
+     "answer": 0,
+     "explain": "المضارع البسيط يُستخدم للعادات والمواعيد المتكررة مع ظرف مثل every Friday، ويأخذ الفعل المفرد s في الغائب.",
+     "source": "Cambridge Dictionary – Grammar: Present simple"
+    },
+    {
+     "q": "أكمل الجملة: Please be quiet, I ___ on the quarterly report right now.",
+     "options": [
+      "work",
+      "am working",
+      "have worked",
+      "worked"
+     ],
+     "answer": 1,
+     "explain": "المضارع المستمر يصف عملاً يجري الآن مع right now، بخلاف المضارع البسيط الذي يصف عادة أو حقيقة عامة.",
+     "source": "Cambridge Dictionary – Grammar: Present continuous"
+    },
+    {
+     "q": "أكمل الجملة: I ___ the client yesterday morning.",
+     "options": [
+      "call",
+      "have called",
+      "called",
+      "am calling"
+     ],
+     "answer": 2,
+     "explain": "yesterday morning زمن منتهٍ ومحدد، فيأخذ الماضي البسيط called. المضارع التام لا يُستخدم مع زمن ماضٍ محدد.",
+     "source": "Cambridge Dictionary – Grammar: Past simple"
+    },
+    {
+     "q": "أكمل الجملة: I was writing the email when the system ___ down.",
+     "options": [
+      "has gone",
+      "goes",
+      "was going",
+      "went"
+     ],
+     "answer": 3,
+     "explain": "الماضي المستمر يصف حدثاً طويلاً في الخلفية، والماضي البسيط يصف الحدث القاطع الذي وقع في أثنائه.",
+     "source": "Cambridge Dictionary – Grammar: Past continuous"
+    },
+    {
+     "q": "أكمل الجملة: I ___ the report, so you can review it now.",
+     "options": [
+      "have finished",
+      "finish",
+      "finished yesterday",
+      "am finishing"
+     ],
+     "answer": 0,
+     "explain": "المضارع التام يربط حدثاً ماضياً بنتيجة تهم الآن: العمل منتهٍ والتقرير جاهز للمراجعة. وذكر زمن منتهٍ مثل yesterday يمنع استخدامه.",
+     "source": "Cambridge Dictionary – Grammar: Present perfect"
+    },
+    {
+     "q": "أكمل الجملة: She ___ on this project since March.",
+     "options": [
+      "is working",
+      "has been working",
+      "works",
+      "worked"
+     ],
+     "answer": 1,
+     "explain": "since مع فعل مستمر حتى الآن تحتاج المضارع التام المستمر، لأنه يجمع بين الاستمرار والمدة الممتدة من نقطة في الماضي.",
+     "source": "Cambridge Dictionary – Grammar: Present perfect continuous"
+    },
+    {
+     "q": "أكمل الجملة: When I arrived at the office, the meeting ___ already started.",
+     "options": [
+      "has",
+      "was",
+      "had",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "الماضي التام had started يصف حدثاً وقع قبل حدث ماضٍ آخر. الترتيب الزمني هنا: بدء الاجتماع ثم وصولك.",
+     "source": "Cambridge Dictionary – Grammar: Past perfect"
+    },
+    {
+     "q": "أكمل الجملة: The deadline is tight, but I think we ___ finish on time.",
+     "options": [
+      "do",
+      "are",
+      "have",
+      "will"
+     ],
+     "answer": 3,
+     "explain": "will تُستخدم للتوقع أو الرأي المستقبلي مع أفعال مثل think، بخلاف going to التي تُستخدم لخطة أو نية مسبقة.",
+     "source": "Cambridge Dictionary – Grammar: Will or be going to"
+    },
+    {
+     "q": "أكمل الجملة: We ___ launch the new dashboard next quarter; the plan is approved.",
+     "options": [
+      "are going to",
+      "are launching now",
+      "launched",
+      "will"
+     ],
+     "answer": 0,
+     "explain": "be going to تناسب الخطة التي اتُخذ قرارها مسبقاً. أما will فتناسب القرار اللحظي أو التوقع غير المرتب.",
+     "source": "Cambridge Dictionary – Grammar: Will or be going to"
+    },
+    {
+     "q": "أكمل الجملة: I have worked here ___ three years.",
+     "options": [
+      "since",
+      "for",
+      "during",
+      "from"
+     ],
+     "answer": 1,
+     "explain": "for تُستخدم مع مدة زمنية مثل three years، وsince مع نقطة بداية محددة مثل 2023. الخلط بينهما من الأخطاء الشائعة.",
+     "source": "Cambridge Dictionary – Grammar: For and since"
+    },
+    {
+     "q": "أي كلمة تناسب الجملة: I have ___ sent the report, so it is already in your inbox.",
+     "options": [
+      "yet",
+      "never",
+      "already",
+      "ever"
+     ],
+     "answer": 2,
+     "explain": "already تعني أن الحدث وقع قبل الآن، وتُستخدم في الإيجاب مع المضارع التام. أما yet فتُستخدم في النفي والسؤال.",
+     "source": "Cambridge Dictionary – Grammar: Already, still or yet"
+    },
+    {
+     "q": "أي جملة صحيحة مع فعل حالٍ مثل know؟",
+     "options": [
+      "I have knowing the answer.",
+      "I am knowing the answer.",
+      "I am know the answer.",
+      "I know the answer."
+     ],
+     "answer": 3,
+     "explain": "أفعال الحالة مثل know وbelieve وown وprefer لا تُستخدم عادة في المضارع المستمر لأنها تعبر عن حالة لا عن عملية جارية.",
+     "source": "Cambridge Dictionary – Grammar: Verbs: state verbs"
+    },
+    {
+     "q": "أكمل الجملة: While I ___ the data, the power went off.",
+     "options": [
+      "was checking",
+      "check",
+      "have checked",
+      "checked"
+     ],
+     "answer": 0,
+     "explain": "while تدل على فترة مستمرة، فيأتي بعدها الماضي المستمر، ثم الحدث القاطع في الماضي البسيط.",
+     "source": "Cambridge Dictionary – Grammar: Past continuous"
+    },
+    {
+     "q": "أكمل الجملة: By the time the manager called, we ___ the analysis.",
+     "options": [
+      "have finished",
+      "had finished",
+      "finish",
+      "finished"
+     ],
+     "answer": 1,
+     "explain": "by the time تشير إلى حدث لاحق، وما قبله يكون ماضياً تاماً لأنه وقع أولاً. ويُستخدم had + التصريف الثالث.",
+     "source": "Cambridge Dictionary – Grammar: Past perfect"
+    },
+    {
+     "q": "ما الفرق بين have been to وhave gone to؟",
+     "options": [
+      "have gone to تعني الزيارة السابقة",
+      "have been to تعني المستقبل",
+      "have been to تعني زار المكان وعاد، وhave gone to تعني ذهب وما زال هناك",
+      "الاثنان متطابقان"
+     ],
+     "answer": 2,
+     "explain": "I have been to Cairo تعني زرت القاهرة ورجعت. أما She has gone to Cairo فتعني أنها ذهبت وما زالت هناك.",
+     "source": "Cambridge Dictionary – Grammar: Been or gone"
+    }
+   ]
+  },
+  {
+   "id": "english-5",
+   "title": "النموذج الخامس: حروف الجر وأدوات التعريف",
+   "questions": [
+    {
+     "q": "أي حرف جر صحيح: ___ 10 a.m.?",
+     "options": [
+      "at",
+      "on",
+      "by",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "at تُستخدم مع الساعة المحددة، in مع الفترات الطويلة مثل الشهور والسنوات، on مع الأيام والتواريخ.",
+     "source": "Cambridge Dictionary – Grammar: At, on and in (time)"
+    },
+    {
+     "q": "أي حرف جر صحيح: The meeting is ___ Monday.",
+     "options": [
+      "in",
+      "on",
+      "by",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "on تُستخدم مع أيام الأسبوع والتواريخ، مثل on Monday وon 15 May. أما in فمع الشهر أو السنة.",
+     "source": "Cambridge Dictionary – Grammar: At, on and in (time)"
+    },
+    {
+     "q": "ما الفرق بين by وuntil؟",
+     "options": [
+      "كلتاهما للمكان فقط",
+      "by للاستمرار وuntil للموعد النهائي",
+      "by تعني موعداً نهائياً يُنجز قبله، وuntil تعني استمراراً حتى وقت معين",
+      "الاثنان متطابقان"
+     ],
+     "answer": 2,
+     "explain": "Send it by Thursday يعني أرسله في موعد لا يتجاوز الخميس. أما Wait until Thursday فتعني استمر في الانتظار إلى الخميس.",
+     "source": "Cambridge Dictionary – Grammar: By and until"
+    },
+    {
+     "q": "أكمل الجملة: The project depends ___ the client's approval.",
+     "options": [
+      "in",
+      "of",
+      "for",
+      "on"
+     ],
+     "answer": 3,
+     "explain": "depend on تعبير ثابت بمعنى يعتمد على. ولا تُستخدم with أو of معه.",
+     "source": "Oxford Learner's Dictionaries – depend"
+    },
+    {
+     "q": "أكمل الجملة: I am interested ___ data analysis.",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "interested in تعبير ثابت يأتي بعده اسم أو فعل بـ-ing. أما interested to فتُستخدم قبل المصدر في حالات محددة مثل interested to hear.",
+     "source": "Oxford Learner's Dictionaries – interested"
+    },
+    {
+     "q": "أكمل الجملة: She is good ___ explaining technical issues.",
+     "options": [
+      "on",
+      "at",
+      "in",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "good at + اسم أو فعل بـ-ing تعني إجادة شيء. وتأتي good for بمعنى مفيد لشيء، وهي معنى مختلف.",
+     "source": "Oxford Learner's Dictionaries – good"
+    },
+    {
+     "q": "أي جملة صحيحة عند الحديث عن مجموعة عامة؟",
+     "options": [
+      "An engineers need strong communication skills.",
+      "The engineers need strong communication skills in general.",
+      "Engineers need strong communication skills.",
+      "The engineer need strong communication skills."
+     ],
+     "answer": 2,
+     "explain": "الجمع العام يأتي بلا أداة تعريف، مثل Engineers need... أما the engineers فتشير إلى مجموعة محددة معروفة للمتكلم والمستمع.",
+     "source": "Cambridge Dictionary – Grammar: The"
+    },
+    {
+     "q": "أي جملة صحيحة؟",
+     "options": [
+      "Informations are important.",
+      "An information is important.",
+      "The information is important for decision making always.",
+      "Information is important for decision making."
+     ],
+     "answer": 3,
+     "explain": "الاسم غير المعدود في المعنى العام يأتي بلا أداة ولا جمع: Information is important. وإضافة the تجعله معرفة محددة سبق ذكرها.",
+     "source": "Cambridge Dictionary – Grammar: A/an and the"
+    },
+    {
+     "q": "أي صياغة صحيحة للوقت؟",
+     "options": [
+      "on Monday morning",
+      "in Monday morning",
+      "at Monday morning",
+      "by Monday morning"
+     ],
+     "answer": 0,
+     "explain": "نقول on Monday morning لأن الأساس يوم محدد، وكذلك on the morning of 15 May. أما in the morning بلا يوم فتعني صباحاً بشكل عام.",
+     "source": "Cambridge Dictionary – Grammar: At, on and in (time)"
+    },
+    {
+     "q": "ما الفرق بين at the end وin the end؟",
+     "options": [
+      "in the end للمكان فقط",
+      "at the end تعني في نهاية شيء محدد، وin the end تعني أخيراً أو في النتيجة النهائية",
+      "at the end تعني أخيراً دائماً",
+      "الاثنان متطابقان"
+     ],
+     "answer": 1,
+     "explain": "at the end of the report تعني في آخر التقرير. أما in the end فتعني في المحصلة، مثل In the end we chose the simpler design.",
+     "source": "Cambridge Dictionary – Grammar: At the end or in the end"
+    },
+    {
+     "q": "ما الفرق بين on time وin time؟",
+     "options": [
+      "on time تعني مبكراً دائماً",
+      "in time تعني متأخراً",
+      "on time تعني في الموعد المحدد بالضبط، وin time تعني قبل فوات الوقت بوقت كافٍ",
+      "الاثنان متطابقان"
+     ],
+     "answer": 2,
+     "explain": "The train arrived on time تعني في موعده المحدد. أما We arrived in time to catch it فتعني وصلنا قبل أن يفوتنا القطار.",
+     "source": "Cambridge Dictionary – Grammar: On time or in time"
+    },
+    {
+     "q": "أكمل الجملة: I will send the file ___ email.",
+     "options": [
+      "with",
+      "on",
+      "in",
+      "by"
+     ],
+     "answer": 3,
+     "explain": "by email تعني عبر البريد الإلكتروني، وهي صيغة الوسيلة المعتادة. ونقول on the phone وin person.",
+     "source": "Oxford Learner's Dictionaries – by"
+    },
+    {
+     "q": "أكمل الجملة: We discussed the issue ___ the phone.",
+     "options": [
+      "on",
+      "at",
+      "in",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "on the phone تعبير ثابت بمعنى عبر الهاتف. وتُستخدم in person للحضور الشخصي، وby email للبريد.",
+     "source": "Oxford Learner's Dictionaries – phone"
+    },
+    {
+     "q": "أكمل الجملة: The report is ___ page 12.",
+     "options": [
+      "in",
+      "by",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "explain": "on page 12 هي الصيغة الشائعة للإشارة إلى موضع في صفحة محددة. أما in the report فتشير إلى داخل المستند ككل.",
+     "source": "Cambridge Dictionary – Grammar: At, on and in (place)"
+    }
+   ]
+  },
+  {
+   "id": "english-6",
+   "title": "النموذج السادس: الأفعال الناقصة والتأدب",
+   "questions": [
+    {
+     "q": "ما الفرق بين can وcould في الطلب؟",
+     "options": [
+      "could أكثر تأدباً وأقل مباشرة من can",
+      "الاثنان متطابقان دائماً",
+      "could للماضي فقط",
+      "can أكثر تأدباً"
+     ],
+     "answer": 0,
+     "explain": "Can you help me? طلب مباشر مقبول، وCould you help me? أكثر تأدباً. وفي المراسلات الرسمية تُستخدم could أو would.",
+     "source": "Cambridge Dictionary – Grammar: Can and could"
+    },
+    {
+     "q": "أي صيغة أنسب لطلب الإذن بشكل رسمي؟",
+     "options": [
+      "Can I leaving early?",
+      "May I leave early today?",
+      "I am leaving early, ok?",
+      "I leave early today?"
+     ],
+     "answer": 1,
+     "explain": "may تُستخدم لطلب الإذن في السياق الرسمي، وcan في السياق غير الرسمي. أما الصيغ الأخرى ففيها أخطاء تركيبية.",
+     "source": "Cambridge Dictionary – Grammar: May"
+    },
+    {
+     "q": "ما الفرق بين must وhave to؟",
+     "options": [
+      "have to أضعف دائماً",
+      "must للماضي فقط",
+      "must تعبر غالباً عن إلزام من المتكلم، وhave to عن إلزام خارجي من نظام أو قانون",
+      "الاثنان متطابقان تماماً"
+     ],
+     "answer": 2,
+     "explain": "I must finish this today تعني أنك تفرض ذلك على نفسك، وI have to submit the form تعني أن جهة خارجية تطلب ذلك. والفرق دقيق لكنه مفيد في الكتابة.",
+     "source": "Cambridge Dictionary – Grammar: Must and have to"
+    },
+    {
+     "q": "ما الفرق بين mustn't وdon't have to؟",
+     "options": [
+      "don't have to تعني المنع",
+      "mustn't تعني عدم الإلزام",
+      "الاثنان يعنيان المنع",
+      "mustn't تعني منعاً، وdon't have to تعني عدم وجود إلزام"
+     ],
+     "answer": 3,
+     "explain": "You mustn't share the password تعني ممنوع المشاركة. أما You don't have to attend فتعني أن الحضور غير مطلوب، ويمكنك الحضور إن أردت.",
+     "source": "Cambridge Dictionary – Grammar: Mustn't and don't have to"
+    },
+    {
+     "q": "ماذا تعني could have finished في جملة: We could have finished yesterday؟",
+     "options": [
+      "أن الإنهاء كان ممكناً بالأمس لكنه لم يحدث",
+      "أن العمل انتهى فعلاً أمس",
+      "أن الإنهاء مستحيل",
+      "أن العمل سيتم غداً"
+     ],
+     "answer": 0,
+     "explain": "could have + التصريف الثالث تعبر عن إمكانية في الماضي لم تتحقق. أما if we had started earlier فتوضح الشرط الذي منعها.",
+     "source": "Cambridge Dictionary – Grammar: Could have"
+    },
+    {
+     "q": "أي صيغة أنسب لعرض المساعدة؟",
+     "options": [
+      "I prepare the slides?",
+      "Would you like me to prepare the slides?",
+      "Do you prepare the slides for me?",
+      "You must prepare the slides."
+     ],
+     "answer": 1,
+     "explain": "Would you like me to + المصدر صيغة مهذبة لعرض المساعدة، تترك القرار للطرف الآخر بدلاً من إعلان ما ستفعله.",
+     "source": "Cambridge Dictionary – Grammar: Would"
+    },
+    {
+     "q": "أي صيغة أنسب لطلب مهذب في بريد؟",
+     "options": [
+      "I wonder you review the draft.",
+      "You must review the draft.",
+      "I was wondering if you could review the draft.",
+      "Review the draft now."
+     ],
+     "answer": 2,
+     "explain": "I was wondering if you could صيغة مهذبة وغير مباشرة تُستخدم كثيراً في مراسلات العمل. وهي أنسب من الأمر المباشر مع زميل أو مدير.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "ماذا يعني Do you mind if I open the window؟",
+     "options": [
+      "أمر بفتح النافذة",
+      "سؤال عن الطقس",
+      "رفض فتح النافذة",
+      "طلب إذن بأدب، والموافقة تكون No, go ahead"
+     ],
+     "answer": 3,
+     "explain": "Do you mind if تعني هل تمانع. والموافقة تكون No, not at all أو No, go ahead، أما Yes فتعني أنك تمانع.",
+     "source": "Cambridge Dictionary – Grammar: Mind"
+    },
+    {
+     "q": "أي صيغة أنسب لاقتراح خطة على الفريق؟",
+     "options": [
+      "Shall we start with the data check?",
+      "We start with the data check?",
+      "Do we start the data check now?",
+      "You start the data check."
+     ],
+     "answer": 0,
+     "explain": "Shall we + المصدر صيغة اقتراح تعاونية شائعة في الاجتماعات. وهي ألطف من صيغة الأمر أو السؤال المباشر.",
+     "source": "Cambridge Dictionary – Grammar: Shall"
+    },
+    {
+     "q": "أكمل الجملة: Would you be able to ___ the meeting on Monday?",
+     "options": [
+      "attends",
+      "attend",
+      "attending",
+      "attended"
+     ],
+     "answer": 1,
+     "explain": "be able to يأخذ الفعل في المصدر، وتعني القدرة. والصيغة الكاملة Would you be able to attend? أكثر تأدباً من Can you attend?",
+     "source": "Cambridge Dictionary – Grammar: Can, could, be able to"
+    },
+    {
+     "q": "ماذا تعني You'd better send it today؟",
+     "options": [
+      "اقتراح اختياري بلا أهمية",
+      "طلب إذن",
+      "نصيحة بضرورة الإرسال اليوم مع تحذير من نتيجة عدم الإرسال",
+      "إلزام قانوني بالإرسال"
+     ],
+     "answer": 2,
+     "explain": "had better تعطي نصيحة قوية تنطوي على تحذير، وهي أقرب إلى النصح الحازم من should. وتُختصر عادة إلى you'd better.",
+     "source": "Cambridge Dictionary – Grammar: Had better"
+    },
+    {
+     "q": "ما الفرق بين need to وneedn't؟",
+     "options": [
+      "need to للماضي فقط",
+      "needn't تعني المنع",
+      "الاثنان يعنيان الحاجة",
+      "need to تعني وجود حاجة، وneedn't تعني عدم وجود حاجة"
+     ],
+     "answer": 3,
+     "explain": "You need to sign the form تعني أن التوقيع مطلوب. أما You needn't sign it فتعني أنه غير مطلوب. والمنع يُعبَّر عنه بـmustn't.",
+     "source": "Cambridge Dictionary – Grammar: Need"
+    },
+    {
+     "q": "ماذا تعني العبارة: The server must have crashed؟",
+     "options": [
+      "استنتاج قوي عن سبب حدث في الماضي",
+      "سؤال عن وقت العطل",
+      "أمر بإسقاط الخادم",
+      "نفي حدوث العطل"
+     ],
+     "answer": 0,
+     "explain": "must have + التصريف الثالث تعبر عن استنتاج قوي من الأدلة، مثل توقف الخدمة فجأة. أما can't have فتعني استنتاجاً بأن شيئاً لم يحدث.",
+     "source": "Cambridge Dictionary – Grammar: Must have"
+    },
+    {
+     "q": "أي صيغة أنسب للاختلاف المهذب في اجتماع؟",
+     "options": [
+      "No.",
+      "I'm afraid I see it differently; could we check the numbers?",
+      "You are wrong.",
+      "That is a bad idea."
+     ],
+     "answer": 1,
+     "explain": "I'm afraid I see it differently تعبّر عن الاختلاف بأدب، وإضافة اقتراح عملي تحوّل الخلاف إلى نقاش. الرفض المباشر يزيد التوتر دون فائدة.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "أي عبارة تُستخدم للتحفظ (Hedging) في تقرير مهني؟",
+     "options": [
+      "Demand increases, no doubt.",
+      "Everyone knows demand will increase.",
+      "The results suggest that demand may increase.",
+      "Demand will definitely increase."
+     ],
+     "answer": 2,
+     "explain": "suggest وmay تخففان الادعاء وتناسبان البيانات غير القاطعة. والجزم المطلق بلا دليل يُضعف المصداقية عند المراجعة.",
+     "source": "Purdue OWL – Hedging in academic writing"
+    }
+   ]
+  },
+  {
+   "id": "english-7",
+   "title": "النموذج السابع: الشرط والتمني",
+   "questions": [
+    {
+     "q": "أي جملة تمثل الشرط الصفري (Zero Conditional)؟",
+     "options": [
+      "If you heat water to 100 degrees, it boils.",
+      "If I had time, I would help.",
+      "If it rains, we will cancel the trip.",
+      "If I had known, I would have called."
+     ],
+     "answer": 0,
+     "explain": "الشرط الصفري يصف حقيقة عامة أو نتيجة مؤكدة، ويأخذ المضارع البسيط في الجزأين. وهو المناسب للقواعد والإجراءات الثابتة.",
+     "source": "British Council LearnEnglish – Conditionals"
+    },
+    {
+     "q": "أكمل الجملة: If the client approves, we ___ start next week.",
+     "options": [
+      "would",
+      "will",
+      "were",
+      "had"
+     ],
+     "answer": 1,
+     "explain": "الشرط الأول يصف احتمالاً واقعياً في المستقبل: If + مضارع بسيط ثم will + المصدر.",
+     "source": "British Council LearnEnglish – Conditionals"
+    },
+    {
+     "q": "أكمل الجملة: If we had tested the system earlier, we ___ the bug before launch.",
+     "options": [
+      "will find",
+      "found",
+      "would have found",
+      "would find"
+     ],
+     "answer": 2,
+     "explain": "الشرط الثالث يصف ماضياً لم يحدث: If + had + التصريف الثالث ثم would have + التصريف الثالث. وهو شائع في تحليل ما بعد الحوادث.",
+     "source": "British Council LearnEnglish – Conditionals"
+    },
+    {
+     "q": "ماذا تعني unless في الجملة: We will not launch unless testing is complete؟",
+     "options": [
+      "سنطلق رغم اكتمال الاختبار",
+      "الاختبار غير مطلوب",
+      "سنطلق إذا لم يكتمل الاختبار",
+      "لن نطلق إلا إذا اكتمل الاختبار"
+     ],
+     "answer": 3,
+     "explain": "unless تعني إلا إذا، وهي نفي شرط. وتعادل if not، لكنها أكثر إيجازاً وتُستخدم كثيراً في شروط التسليم.",
+     "source": "Cambridge Dictionary – Grammar: Unless"
+    },
+    {
+     "q": "أي جملة صحيحة باستخدام provided that؟",
+     "options": [
+      "We will deliver on Monday, provided that the data arrives by Friday.",
+      "Provided that we will deliver, the data arrives.",
+      "We will deliver on Monday, provided the data arrive by Friday.",
+      "We deliver provided that Monday."
+     ],
+     "answer": 0,
+     "explain": "provided that تعني بشرط أن، ويأتي بعدها شرط بصيغة المضارع البسيط عند الحديث عن المستقبل، مثل بقية أدوات الشرط.",
+     "source": "Cambridge Dictionary – Grammar: Conditionals: if"
+    },
+    {
+     "q": "أي جملة تعبر عن تمنٍّ في الحاضر؟",
+     "options": [
+      "I wish I am having more time.",
+      "I wish I had more time to practice.",
+      "I wish I will have more time.",
+      "I wish I have more time."
+     ],
+     "answer": 1,
+     "explain": "I wish عن أمر في الحاضر يأخذ الماضي البسيط، مثل I wish I had more time. والتمني عن الماضي يأخذ had + التصريف الثالث.",
+     "source": "Cambridge Dictionary – Grammar: Wish"
+    },
+    {
+     "q": "أي جملة تعبر عن أسف على شيء لم يحدث في الماضي؟",
+     "options": [
+      "I wish I would study SQL earlier.",
+      "I wish I have studied SQL earlier.",
+      "I wish I had studied SQL earlier.",
+      "I wish I study SQL earlier."
+     ],
+     "answer": 2,
+     "explain": "الأسف على الماضي يُعبَّر عنه بـwish + had + التصريف الثالث. والمعنى: لم أدرس SQL مبكراً، وأتمنى لو أنني فعلت.",
+     "source": "Cambridge Dictionary – Grammar: Wish"
+    },
+    {
+     "q": "ماذا تعني if only في الجملة: If only we had checked the numbers؟",
+     "options": [
+      "طلب إذن",
+      "شرط واقعي قابل للتحقق",
+      "أمر بالتحقق",
+      "تمنٍّ قوي وأسف على عدم التحقق من الأرقام"
+     ],
+     "answer": 3,
+     "explain": "if only تعبر عن تمنٍّ قوي أو أسف، وغالباً عن ماضٍ لا يمكن تغييره. وتأخذ نفس أزمنة wish.",
+     "source": "Cambridge Dictionary – Grammar: If only"
+    },
+    {
+     "q": "ماذا تعني in case في الجملة: Save a backup in case the file is corrupted؟",
+     "options": [
+      "احفظ نسخة احتياطية تحسباً لاحتمال تلف الملف",
+      "احفظ نسخة إذا تلف الملف بالفعل",
+      "احفظ نسخة بعد تلف الملف",
+      "لا داعي لحفظ نسخة"
+     ],
+     "answer": 0,
+     "explain": "in case تعني تحسباً لاحتمال، أي الإجراء يُتخذ قبل الحدث لا بعده. والفرق مهم في تعليمات التشغيل والنسخ الاحتياطي.",
+     "source": "Cambridge Dictionary – Grammar: In case"
+    },
+    {
+     "q": "ماذا تعني otherwise في الجملة: Submit the form today; otherwise the application will be rejected؟",
+     "options": [
+      "رغم رفض الطلب",
+      "وإلا فسيُرفض الطلب",
+      "بعد رفض الطلب",
+      "لأن الطلب سيُرفض"
+     ],
+     "answer": 1,
+     "explain": "otherwise تعني وإلا، وتذكر النتيجة المترتبة على عدم تنفيذ ما سبق. وهي أداة مهمة في صياغة الشروط والتحذيرات.",
+     "source": "Cambridge Dictionary – otherwise"
+    },
+    {
+     "q": "ماذا تعني as long as في الجملة: You can work remotely as long as you attend the weekly meeting؟",
+     "options": [
+      "بدون حضور الاجتماع",
+      "لأنك تحضر الاجتماع",
+      "بشرط أن تحضر الاجتماع الأسبوعي",
+      "إلى أن يحين الاجتماع"
+     ],
+     "answer": 2,
+     "explain": "as long as تعني بشرط أن، وتُستخدم لتحديد شرط لازم للسماح بشيء. وهي قريبة من provided that في المعنى.",
+     "source": "Cambridge Dictionary – Grammar: As long as"
+    },
+    {
+     "q": "ماذا تعني even if في الجملة: I will finish the report even if it takes all night؟",
+     "options": [
+      "سأنجزه لأن الليل طويل",
+      "سأنجز التقرير إذا استغرق الليل",
+      "لن أنجز التقرير",
+      "سأنجز التقرير حتى لو استغرق الليل كله"
+     ],
+     "answer": 3,
+     "explain": "even if تعني حتى لو، وتؤكد أن النتيجة ثابتة بغض النظر عن الشرط. أما if وحدها فتربط النتيجة بالشرط.",
+     "source": "Cambridge Dictionary – Grammar: Even"
+    },
+    {
+     "q": "أي صياغة صحيحة: whether or not؟",
+     "options": [
+      "We will proceed whether or not the client replies.",
+      "We will proceed if or not the client replies.",
+      "We will proceed whether the client replies or no.",
+      "We will proceed whether or no the client replies."
+     ],
+     "answer": 0,
+     "explain": "whether or not تعني سواء أم لا، وتُستخدم لإثبات أن النتيجة لا تعتمد على الشرط. وتأتي في آخر العبارة أو بعد whether.",
+     "source": "Cambridge Dictionary – Grammar: Whether"
+    },
+    {
+     "q": "أي جملة صحيحة في الشرط الثاني؟",
+     "options": [
+      "If I were the team lead, I simplify the process.",
+      "If I were the team lead, I would simplify the process.",
+      "If I was the team lead, I will simplify the process.",
+      "If I am the team lead, I would simplify the process."
+     ],
+     "answer": 1,
+     "explain": "الشرط الثاني يأخذ were مع كل الضمائر في الأسلوب الرسمي، ثم would + المصدر. وهو يصف موقفاً غير واقعي في الحاضر.",
+     "source": "British Council LearnEnglish – Conditionals"
+    },
+    {
+     "q": "ماذا تعني العبارة: Had I known about the deadline, I would have planned differently؟",
+     "options": [
+      "لا علاقة بين الموعد والتخطيط",
+      "بما أنني عرفت بالموعد خططت بشكل مختلف",
+      "لو كنت أعرف بالموعد النهائي لخططت بشكل مختلف",
+      "سأعرف بالموعد وأخطط لاحقاً"
+     ],
+     "answer": 2,
+     "explain": "هذه صيغة الشرط الثالث بحذف if وتقديم had، وهي أسلوب رسمي شائع في الكتابة المهنية. والمعنى نفسه: If I had known.",
+     "source": "Cambridge Dictionary – Grammar: Conditionals: third and mixed"
+    }
+   ]
+  },
+  {
+   "id": "english-8",
+   "title": "النموذج الثامن: المبني للمجهول والكتابة الرسمية",
+   "questions": [
+    {
+     "q": "أي جملة في المبني للمجهول (Passive)؟",
+     "options": [
+      "The report is reviewed by the team every month.",
+      "The team reviews the report every month.",
+      "The team is reviewing the report.",
+      "The report reviews the team."
+     ],
+     "answer": 0,
+     "explain": "المبني للمجهول يتكون من be + التصريف الثالث، ويُستخدم عندما يكون الحدث أو الناتج أهم من الفاعل، أو حين لا يُعرف الفاعل.",
+     "source": "Purdue OWL – Active and Passive Voice"
+    },
+    {
+     "q": "أي جملة صحيحة في الماضي المبني للمجهول؟",
+     "options": [
+      "The data is collected yesterday.",
+      "The data was collected from three systems.",
+      "The data collected from three systems.",
+      "The data was collect from three systems."
+     ],
+     "answer": 1,
+     "explain": "الماضي البسيط المبني للمجهول هو was/were + التصريف الثالث. والصيغة المختصرة بلا be تكون ناقصة.",
+     "source": "Purdue OWL – Active and Passive Voice"
+    },
+    {
+     "q": "متى يكون المبني للمجهول أنسب؟",
+     "options": [
+      "دائماً في كل الجمل",
+      "في المحادثات الودية فقط",
+      "عندما يكون الفاعل غير معروف أو غير مهم، مثل وصف إجراء في تقرير",
+      "عندما تريد إخفاء مسؤوليتك عن خطأ"
+     ],
+     "answer": 2,
+     "explain": "المبني للمجهول يناسب التقارير والإجراءات حيث يهم الفعل نفسه. أما إخفاء المسؤولية عمداً فيُضعف الشفافية ويُقرأ سلباً في تقارير الأعطال.",
+     "source": "Purdue OWL – Active and Passive Voice"
+    },
+    {
+     "q": "متى يُفضل المبني للمعلوم (Active)؟",
+     "options": [
+      "أبداً في الكتابة الرسمية",
+      "في الوثائق التقنية فقط",
+      "عندما لا تعرف الفاعل",
+      "عندما يكون من قام بالفعل مهماً، مثل تحديد المسؤول عن قرار"
+     ],
+     "answer": 3,
+     "explain": "المعلوم أوضح وأقصر عندما يكون الفاعل مهماً: The manager approved the change أفضل من The change was approved.",
+     "source": "Purdue OWL – Active and Passive Voice"
+    },
+    {
+     "q": "أي صيغة رسمية مناسبة في تقرير؟",
+     "options": [
+      "It is recommended that the process be reviewed quarterly.",
+      "Somebody should review it.",
+      "We think you should maybe review it sometimes.",
+      "Review it, ok?"
+     ],
+     "answer": 0,
+     "explain": "It is recommended that + المصدر المجرد صيغة رسمية محايدة تناسب التقارير، وتُبعد الشخصنة عن التوصية.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "أي جملة أقرب إلى الأسلوب الرسمي؟",
+     "options": [
+      "We thought maybe let us postpone the launch.",
+      "A decision was made to postpone the launch.",
+      "We decided to postpone the launch.",
+      "Let us postpone the launch, ok?"
+     ],
+     "answer": 1,
+     "explain": "الصيغة الاسمية مع المبني للمجهول تُستخدم في الوثائق الرسمية عند عدم الحاجة لذكر الفاعل. لكن المعلوم أوضح في المراسلات العادية.",
+     "source": "Purdue OWL – Active and Passive Voice"
+    },
+    {
+     "q": "أي صيغة أنسب في بريد عمل رسمي؟",
+     "options": [
+      "I wanna tell you the report is ready.",
+      "Hey, report's done.",
+      "I would like to inform you that the report is ready.",
+      "Report ready, check it."
+     ],
+     "answer": 2,
+     "explain": "I would like to inform you that صيغة رسمية مهذبة. والاختصارات مثل wanna وreport's تناسب المحادثة لا المراسلات الرسمية.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "لماذا يُنصح بتجنب الاختصارات (Contractions) في الوثائق الرسمية؟",
+     "options": [
+      "لأنها غير مفهومة",
+      "لأنها تمنع الطباعة",
+      "لأنها تغير المعنى",
+      "لأن الصيغة الكاملة تبدو أكثر رسمية ووضوحاً في المستندات"
+     ],
+     "answer": 3,
+     "explain": "do not وcannot أنسب في العقود والتقارير الرسمية، بينما don't وcan't مقبولة في البريد اليومي مع الزملاء.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "أي صياغة صحيحة: due to؟",
+     "options": [
+      "The delay was due to a network failure.",
+      "Due to the network failed, we delayed.",
+      "The delay due to network failure happened.",
+      "The delay was due to because the network failed."
+     ],
+     "answer": 0,
+     "explain": "due to يأتي بعدها اسم أو عبارة اسمية. أما الجملة الكاملة بفعل فتحتاج because. ودمج due to مع because خطأ شائع.",
+     "source": "Cambridge Dictionary – Grammar: Because or because of"
+    },
+    {
+     "q": "أي كلمة أنسب في تقرير رسمي بدل get؟",
+     "options": [
+      "pick up",
+      "obtain",
+      "grab",
+      "snag"
+     ],
+     "answer": 1,
+     "explain": "obtain أو receive أنسب في الكتابة الرسمية من get. والمفردات العامية مثل grab تُستخدم في المحادثة لا في التقارير.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "أي صيغة أنسب لإحالة القارئ إلى ملاحظة مهمة؟",
+     "options": [
+      "Note deadline changed.",
+      "You should know deadline changed.",
+      "Please note that the deadline has changed.",
+      "Hey, deadline moved."
+     ],
+     "answer": 2,
+     "explain": "Please note that صيغة مهنية قصيرة وواضحة للفت الانتباه إلى معلومة مهمة، وتُستخدم في البريد والمستندات.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "أي جملة صحيحة في المبني للمجهول مع فعل ناقص؟",
+     "options": [
+      "All requests must submitted by Thursday.",
+      "All requests must be submit by Thursday.",
+      "All requests must being submitted by Thursday.",
+      "All requests must be submitted by Thursday."
+     ],
+     "answer": 3,
+     "explain": "مع الأفعال الناقصة يكون المبني للمجهول: must + be + التصريف الثالث. وهذه صيغة شائعة في السياسات والتعليمات.",
+     "source": "Purdue OWL – Active and Passive Voice"
+    },
+    {
+     "q": "أي صيغة أنسب لعرض نتائج تحليل غير قاطعة؟",
+     "options": [
+      "The results suggest that usage increased in Q3.",
+      "The results prove usage increased in Q3.",
+      "Usage increased, definitely.",
+      "Everybody knows usage increased."
+     ],
+     "answer": 0,
+     "explain": "suggest أو indicate تناسب النتائج التي تحتمل تفسيراً، وتحفظ مصداقيتك. والجزم بـprove يحتاج دليلاً أقوى من ارتباط إحصائي.",
+     "source": "Purdue OWL – Hedging in academic writing"
+    },
+    {
+     "q": "أي جملة أوضح وأقصر في تقرير مهني؟",
+     "options": [
+      "It was the case that the review had been completed.",
+      "The team completed the review on Monday.",
+      "The completion of the review occurred on Monday.",
+      "The review was completed by the team on Monday in a manner that was timely."
+     ],
+     "answer": 1,
+     "explain": "الجملة المباشرة بالمعلوم أقصر وأوضح. الإطالة الاسمية والكلمات الزائدة تُضعف الوضوح ولا تضيف معنى.",
+     "source": "Purdue OWL – Conciseness in writing"
+    },
+    {
+     "q": "ماذا تعني العبارة: for your reference؟",
+     "options": [
+      "للإلغاء",
+      "للتوقيع والإرجاع",
+      "لعلمك أو للرجوع إليه، عند إرفاق مستند لا يحتاج إجراء",
+      "للتنفيذ الفوري"
+     ],
+     "answer": 2,
+     "explain": "for your reference تُستخدم عند إرسال مستند للاطلاع فقط دون طلب إجراء. وإذا كان هناك إجراء مطلوب فالأفضل كتابته صريحاً.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    }
+   ]
+  },
+  {
+   "id": "english-9",
+   "title": "النموذج التاسع: أفعال مركبة في العمل",
+   "questions": [
+    {
+     "q": "ماذا يعني set up في جملة: We set up a shared folder for the team؟",
+     "options": [
+      "أنشأنا وهيأنا مجلداً مشتركاً",
+      "حذفنا المجلد",
+      "نسخنا المجلد",
+      "أغلقنا المجلد"
+     ],
+     "answer": 0,
+     "explain": "set up تعني إنشاء شيء وتجهيزه للاستخدام، مثل إعداد حساب أو مجلد أو اجتماع. وهي شائعة في سياق العمل التقني والإداري.",
+     "source": "Cambridge Dictionary – set up"
+    },
+    {
+     "q": "ماذا يعني carry out في جملة: We carried out a full inspection؟",
+     "options": [
+      "أجّلنا الفحص",
+      "أجرينا فحصاً كاملاً",
+      "طلبنا الفحص",
+      "ألغينا الفحص"
+     ],
+     "answer": 1,
+     "explain": "carry out تعني تنفيذ عمل أو إجراء، مثل إجراء فحص أو اختبار أو دراسة. وهي أكثر رسمية من do.",
+     "source": "Cambridge Dictionary – carry out"
+    },
+    {
+     "q": "ماذا يعني look into في جملة: I will look into the error؟",
+     "options": [
+      "سأحذف الخطأ",
+      "سأنظر إلى الصورة",
+      "سأتحقق من الخطأ وأبحث في سببه",
+      "سأتجاهل الخطأ"
+     ],
+     "answer": 2,
+     "explain": "look into تعني التحقيق أو البحث في موضوع. وهي مناسبة عندما تحتاج وقتاً لفحص مشكلة قبل تقديم حل.",
+     "source": "Cambridge Dictionary – look into"
+    },
+    {
+     "q": "ماذا يعني put off في جملة: We had to put off the meeting؟",
+     "options": [
+      "بدأنا الاجتماع",
+      "أطفأنا الأنوار",
+      "ألغينا الاجتماع",
+      "أجّلنا الاجتماع"
+     ],
+     "answer": 3,
+     "explain": "put off تعني التأجيل إلى وقت لاحق، بخلاف call off التي تعني الإلغاء تماماً. والفرق مهم في جدولة الاجتماعات.",
+     "source": "Cambridge Dictionary – put off"
+    },
+    {
+     "q": "ماذا يعني bring up في جملة: She brought up the budget issue؟",
+     "options": [
+      "طرحت موضوع الميزانية للنقاش",
+      "ألغت الميزانية",
+      "نسيت الميزانية",
+      "حلت مشكلة الميزانية"
+     ],
+     "answer": 0,
+     "explain": "bring up تعني إثارة موضوع للنقاش. وتُستخدم في الاجتماعات عند تقديم نقطة تحتاج قراراً أو توضيحاً.",
+     "source": "Cambridge Dictionary – bring up"
+    },
+    {
+     "q": "ماذا يعني sort out في جملة: We need to sort out the access permissions؟",
+     "options": [
+      "توثيق الصلاحيات فقط",
+      "حل مشكلة صلاحيات الوصول وترتيبها",
+      "حذف الصلاحيات",
+      "طلب صلاحيات جديدة فقط"
+     ],
+     "answer": 1,
+     "explain": "sort out تعني حل مشكلة أو تنظيم أمر معقد. وتُستخدم عندما يحتاج الموقف إلى ترتيب وتصحيح لا مجرد نقاش.",
+     "source": "Cambridge Dictionary – sort out"
+    },
+    {
+     "q": "ماذا يعني run out of في جملة: We ran out of storage space؟",
+     "options": [
+      "قسنا مساحة التخزين",
+      "أفرغنا مساحة التخزين",
+      "نفدت مساحة التخزين لدينا",
+      "زدنا مساحة التخزين"
+     ],
+     "answer": 2,
+     "explain": "run out of تعني نفاد شيء واستهلاكه بالكامل، مثل الوقت أو المساحة أو المواد. وتأتي غالباً في تحذيرات المشاريع.",
+     "source": "Cambridge Dictionary – run out of"
+    },
+    {
+     "q": "ماذا يعني take over في جملة: She took over the reporting task؟",
+     "options": [
+      "نسخت مهمة التقارير",
+      "رفضت مهمة التقارير",
+      "أنهت مهمة التقارير",
+      "تولّت مهمة إعداد التقارير من شخص آخر"
+     ],
+     "answer": 3,
+     "explain": "take over تعني تولي مسؤولية أو عمل كان بيد شخص آخر. وتُستخدم عند تسليم المهام أو تغيير المسؤوليات.",
+     "source": "Cambridge Dictionary – take over"
+    },
+    {
+     "q": "ماذا يعني hand in في جملة: Please hand in the report by Sunday؟",
+     "options": [
+      "سلّم التقرير بحلول الأحد",
+      "احتفظ بالتقرير",
+      "اقرأ التقرير",
+      "أرسل التقرير بالبريد فقط"
+     ],
+     "answer": 0,
+     "explain": "hand in تعني تسليم عمل مطلوب إلى الجهة المسؤولة، مثل تقرير أو واجب. وhand over أقرب إلى تسليم شيء مادي أو مسؤولية.",
+     "source": "Cambridge Dictionary – hand in"
+    },
+    {
+     "q": "ماذا يعني go over في جملة: Let us go over the numbers again؟",
+     "options": [
+      "نرسل الأرقام",
+      "نراجع الأرقام مرة أخرى بالتفصيل",
+      "نتجاوز الأرقام",
+      "نحذف الأرقام"
+     ],
+     "answer": 1,
+     "explain": "go over تعني المراجعة التفصيلية أو الشرح خطوة بخطوة. وتُستخدم قبل التسليم للتأكد من صحة التفاصيل.",
+     "source": "Cambridge Dictionary – go over"
+    },
+    {
+     "q": "ماذا يعني come up with في جملة: They came up with a simpler solution؟",
+     "options": [
+      "أخفوا حلاً أبسط",
+      "رفضوا حلاً أبسط",
+      "اقترحوا حلاً أبسط",
+      "نسخوا حلاً أبسط"
+     ],
+     "answer": 2,
+     "explain": "come up with تعني ابتكار فكرة أو اقتراح حل. وتُستخدم في العصف الذهني وحل المشكلات.",
+     "source": "Cambridge Dictionary – come up with"
+    },
+    {
+     "q": "ماذا يعني break down في جملة: The costs break down into three categories؟",
+     "options": [
+      "تُلغى التكاليف",
+      "تتوقف التكاليف",
+      "تزداد التكاليف ثلاث مرات",
+      "تنقسم التكاليف إلى ثلاث فئات"
+     ],
+     "answer": 3,
+     "explain": "break down تعني تقسيم شيء إلى أجزاء أو تفكيكه للفهم. وتُستخدم أيضاً لتعطل جهاز أو نظام عن العمل.",
+     "source": "Cambridge Dictionary – break down"
+    },
+    {
+     "q": "ماذا يعني back up في جملة: Back up the files before the upgrade؟",
+     "options": [
+      "خذ نسخة احتياطية من الملفات",
+      "أرسل الملفات",
+      "افتح الملفات",
+      "احذف الملفات"
+     ],
+     "answer": 0,
+     "explain": "back up تعني إنشاء نسخة احتياطية. وفي سياق آخر تعني دعم شخص أو رأي، ويُفهم المعنى من السياق.",
+     "source": "Cambridge Dictionary – back up"
+    },
+    {
+     "q": "ماذا يعني point out في جملة: He pointed out a mistake in the table؟",
+     "options": [
+      "صحح الخطأ بنفسه",
+      "أشار إلى خطأ في الجدول",
+      "تجاهل الخطأ",
+      "حذف الخطأ"
+     ],
+     "answer": 1,
+     "explain": "point out تعني لفت الانتباه إلى شيء. وهي مفيدة في المراجعات عندما تذكر ملاحظة دون أن تتولى التصحيح.",
+     "source": "Cambridge Dictionary – point out"
+    },
+    {
+     "q": "ماذا يعني follow through في جملة: We need someone who follows through on commitments؟",
+     "options": [
+      "شخص يفوّض كل شيء",
+      "شخص يبدأ المهام فقط",
+      "شخص يكمل ما بدأه ويلتزم بما وعد",
+      "شخص يتجنب الالتزام"
+     ],
+     "answer": 2,
+     "explain": "follow through تعني إكمال العمل حتى النهاية والوفاء بالالتزام. وهي صفة مطلوبة في العمل لأن البدء وحده لا يكفي.",
+     "source": "Cambridge Dictionary – follow through"
+    }
+   ]
+  },
+  {
+   "id": "english-10",
+   "title": "النموذج العاشر: مفردات المال والميزانية",
+   "questions": [
+    {
+     "q": "ما الفرق بين revenue وprofit؟",
+     "options": [
+      "revenue هي الإيراد الكلي قبل التكاليف، وprofit هو الربح بعد خصمها",
+      "الاثنان متطابقان",
+      "profit هو الإيراد الكلي",
+      "revenue هو الربح الصافي"
+     ],
+     "answer": 0,
+     "explain": "الإيراد يقيس ما دخل من بيع، والربح يقيس ما بقي بعد التكاليف والمصاريف. وخلط المصطلحين يفسد أي تحليل مالي.",
+     "source": "Cambridge Business English Dictionary – revenue"
+    },
+    {
+     "q": "ما معنى cost في المحاسبة؟",
+     "options": [
+      "الإيراد الكلي",
+      "التكلفة المرتبطة مباشرة بإنتاج سلعة أو خدمة",
+      "الضريبة فقط",
+      "الربح الصافي"
+     ],
+     "answer": 1,
+     "explain": "cost هي ما يُدفع لإنتاج أو تقديم شيء، مثل المواد أو وقت العمل. وتختلف عن expense التي تشمل مصاريف التشغيل العامة.",
+     "source": "Cambridge Business English Dictionary – cost"
+    },
+    {
+     "q": "ما معنى budget؟",
+     "options": [
+      "فاتورة غير مدفوعة",
+      "قرض بنكي",
+      "خطة مالية تحدد الإيراد والمصروف المتوقع لفترة",
+      "تقرير ضريبي"
+     ],
+     "answer": 2,
+     "explain": "budget خطة تقديرية للدخل والمصروف لفترة قادمة، وتُستخدم للمقارنة مع الأداء الفعلي واتخاذ قرارات الإنفاق.",
+     "source": "Cambridge Business English Dictionary – budget"
+    },
+    {
+     "q": "ما معنى invoice؟",
+     "options": [
+      "خطاب توصية",
+      "إيصال دفع مكتمل",
+      "عقد عمل",
+      "فاتورة تطلب الدفع مقابل سلعة أو خدمة مقدمة"
+     ],
+     "answer": 3,
+     "explain": "الفاتورة تُصدر بعد تقديم الخدمة أو قبلها بحسب الاتفاق، وتحدد المبلغ والمدة وطريقة الدفع. أما الإيصال فيثبت أن الدفع تم.",
+     "source": "Cambridge Business English Dictionary – invoice"
+    },
+    {
+     "q": "ما معنى cash flow؟",
+     "options": [
+      "حركة النقد الداخل والخارج من العمل خلال فترة",
+      "مبلغ الضرائب",
+      "قيمة الأصول الثابتة",
+      "إجمالي الأرباح"
+     ],
+     "answer": 0,
+     "explain": "التدفق النقدي يقيس النقد المتاح فعلاً. وقد يكون العمل رابحاً ورقياً لكنه يعاني من ضعف التدفق إذا تأخر تحصيل الفواتير.",
+     "source": "Cambridge Business English Dictionary – cash flow"
+    },
+    {
+     "q": "ما معنى profit margin؟",
+     "options": [
+      "عدد العملاء",
+      "نسبة الربح من الإيراد",
+      "مبلغ الدين",
+      "قيمة المخزون"
+     ],
+     "answer": 1,
+     "explain": "هامش الربح يقارن الربح بالإيراد ويُعبر عنه بنسبة، فيسمح بمقارنة منتجات أو فترات مختلفة الحجم.",
+     "source": "Cambridge Business English Dictionary – margin"
+    },
+    {
+     "q": "ما معنى forecast؟",
+     "options": [
+      "فاتورة مبدئية",
+      "تقرير بأرقام فعلية",
+      "توقع مبني على بيانات سابقة لتقدير نتائج قادمة",
+      "طلب شراء"
+     ],
+     "answer": 2,
+     "explain": "forecast تقدير للمستقبل يعتمد على اتجاهات وافتراضات. ويختلف عن budget لأنه يصف ما يُتوقع حدوثه لا ما تخطط له.",
+     "source": "Cambridge Business English Dictionary – forecast"
+    },
+    {
+     "q": "ما معنى overhead costs؟",
+     "options": [
+      "ضريبة الدخل",
+      "سعر البيع",
+      "تكلفة المواد المباشرة",
+      "مصاريف التشغيل العامة غير المرتبطة مباشرة بمنتج واحد"
+     ],
+     "answer": 3,
+     "explain": "المصاريف العامة مثل الإيجار والكهرباء والرواتب الإدارية تُغطى من إجمالي العمل. وارتفاعها يقلل هامش الربح.",
+     "source": "Cambridge Business English Dictionary – overhead"
+    },
+    {
+     "q": "ما معنى break even؟",
+     "options": [
+      "أن يتساوى الإيراد مع التكاليف فلا ربح ولا خسارة",
+      "أن يتضاعف الإيراد",
+      "أن يتحقق ربح كبير",
+      "أن تُلغى التكاليف"
+     ],
+     "answer": 0,
+     "explain": "نقطة التعادل هي الحجم الذي يغطي فيه الإيراد كل التكاليف. وهي مرجع مهم عند تسعير خدمة جديدة أو منتج.",
+     "source": "Cambridge Business English Dictionary – break even"
+    },
+    {
+     "q": "ما معنى ROI؟",
+     "options": [
+      "إجمالي الإيراد",
+      "العائد على الاستثمار: الربح مقارنة بالتكلفة",
+      "معدل دوران الموظفين",
+      "حجم رأس المال"
+     ],
+     "answer": 1,
+     "explain": "ROI يقارن صافي العائد بتكلفة الاستثمار، ويُستخدم لتقييم جدوى مشروع أو أداة أو تدريب مقابل تكلفته.",
+     "source": "Cambridge Business English Dictionary – return on investment"
+    },
+    {
+     "q": "ما الفرق بين quote وestimate؟",
+     "options": [
+      "estimate سعر نهائي",
+      "الاثنان ملزمان دائماً",
+      "quote سعر ملزم غالباً، وestimate تقدير تقريبي غير ملزم",
+      "quote تقدير تقريبي"
+     ],
+     "answer": 2,
+     "explain": "عرض السعر يُقدَّم عادةً كسعر محدد للنطاق المتفق عليه، أما التقدير فيقبل التغير عند ظهور تفاصيل جديدة. ويُوضح ذلك كتابةً.",
+     "source": "Cambridge Business English Dictionary – quotation"
+    },
+    {
+     "q": "ما معنى deposit في التعاملات؟",
+     "options": [
+      "خصم على السعر",
+      "مبلغ يُسترد بعد التسليم",
+      "غرامة تأخير",
+      "مبلغ يُدفع مقدماً كجزء من السعر أو تأمين"
+     ],
+     "answer": 3,
+     "explain": "الدفعة المقدمة تحجز الخدمة أو تثبت الجدية. وتُحدد شروط استردادها في الاتفاق قبل الدفع.",
+     "source": "Cambridge Business English Dictionary – deposit"
+    },
+    {
+     "q": "ما معنى refund؟",
+     "options": [
+      "إعادة مبلغ مدفوع إلى العميل",
+      "خصم إضافي",
+      "زيادة سعر",
+      "فاتورة جديدة"
+     ],
+     "answer": 0,
+     "explain": "refund إعادة المبلغ عند الإلغاء أو عدم الرضا بحسب الشروط. ويُذكر شرط الاسترداد بوضوح في الخدمة أو العقد.",
+     "source": "Cambridge Business English Dictionary – refund"
+    },
+    {
+     "q": "ما الفرق بين gross وnet؟",
+     "options": [
+      "net قبل الخصومات",
+      "gross قبل الخصومات، وnet بعد الخصومات",
+      "gross هو الصافي",
+      "الاثنان متطابقان"
+     ],
+     "answer": 1,
+     "explain": "gross income هو الإجمالي قبل الضرائب والخصومات، وnet income هو ما يتبقى بعدها. والخلط بينهما يسبب قراءة خاطئة للدخل.",
+     "source": "Cambridge Business English Dictionary – gross"
+    },
+    {
+     "q": "ما معنى expenditure؟",
+     "options": [
+      "المبلغ المحصل من العملاء",
+      "قيمة الأصول",
+      "المبلغ المنفق على سلع أو خدمات خلال فترة",
+      "الأرباح المحتجزة"
+     ],
+     "answer": 2,
+     "explain": "expenditure هو الإنفاق الفعلي، ويُستخدم في التقارير المالية لمقارنة المصروف بالإيراد وبالميزانية المخططة.",
+     "source": "Cambridge Business English Dictionary – expenditure"
+    }
+   ]
+  },
+  {
+   "id": "english-11",
+   "title": "النموذج الحادي عشر: مفردات إدارة المشاريع",
+   "questions": [
+    {
+     "q": "ما معنى kickoff meeting؟",
+     "options": [
+      "اجتماع البدء الذي يحدد الهدف والنطاق والأدوار",
+      "اجتماع تقييم الأداء",
+      "اجتماع أسبوعي قصير",
+      "اجتماع الإغلاق النهائي"
+     ],
+     "answer": 0,
+     "explain": "اجتماع البدء يجمع الأطراف في البداية لاتفاق واضح على الهدف والنطاق والمسؤوليات والمواعيد، فيمنع الاختلاف لاحقاً.",
+     "source": "Cambridge Business English Dictionary – kick-off"
+    },
+    {
+     "q": "ما معنى timeline في المشروع؟",
+     "options": [
+      "قائمة المخاطر",
+      "خط زمني يوضح المهام ومواعيدها",
+      "هيكل الفريق",
+      "قائمة الميزانية"
+     ],
+     "answer": 1,
+     "explain": "الخط الزمني يرتب المهام والمراحل على تواريخ، ويُظهر ما يعتمد على ما. وهو أداة التواصل الأساسية مع صاحب المشروع.",
+     "source": "Cambridge Business English Dictionary – timeline"
+    },
+    {
+     "q": "ما معنى dependency بين مهام المشروع؟",
+     "options": [
+      "أن المهمة بلا مسؤول",
+      "أن المهمة أُلغيت",
+      "أن مهمة لا تبدأ إلا بعد انتهاء مهمة أخرى",
+      "أن المهمتين متطابقتان"
+     ],
+     "answer": 2,
+     "explain": "الاعتمادية تحدد ترتيب التنفيذ، مثل تجهيز البيانات قبل بناء التقرير. وتحديدها يمنع جدولاً غير قابل للتنفيذ.",
+     "source": "Cambridge Business English Dictionary – dependency"
+    },
+    {
+     "q": "ما معنى blocker في العمل؟",
+     "options": [
+      "اجتماع طارئ",
+      "مهمة إضافية",
+      "تقرير أسبوعي",
+      "عائق يمنع التقدم في مهمة"
+     ],
+     "answer": 3,
+     "explain": "العائق يوقف العمل ويحتاج قراراً أو تدخلاً خارجياً. والإبلاغ عنه مبكراً أهم من محاولة تجاوزه بصمت.",
+     "source": "Cambridge Business English Dictionary – blocker"
+    },
+    {
+     "q": "ما معنى sign-off في المشروع؟",
+     "options": [
+      "موافقة رسمية على مخرج أو مرحلة من صاحب القرار",
+      "تغيير النطاق",
+      "إلغاء المشروع",
+      "بدء التنفيذ"
+     ],
+     "answer": 0,
+     "explain": "الاعتماد الرسمي يثبت أن المخرج مقبول ويسمح بالانتقال للمرحلة التالية. وبدونه قد يُطلب تغيير بعد التسليم.",
+     "source": "Cambridge Business English Dictionary – sign-off"
+    },
+    {
+     "q": "ما معنى handover؟",
+     "options": [
+      "بدء المشروع",
+      "تسليم عمل أو مسؤولية إلى شخص أو فريق آخر",
+      "زيادة الميزانية",
+      "إلغاء العقد"
+     ],
+     "answer": 1,
+     "explain": "التسليم يشمل الملفات والتوثيق والملاحظات المهمة، لا الملفات وحدها. والتسليم الجيد يقلل أسئلة ما بعد الانتهاء.",
+     "source": "Cambridge Business English Dictionary – handover"
+    },
+    {
+     "q": "ما معنى baseline في إدارة المشروع؟",
+     "options": [
+      "أول مسودة غير معتمدة",
+      "تقرير المخاطر",
+      "الخطة المعتمدة التي تُقاس عليها الانحرافات",
+      "قائمة المهام اليومية"
+     ],
+     "answer": 2,
+     "explain": "خط الأساس هو النسخة المعتمدة من النطاق والجدول والتكلفة. وأي مقارنة للتأخير أو الزيادة تكون بالنسبة إليه.",
+     "source": "Cambridge Business English Dictionary – baseline"
+    },
+    {
+     "q": "ما معنى contingency plan؟",
+     "options": [
+      "خطة الميزانية السنوية",
+      "خطة التسويق",
+      "خطة التدريب",
+      "خطة بديلة تُنفذ إذا حدث خطر متوقع"
+     ],
+     "answer": 3,
+     "explain": "الخطة البديلة تُعد مسبقاً لمواجهة احتمال مثل تأخر مورد أو عطل نظام، فتقلل وقت التعافي وتحمي الموعد.",
+     "source": "Cambridge Business English Dictionary – contingency plan"
+    },
+    {
+     "q": "ما معنى workload؟",
+     "options": [
+      "حجم العمل المطلوب من شخص أو فريق",
+      "مدة الاجتماع",
+      "عدد العملاء",
+      "قيمة العقد"
+     ],
+     "answer": 0,
+     "explain": "عبء العمل يصف كمية المهام المطلوبة، ويُقارن بالطاقة المتاحة (capacity) لتحديد إن كان الفريق يستطيع التسليم في الموعد.",
+     "source": "Cambridge Business English Dictionary – workload"
+    },
+    {
+     "q": "ما معنى backlog؟",
+     "options": [
+      "قائمة الفواتير المدفوعة",
+      "قائمة مهام متراكمة تنتظر التنفيذ",
+      "قائمة المهام المكتملة",
+      "قائمة الموظفين"
+     ],
+     "answer": 1,
+     "explain": "قائمة الأعمال المتراكمة تُرتَّب حسب الأولوية. وتراكمها بلا ترتيب يسبب تأخيراً ويُربك توقعات العملاء.",
+     "source": "Cambridge Business English Dictionary – backlog"
+    },
+    {
+     "q": "ما معنى sprint في منهجية العمل المرن؟",
+     "options": [
+      "اجتماع سنوي",
+      "تقرير نهائي",
+      "فترة عمل قصيرة محددة ينفذ فيها الفريق مجموعة مهام",
+      "عقد طويل الأجل"
+     ],
+     "answer": 2,
+     "explain": "الدورة القصيرة تجزئ العمل إلى فترات محددة بهدف واضح، ما يسمح بمراجعة النتائج والتعديل بسرعة.",
+     "source": "Cambridge Business English Dictionary – sprint"
+    },
+    {
+     "q": "ما معنى stand-up meeting؟",
+     "options": [
+      "اجتماع مع العميل",
+      "اجتماع شهري طويل",
+      "اجتماع تدريب",
+      "اجتماع يومي قصير يذكر فيه كل عضو ما أنجزه وما سينفذه والعوائق"
+     ],
+     "answer": 3,
+     "explain": "الاجتماع اليومي القصير يبقي الفريق متزامناً ويكشف العوائق بسرعة. ويُفضل أن يكون موجزاً ومركزاً على العمل.",
+     "source": "Cambridge Business English Dictionary – stand-up"
+    },
+    {
+     "q": "ما معنى retrospective؟",
+     "options": [
+      "اجتماع بعد مرحلة لمراجعة ما نجح وما يحتاج تحسيناً",
+      "اجتماع قبل البدء",
+      "اجتماع مع الإدارة العليا",
+      "اجتماع الميزانية"
+     ],
+     "answer": 0,
+     "explain": "المراجعة الختامية للمرحلة تنتج إجراءات تحسين محددة للدورة التالية، لا مجرد نقاش عام عن الأداء.",
+     "source": "Cambridge Business English Dictionary – retrospective"
+    },
+    {
+     "q": "ما المقصود بإدارة المخاطر (risk management)؟",
+     "options": [
+      "حذف كل المشاريع الخطرة",
+      "تحديد المخاطر المحتملة وتقييمها ووضع إجراءات لتقليلها",
+      "تجنب أي قرار جديد",
+      "تأمين الأجهزة فقط"
+     ],
+     "answer": 1,
+     "explain": "إدارة المخاطر عملية مستمرة: تحديد الخطر، تقدير أثره واحتماله، ثم إجراء للوقاية أو التعامل عند حدوثه.",
+     "source": "Cambridge Business English Dictionary – risk management"
+    },
+    {
+     "q": "ما معنى critical path في خطة المشروع؟",
+     "options": [
+      "المهام غير المهمة",
+      "المهام الأسهل في المشروع",
+      "سلسلة المهام التي يحدد تأخيرها تأخير المشروع كله",
+      "قائمة الميزانية"
+     ],
+     "answer": 2,
+     "explain": "المسار الحرج يحدد المهام التي لا يمكن تأجيلها دون تأخير التسليم. ومراقبته أولوية عند ضيق الوقت.",
+     "source": "Cambridge Business English Dictionary – critical path"
+    }
+   ]
+  },
+  {
+   "id": "english-12",
+   "title": "النموذج الثاني عشر: الاجتماعات والعروض",
+   "questions": [
+    {
+     "q": "أي عبارة أنسب لافتتاح اجتماع عمل؟",
+     "options": [
+      "Thanks for joining. Today we will cover three points and finish by 11.",
+      "Start talking please.",
+      "You are all late.",
+      "Hello, let us talk."
+     ],
+     "answer": 0,
+     "explain": "الافتتاح الجيد يشكر الحضور ويحدد النقاط والوقت المتوقع. وهذا يضبط توقعات الحاضرين ويقلل الخروج عن الموضوع.",
+     "source": "Harvard Business Review – Running effective meetings"
+    },
+    {
+     "q": "كيف تعرض جدول الأعمال (Agenda)؟",
+     "options": [
+      "Let us start with anything.",
+      "The agenda has three items: status, risks, and next steps.",
+      "There is no plan.",
+      "We will see what comes up."
+     ],
+     "answer": 1,
+     "explain": "عرض البنود بوضوح يجعل الاجتماع منظماً. ويمكن إرسال الجدول قبل الاجتماع ليأتي الحاضرون مستعدين.",
+     "source": "Harvard Business Review – Running effective meetings"
+    },
+    {
+     "q": "أي عبارة أنسب لمقاطعة متحدث بأدب؟",
+     "options": [
+      "Be quiet please.",
+      "I speak now.",
+      "Sorry to interrupt, could I add one point?",
+      "Stop talking."
+     ],
+     "answer": 2,
+     "explain": "Sorry to interrupt مع طلب إذن قصير صيغة مهنية للمقاطعة. ويُفضل اختيار لحظة توقف طبيعي في الحديث.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تطلب توضيحاً في اجتماع؟",
+     "options": [
+      "What? I do not understand.",
+      "Explain everything from the start.",
+      "Say it again properly.",
+      "Could you clarify what you mean by the second phase?"
+     ],
+     "answer": 3,
+     "explain": "السؤال المحدد يجعل التوضيح مفيداً. وطلب إعادة الشرح من البداية يستهلك وقت الاجتماع دون داعٍ.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تلخص ما تم الاتفاق عليه؟",
+     "options": [
+      "To summarize, we agreed on two actions and one open question.",
+      "Nothing was decided.",
+      "We talked about many things.",
+      "I think we are done."
+     ],
+     "answer": 0,
+     "explain": "التلخيص يثبت القرارات ويحدد المهام المفتوحة. ويساعد على كتابة ملاحظات الاجتماع بدقة بعد انتهائه.",
+     "source": "Harvard Business Review – Running effective meetings"
+    },
+    {
+     "q": "كيف تُسند مهام بعد الاجتماع؟",
+     "options": [
+      "Someone should do the file.",
+      "Sara will prepare the file by Tuesday, and I will review it.",
+      "The file needs work.",
+      "We will see later."
+     ],
+     "answer": 1,
+     "explain": "المهمة تحتاج اسماً وموعداً. وبدون تحديد المسؤول تتحول القرارات إلى نوايا لا تُنفذ.",
+     "source": "Harvard Business Review – Running effective meetings"
+    },
+    {
+     "q": "كيف تختتم اجتماعاً؟",
+     "options": [
+      "Let us continue next time.",
+      "Ok bye.",
+      "We are out of time. I will send the notes and next steps today.",
+      "We did not finish anything."
+     ],
+     "answer": 2,
+     "explain": "الختام الجيد يذكر ما سيحدث بعد الاجتماع: الملاحظات والخطوات التالية والموعد. وهذا يقلل الرسائل المتفرقة بعده.",
+     "source": "Harvard Business Review – Running effective meetings"
+    },
+    {
+     "q": "أي عبارة تُستخدم للانتقال بين أجزاء العرض؟",
+     "options": [
+      "Next slide is not important.",
+      "Ok, whatever.",
+      "I forgot the rest.",
+      "Let us move on to the second part."
+     ],
+     "answer": 3,
+     "explain": "عبارات الانتقال تساعد المستمع على متابعة البنية. ويُفضل ذكر ما سيأتي قبل الانتقال إليه.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تتعامل مع سؤال في العرض لا تعرف إجابته؟",
+     "options": [
+      "I do not have that figure now; I will follow up with it after the session.",
+      "I do not know anything.",
+      "That is not important.",
+      "Ask someone else."
+     ],
+     "answer": 0,
+     "explain": "الاعتراف الواضح مع التزام بالمتابعة يحفظ المصداقية. والتخمين في عرض رسمي قد يتحول إلى قرار خاطئ.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تشير إلى شريحة معينة؟",
+     "options": [
+      "I will not explain this.",
+      "As you can see on this slide, the trend changed in March.",
+      "Look at the thing.",
+      "The picture is there."
+     ],
+     "answer": 1,
+     "explain": "الإشارة المحددة تربط الكلام بالمرئي وتساعد المستمع على متابعة النقطة. ويُفضل ذكر ما يجب أن يلاحظه.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تعلن أنك ستختصر؟",
+     "options": [
+      "This will take a long time.",
+      "I will skip the important part.",
+      "I will keep this brief and focus on the two main numbers.",
+      "I have many details."
+     ],
+     "answer": 2,
+     "explain": "الإعلان عن الاختصار يحافظ على انتباه الحاضرين، ويوجههم إلى ما ستركز عليه. ويُفضل تحديد عدد النقاط.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تتحقق من فهم الحاضرين؟",
+     "options": [
+      "You understood everything, right?",
+      "I will continue quickly.",
+      "Any questions? No? Good.",
+      "Does that make sense so far, or should I explain the calculation again?"
+     ],
+     "answer": 3,
+     "explain": "السؤال الذي يعطي خياراً محدداً يشجع على الاعتراض. أما السؤال المغلق السريع فلا يكشف الالتباس الحقيقي.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تؤجل موضوعاً إلى نقاش منفصل؟",
+     "options": [
+      "Let us take that offline and come back to it after the meeting.",
+      "We will never discuss it.",
+      "Not now, no reason.",
+      "Forget that topic."
+     ],
+     "answer": 0,
+     "explain": "تأجيل الموضوع إلى نقاش منفصل يحمي وقت الاجتماع دون تجاهل السؤال. ويُفضل تسجيل من سيتابعه ومتى.",
+     "source": "Harvard Business Review – Running effective meetings"
+    },
+    {
+     "q": "كيف تختم عرضاً بدعوة لاتخاذ إجراء؟",
+     "options": [
+      "Thank you, no questions.",
+      "To conclude, I recommend we approve the pilot and review results in one month.",
+      "I hope you liked it.",
+      "That is all."
+     ],
+     "answer": 1,
+     "explain": "الختام الفعال يذكر التوصية والخطوة التالية والموعد. وهذا يحول العرض من معلومات إلى قرار.",
+     "source": "Purdue OWL – Oral presentations"
+    },
+    {
+     "q": "كيف تعبر عن الانتقال من فكرة إلى أخرى في عرض تقني؟",
+     "options": [
+      "I forgot what comes next.",
+      "And another thing.",
+      "That covers the data; now let us look at what it means for the budget.",
+      "This is unrelated but interesting."
+     ],
+     "answer": 2,
+     "explain": "ربط الجزء السابق بالجزء التالي يوضح المنطق ويساعد المستمع على تذكر البنية. وهو أهم من مجرد كلمة next.",
+     "source": "Purdue OWL – Oral presentations"
+    }
+   ]
+  },
+  {
+   "id": "english-13",
+   "title": "النموذج الثالث عشر: المكالمات والبريد التشغيلي",
+   "questions": [
+    {
+     "q": "أي عبارة أنسب لبدء مكالمة عمل؟",
+     "options": [
+      "Good morning, this is Hussein from the data team. Is now a good time?",
+      "Speak.",
+      "Hello, who are you?",
+      "I am calling, answer."
+     ],
+     "answer": 0,
+     "explain": "التعريف بالاسم والجهة وسؤال إن كان الوقت مناسباً يفتح المكالمة بوضوح واحترام. ويُفضل دائماً سؤال الوقت قبل الدخول في الموضوع.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تطلب التحدث إلى شخص في مكالمة؟",
+     "options": [
+      "Where is Ahmed?",
+      "Could I speak to Ms. Ahmed, please?",
+      "Give me Ahmed.",
+      "I want Ahmed now."
+     ],
+     "answer": 1,
+     "explain": "الصيغة المهذبة تبدأ بـCould I speak to ثم الاسم. وإذا لم تكن تعرف الاسم الكامل فالسؤال عن القسم يساعد.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تأخذ رسالة لزميل؟",
+     "options": [
+      "She is not here, goodbye.",
+      "I cannot help.",
+      "Could I take a message and ask her to call you back?",
+      "Call later."
+     ],
+     "answer": 2,
+     "explain": "أخذ الرسالة يشمل الاسم ورقم التواصل والموضوع بإيجاز. ويُفضل تأكيد الرقم بالتكرار لتفادي الخطأ.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تؤكد تفاصيل في مكالمة؟",
+     "options": [
+      "I think it is Thursday.",
+      "You said something about time.",
+      "Ok whatever.",
+      "So that is Thursday at 2 p.m., correct?"
+     ],
+     "answer": 3,
+     "explain": "إعادة التفاصيل وتأكيدها تقلل الأخطاء في المواعيد والأرقام. ويُفضل تكرار الاسم والرقم حرفياً.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "أي عبارة أنسب لطلب تغيير موعد؟",
+     "options": [
+      "Would it be possible to move our meeting to Wednesday?",
+      "I cannot come, fix it.",
+      "Change the meeting.",
+      "Cancel everything."
+     ],
+     "answer": 0,
+     "explain": "طلب التغيير مع بديل محدد يسهل على الطرف الآخر. ويُفضل ذكر السبب باختصار عند الحاجة.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تلغي موعداً بشكل مهني؟",
+     "options": [
+      "No meeting.",
+      "I am sorry, I need to cancel our meeting. Could we reschedule for next week?",
+      "I will not come.",
+      "Cancel it yourself."
+     ],
+     "answer": 1,
+     "explain": "الإلغاء المهني يعتذر باختصار ويقترح بديلاً. وهذا يحفظ العلاقة ويقلل أثر الإلغاء على جدول الطرف الآخر.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تؤكد استلام بريد أو مستند؟",
+     "options": [
+      "I received something.",
+      "Ok.",
+      "Thank you, I confirm receipt of the report.",
+      "Got it, whatever."
+     ],
+     "answer": 2,
+     "explain": "تأكيد الاستلام صيغة قصيرة تطمئن المرسل وتوثق أن الملف وصل. ويمكن إضافة ما ستفعله بعد ذلك.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "كيف تطلب تأكيداً من الطرف الآخر؟",
+     "options": [
+      "Tell me if it is right or not.",
+      "You must confirm now.",
+      "Check it.",
+      "Could you confirm that the figures match your records?"
+     ],
+     "answer": 3,
+     "explain": "الطلب المحدد يوضح ما يجب تأكيده. وذكر السبب القصير يساعد الطرف الآخر على الرد بسرعة.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "كيف تعتذر عن مشكلة في الاتصال؟",
+     "options": [
+      "Sorry, the line is not clear. Could you repeat the last part?",
+      "I cannot hear, speak properly.",
+      "Your connection is bad.",
+      "Call me later."
+     ],
+     "answer": 0,
+     "explain": "الاعتذار عن جودة الخط وطلب إعادة الجزء الأخير تحديداً يحل المشكلة بسرعة دون لوم الطرف الآخر.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تُصاغ رسالة بريد صوتي (Voicemail) مهنية؟",
+     "options": [
+      "I will call again maybe.",
+      "This is Hussein from the data team. I am calling about the report. Please call me back on my number.",
+      "Call me.",
+      "Hello, hello."
+     ],
+     "answer": 1,
+     "explain": "الرسالة الصوتية تذكر الاسم والجهة والموضوع ورقم التواصل، وتُقال ببطء ووضوح. والرسائل المبهمة لا تُعالج.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "ما الأنسب في مكالمة فيديو من حيث اللغة والسلوك؟",
+     "options": [
+      "مقاطعة الآخرين",
+      "إبقاء الكاميرا مغلقة والحديث بسرعة",
+      "التأكد من الصوت والصورة، والتعريف بالحاضرين، وتلخيص النقاط في النهاية",
+      "إنهاء المكالمة دون تلخيص"
+     ],
+     "answer": 2,
+     "explain": "المكالمة المرئية تحتاج تحققاً مسبقاً من الأدوات، وتعريفاً بالحاضرين، وتلخيصاً مكتوباً بعدها لأن الإشارات غير اللفظية أقل.",
+     "source": "CareerOneStop (U.S. Department of Labor) – Interviewing"
+    },
+    {
+     "q": "كيف تتحقق من تهجئة اسم أو بريد إلكتروني؟",
+     "options": [
+      "Say it again, faster.",
+      "I will guess.",
+      "How do you write it?",
+      "Could you spell that for me? Is it A as in Alpha?"
+     ],
+     "answer": 3,
+     "explain": "طلب التهجئة وتأكيدها بأمثلة صوتية يمنع الأخطاء في الأسماء والبريد. وهذا مهم في المراسلات الرسمية والعقود.",
+     "source": "Cambridge Dictionary – Grammar: Politeness"
+    },
+    {
+     "q": "كيف تنهي مكالمة عمل؟",
+     "options": [
+      "Thank you for your time. I will send a summary by email.",
+      "I am done.",
+      "Bye.",
+      "That is it, hang up."
+     ],
+     "answer": 0,
+     "explain": "الإنهاء الجيد يشكر الطرف الآخر ويذكر الخطوة التالية. وإرسال ملخص مكتوب يقلل سوء الفهم بعد المكالمة.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    },
+    {
+     "q": "كيف تذكر فرق التوقيت في مراسلة دولية؟",
+     "options": [
+      "I do not know the time difference.",
+      "Let us meet at 10 a.m. your time, which is 12 p.m. my time.",
+      "Anytime works.",
+      "Let us meet at 10."
+     ],
+     "answer": 1,
+     "explain": "ذكر الوقت بمنطقة كل طرف يمنع الالتباس. والأفضل إضافة المنطقة الزمنية بالاسم لتفادي تغييرات التوقيت الصيفي.",
+     "source": "Cambridge Dictionary – Grammar: At, on and in (time)"
+    },
+    {
+     "q": "كيف تلخص الخطوات التالية بعد مكالمة؟",
+     "options": [
+      "Call me if needed.",
+      "We talked. Thanks.",
+      "Next steps: I will send the file today, and you will confirm the figures tomorrow.",
+      "Nothing to do."
+     ],
+     "answer": 2,
+     "explain": "ملخص الخطوات يحدد المسؤول والموعد لكل طرف. ويُكتب في بريد قصير بعد المكالمة ليكون مرجعاً موثقاً.",
+     "source": "Purdue OWL – Writing the Basic Business Letter"
+    }
+   ]
   }
  ],
  "desc": "قواعد عملية، بريد ومحادثة مهنية، ومفردات المقابلات — الشرح بالعربية.",

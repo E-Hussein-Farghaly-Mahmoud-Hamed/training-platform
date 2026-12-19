@@ -150,3 +150,104 @@
     }).catch(U.fail);
   };
 })();
+
+/* ================= بحث سريع على فهرس خفيف (idx) — لا يقرأ ملفات الأقسام إلا عند الطلب ================= */
+(function () {
+  "use strict";
+  var TP = window.TP, U = TP.util;
+  var $ = U.$, $$ = U.$$, esc = U.esc, icon = U.icon;
+
+  TP.pages.search = function () {
+    U.head("بحث — منصة التدريب");
+    var q0 = U.qs("q");
+    U.setHTML('<h1>بحث شامل</h1>' +
+      '<p class="muted">يبحث فى نص كل سؤال عبر فهرس خفيف لكل قسم، ثم يجلب تفاصيل السؤال عند الطلب فقط.</p>' +
+      '<form class="searchbox big" action="search.html" style="margin-top:12px">' + icon("search") +
+      '<input id="sq" name="q" type="search" placeholder="اكتب كلمة: VOR، PivotTable، phishing…" value="' + esc(q0) + '" aria-label="بحث"><button type="submit">بحث</button></form>' +
+      '<div id="sres" style="margin-top:18px"></div>');
+    $("#sq").focus();
+
+    var hits = [], ghits = [], ahits = [], scanned = 0, totalSecs = 0, nq = "", running = 0;
+
+    function detail(hit, btn) {
+      btn.disabled = true;
+      btn.textContent = "جارٍ التحميل…";
+      U.section(hit.s).then(function (sec) {
+        var m = U.findModel(sec, hit.m);
+        var q = m && m.questions[hit.qi];
+        if (!q) { btn.textContent = "تعذّر"; return; }
+        var box = document.createElement("div");
+        box.innerHTML = '<ul class="optlist-static">' + q.options.map(function (o, k) {
+          return "<li" + (k === q.answer ? ' class="correct"' : "") + ">" + esc(o) + "</li>";
+        }).join("") + "</ul>" + '<div class="expl"><p>' + esc(q.explain || "") + "</p>" + U.srcLine(q) + "</div>";
+        btn.parentNode.replaceChild(box, btn);
+      }).catch(function () { btn.textContent = "تعذّر التحميل"; btn.disabled = false; });
+    }
+
+    function paint() {
+      var box = $("#sres");
+      var qh = hits.slice(0, 60);
+      box.innerHTML =
+        '<div class="small muted">' + (running ? "جارٍ الفحص: " + scanned + " من " + totalSecs + " قسمًا… " : "") +
+        hits.length + ' سؤالًا · ' + ghits.length + " مصطلحًا · " + ahits.length + " مقالًا</div>" +
+        (qh.length ? '<div class="sechead"><h2>أسئلة</h2></div>' + qh.map(function (h, i) {
+          return '<div class="card hit"><div class="small muted">' + esc(h.st) + " · " + esc(h.m) + "</div>" +
+            '<p class="qtext small" style="margin-top:6px">' + esc(h.t) + "</p>" +
+            '<div class="row" style="gap:8px;margin-top:8px"><button class="btn ghost sm" data-h="' + i + '">اعرض الإجابة</button>' +
+            '<a class="btn ghost sm" href="exam.html?s=' + h.s + "&amp;m=" + h.m + '">اختبار النموذج</a></div></div>';
+        }).join("") : "") +
+        (ghits.length ? '<div class="sechead"><h2>مصطلحات</h2></div><div class="grid auto">' + ghits.slice(0, 24).map(function (t) {
+          return '<div class="card term"><b class="latin termabbr">' + esc(t.a || "") + '</b><div class="small muted latin">' + esc(t.f || "") + "</div><p>" + esc(t.ar || "") + "</p></div>";
+        }).join("") + "</div>" : "") +
+        (ahits.length ? '<div class="sechead"><h2>مقالات</h2></div>' + ahits.map(function (a) {
+          return '<a class="card hover hit" href="article.html?id=' + encodeURIComponent(a.id) + '"><h3>' + esc(a.title) + '</h3><p class="small muted">' + esc(a.summary || "") + "</p></a>";
+        }).join("") : "") +
+        (!hits.length && !ghits.length && !ahits.length && !running ? '<div class="card center muted">لا نتائج — جرّب كلمة أقصر أو بالإنجليزية.</div>' : "");
+      $$("[data-h]", box).forEach(function (b) {
+        b.onclick = function () { detail(hits[+b.getAttribute("data-h")], b); };
+      });
+    }
+
+    function run() {
+      var q = $("#sq").value.trim();
+      if (!q) { $("#sres").innerHTML = '<div class="card muted center">اكتب كلمة للبحث.</div>'; return; }
+      nq = U.norm(q);
+      hits = []; ghits = []; ahits = []; scanned = 0; running = 1;
+      $("#sres").innerHTML = '<div class="card muted center">جارٍ البحث…</div>';
+
+      U.glossary().then(function (g) {
+        ghits = (g.terms || []).filter(Boolean).filter(function (t) {
+          return U.norm([t.a, t.f, t.ar].join(" ")).indexOf(nq) >= 0;
+        });
+        paint();
+      }).catch(function () {});
+
+      U.articles().then(function (d) {
+        ahits = d.articles.filter(function (a) { return U.norm(a.title + " " + (a.summary || "")).indexOf(nq) >= 0; });
+        paint();
+      }).catch(function () {});
+
+      U.index().then(function (ix) {
+        var live = U.liveSections(ix);
+        totalSecs = live.length;
+        var left = live.length;
+        if (!left) { running = 0; paint(); return; }
+        live.forEach(function (s) {
+          U.loadJSON("idx/" + s.id + ".idx.json").then(function (rows) {
+            for (var i = 0; i < rows.length; i++) {
+              var r = rows[i];
+              if (U.norm(r[2]).indexOf(nq) >= 0) hits.push({ s: s.id, st: s.short || s.title, m: r[0], qi: r[1], t: r[2] });
+            }
+          }).catch(function () {}).then(function () {
+            scanned++; left--;
+            if (!left) running = 0;
+            paint();
+          });
+        });
+      }).catch(U.fail);
+    }
+
+    $("#sq").onkeydown = function (e) { if (e.key === "Enter") { e.preventDefault(); run(); } };
+    if (q0) run(); else $("#sres").innerHTML = '<div class="card muted center">اكتب كلمة للبحث فى الأسئلة والمصطلحات والمقالات.</div>';
+  };
+})();

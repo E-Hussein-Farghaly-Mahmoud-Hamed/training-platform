@@ -1097,6 +1097,1033 @@
     "label": "FAA AIM 4-1 و4-3",
     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html"
    }
+  },
+  {
+   "id": "c5",
+   "title": "الاتصالات اللاسلكية VHF و HF",
+   "questions": [
+    {
+     "q": "ما نطاق الترددات المخصص للاتصالات الجوية على VHF؟",
+     "options": [
+      "118.000 – 136.975 ميجاهرتز",
+      "88 – 108 ميجاهرتز",
+      "225 – 400 ميجاهرتز",
+      "3 – 30 ميجاهرتز"
+     ],
+     "answer": 0,
+     "explain": "يُخصَّص نطاق 118.000 إلى 136.975 ميجاهرتز للاتصالات الجوية على VHF، ويُقسَّم إلى قنوات بتباعد 25 كيلوهرتز أو 8.33 كيلوهرتز.",
+     "source": "ICAO Annex 10 Vol. V — Aeronautical Communications Frequencies",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "ما نوع التضمين المستخدم فى الاتصالات الجوية على VHF؟",
+     "options": [
+      "تضمين السعة (AM)",
+      "تضمين التردد (FM)",
+      "تضمين الطور (PM)",
+      "تضمين النبضات (PPM)"
+     ],
+     "answer": 0,
+     "explain": "تستخدم الاتصالات الجوية على VHF تضمين السعة المزدوج الجانب (DSB-AM) لأن التشويش الناتج عن إشارتين متزامنتين يسمح بالسماع بدلاً من إخفاء أحدهما، وهو ما يخدم سلامة الاتصال.",
+     "source": "ICAO Annex 10 Vol. III — Communication Systems",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "ما الهدف من تطبيق تباعد القنوات 8.33 كيلوهرتز؟",
+     "options": [
+      "زيادة عدد القنوات المتاحة داخل نطاق VHF نفسه",
+      "زيادة مدى الإرسال",
+      "تحسين جودة الصوت",
+      "منع التداخل مع الرادار"
+     ],
+     "answer": 0,
+     "explain": "تضييق التباعد من 25 إلى 8.33 كيلوهرتز يضاعف عدد القنوات المتاحة ثلاث مرات تقريباً داخل الطيف نفسه، ويُطبَّق فى أوروبا وغيرها لتلبية الطلب المتزايد.",
+     "source": "ICAO Annex 10 Vol. V — Frequency channeling",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "لماذا تُستخدم الاتصالات على HF فى الرحلات الطويلة فوق المحيطات؟",
+     "options": [
+      "لأن موجات HF تنعكس من طبقات الأيونوسفير فتتجاوز مدى خط النظر",
+      "لأنها أسرع من VHF",
+      "لأنها لا تحتاج هوائى",
+      "لأنها تعمل بالأقمار فقط"
+     ],
+     "answer": 0,
+     "explain": "تنعكس موجات HF (3–30 ميجاهرتز) من الأيونوسفير فتصل إلى مسافات تتجاوز الأفق، ما يتيح الاتصال فى المناطق التى لا تغطيها محطات VHF الأرضية.",
+     "source": "ICAO Annex 10 Vol. III; ICAO Doc 10037 (GOLD)",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "ما تردد الطوارئ الدولى على VHF؟",
+     "options": [
+      "121.5 ميجاهرتز",
+      "122.9 ميجاهرتز",
+      "123.45 ميجاهرتز",
+      "118.0 ميجاهرتز"
+     ],
+     "answer": 0,
+     "explain": "التردد 121.5 ميجاهرتز هو تردد الطوارئ الدولى على VHF، ويُراقَب من محطات الإنقاذ والطائرات، وله مقابل عسكرى على UHF هو 243 ميجاهرتز.",
+     "source": "ICAO Annex 10 Vol. V — Emergency frequencies",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_1.html"
+    },
+    {
+     "q": "ما وظيفة منشأة RCAG؟",
+     "options": [
+      "محطة اتصال أرضية عن بُعد يتحكم فيها مراقب من موقع آخر",
+      "برج مراقبة احتياطى",
+      "رادار اقتراب",
+      "جهاز ملاحة أرضى"
+     ],
+     "answer": 0,
+     "explain": "RCAG محطة إرسال واستقبال عن بُعد موصولة بالمراقب عبر دائرة أرضية، فتوفى تغطية VHF فى مناطق بعيدة عن مركز المراقبة دون وجود مراقب هناك.",
+     "source": "FAA AIM, ch. 4 §1 — Services Available to Pilots",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما العامل الأساسى الذى يحدد مدى تغطية الاتصال على VHF؟",
+     "options": [
+      "خط النظر بين الهوائى والطائرة، فيزيد المدى بارتفاع الطائرة",
+      "قدرة الإرسال وحدها",
+      "طول المكالمة",
+      "عدد المستخدمين"
+     ],
+     "answer": 0,
+     "explain": "تنتشر موجات VHF فى خط مستقيم تقريباً، فيحد الأفق الراديوى المدى، وكلما ارتفعت الطائرة زاد مدى خط النظر وبالتالى مدى الاتصال.",
+     "source": "FAA AIM, ch. 4 §2 — Radio Communications Phraseology",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "ما أول خطوة قبل الإرسال على تردد جديد؟",
+     "options": [
+      "الاستماع للتأكد من أن التردد غير مشغول",
+      "الضغط على زر الإرسال فوراً",
+      "تغيير شدة الصوت",
+      "إيقاف الترانسبوندر"
+     ],
+     "answer": 0,
+     "explain": "الاستماع قبل الإرسال يمنع قطع اتصال قائم ويؤكد أن التردد صحيح وغير مشغول، وهو من قواعد تقنية الإرسال الأساسية فى الاتصالات الجوية.",
+     "source": "FAA AIM, ch. 4 §2 — Radio Communications Phraseology and Techniques",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "ما المقصود بمقياس الوضوح (Readability) من 1 إلى 5؟",
+     "options": [
+      "تقييم جودة استقبال الإرسال من غير مقروء إلى واضح تماماً",
+      "سرعة الإرسال",
+      "قوة الإرسال",
+      "عدد الكلمات"
+     ],
+     "answer": 0,
+     "explain": "يُستخدم المقياس للإبلاغ عن جودة الاستقبال (1 غير مقروء و5 واضح تماماً) ضمن تقرير قابلية الاتصال، فيقرر المراقب إعادة الإرسال أو تغيير التردد.",
+     "source": "FAA AIM, ch. 4 §2 — Radio Communications Phraseology",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "ما وظيفة نظام SELCAL فى الاتصالات الجوية؟",
+     "options": [
+      "تنبيه الطاقم بإشارة صوتية عند ورود نداء موجه لهم دون الحاجة لمراقبة مستمرة",
+      "تشفير المكالمات",
+      "قياس المسافة",
+      "تحديد الموقع"
+     ],
+     "answer": 0,
+     "explain": "يرسل المشغّل شيفرة SELCAL الخاصة بالطائرة فتُصدر الطائرة تنبيهاً صوتياً، فيستطيع الطاقم عدم الاستماع المستمر على HF فى الرحلات الطويلة والاستجابة عند النداء.",
+     "source": "ICAO Annex 10 Vol. III — Selective calling",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "فى الاتصالات الجوية على VHF، هل الإرسال والاستقبال على التردد نفسه؟",
+     "options": [
+      "نعم، النظام أحادى الاتجاه بالتناوب (Simplex) على التردد نفسه",
+      "لا، ترددان منفصلان دائماً",
+      "لا، الإرسال على HF والاستقبال على VHF",
+      "لا، الإرسال بالأقمار"
+     ],
+     "answer": 0,
+     "explain": "معظم اتصالات ATC على VHF تعمل بأسلوب Simplex أى أن الطرفين يستخدمان التردد نفسه بالتناوب، ولهذا يجب الانتظار حتى ينتهى الطرف الآخر قبل الإرسال.",
+     "source": "FAA AIM, ch. 4 §2 — Radio Communications",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "ما المشكلة التى يسببها «الميكروفون العالق» (Stuck Microphone)؟",
+     "options": [
+      "إشغال التردد باستمرار ومنع بقية الطائرات من الإرسال",
+      "زيادة مدى الإرسال",
+      "تحسين جودة الصوت",
+      "إيقاف الرادار"
+     ],
+     "answer": 0,
+     "explain": "إذا ظل زر الإرسال مضغوطاً يُشغل التردد باستمرار فلا يستطيع أحد الإرسال، ويُطلب من الطائرة التى تسبب ذلك التحقق من ميكروفونها والتحول إلى تردد بديل.",
+     "source": "FAA AIM, ch. 4 §2 — Radio Communications Phraseology",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "لماذا تحتاج هوائيات HF إلى أبعاد أكبر من هوائيات VHF؟",
+     "options": [
+      "لأن الطول الموجى فى نطاق HF أطول بكثير فيتطلب هوائياً أطول للرنين",
+      "لأن HF يحتاج قدرة أقل",
+      "لأن VHF لا يحتاج هوائياً",
+      "لأن HF يعمل بالأقمار"
+     ],
+     "answer": 0,
+     "explain": "يرتبط طول الهوائى الرنان بالطول الموجى، وموجات HF أطول بمئات المرات من VHF، لذلك تحتاج هوائيات أطول أو أنظمة هوائى مصغَّرة على الطائرة.",
+     "source": "ICAO Annex 10 Vol. III — Antenna characteristics",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+    },
+    {
+     "q": "ما الإجراء الصحيح إذا لم يستجب المراقب لعدة محاولات اتصال؟",
+     "options": [
+      "التحقق من التردد والجهاز ثم المحاولة على تردد بديل أو تردد الطوارئ حسب الإجراءات",
+      "إيقاف الاتصال والعودة",
+      "تغيير مسار الطائرة دون إبلاغ",
+      "إيقاف الترانسبوندر"
+     ],
+     "answer": 0,
+     "explain": "تُراجع صحة التردد ومستوى الصوت والهوائى، ثم تُجرى محاولة على تردد قريب أو تردد الطوارئ، مع اتباع إجراءات تعطل الاتصال المنشورة للوصول بأمان.",
+     "source": "FAA AIM, ch. 6 §1 — Emergency Procedures",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_1.html"
+    },
+    {
+     "q": "ما الغرض من تخصيص ترددات اتصال أرضية متعددة لنفس المطار؟",
+     "options": [
+      "توزيع الحمل بين وظائف مختلفة مثل الإقلاع والتاكسى والتسليم",
+      "زيادة مدى الرادار",
+      "تقليل عدد المراقبين",
+      "إلغاء الحاجة للاتصال"
+     ],
+     "answer": 0,
+     "explain": "تقسيم الاتصالات على ترددات متخصصة (Clearance Delivery وGround وTower وApproach) يوزع الحمل ويمنع ازدحام التردد الواحد ويجعل كل اتصال أقصر وأوضح.",
+     "source": "FAA AIM, ch. 4 §1 — Services Available to Pilots",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    }
+   ],
+   "desc": "نطاقات الترددات الجوية، التضمين، تباعد القنوات، الطوارئ، RCAG، وانتشار VHF/HF.",
+   "minutes": 20,
+   "pass": 70,
+   "src": {
+    "label": "FAA AIM (Aeronautical Information Manual)",
+    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+   }
+  },
+  {
+   "id": "c6",
+   "title": "الترانسبوندر و Mode S و ADS-B",
+   "questions": [
+    {
+     "q": "على أى تردد يرد الترانسبوندر على استجواب الرادار الأرضى؟",
+     "options": [
+      "1090 ميجاهرتز",
+      "1030 ميجاهرتز",
+      "121.5 ميجاهرتز",
+      "978 ميجاهرتز"
+     ],
+     "answer": 0,
+     "explain": "يستجوب الرادار الأرضى على 1030 ميجاهرتز ويرد الترانسبوندر على 1090 ميجاهرتز، ويُستخدم الترددان نفسهما فى تبادل TCAS بين الطائرات.",
+     "source": "ICAO Annex 10 Vol. IV — Radar surveillance systems",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما الذى يقدمه Mode A؟",
+     "options": [
+      "شيفرة الهوية فقط دون معلومات الارتفاع",
+      "الارتفاع فقط",
+      "الموقع الجغرافى",
+      "السرعة الأرضية"
+     ],
+     "answer": 0,
+     "explain": "Mode A يرسل شيفرة الهوية (Squawk) المكوَّنة من أربعة أرقام فقط، ويُضاف إليها الارتفاع فى Mode C لتصبح الصورة كاملة للرادار.",
+     "source": "FAA AIM, ch. 4 §1 — Transponder Operation",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما الذى يضيفه Mode C إلى Mode A؟",
+     "options": [
+      "بيانات الارتفاع من مقياس الارتفاع المضغوط",
+      "بيانات السرعة",
+      "اسم الطائرة",
+      "وجهة الرحلة"
+     ],
+     "answer": 0,
+     "explain": "يضيف Mode C ارتفاع الطائرة المقيس بمقياس الارتفاع المضغوط إلى شيفرة الهوية، فيعرض الرادار ارتفاع كل هدف بدقة كافية للفصل الرأسى.",
+     "source": "FAA AIM, ch. 4 §1 — Transponder Operation",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما الفرق الجوهرى بين Mode C وMode S فى دقة الارتفاع؟",
+     "options": [
+      "Mode C بخطوات 100 قدم وMode S بخطوات 25 قدماً",
+      "Mode C بخطوات 25 قدماً وMode S بخطوات 100 قدم",
+      "كلاهما بخطوات 100 قدم",
+      "Mode S لا يرسل ارتفاعاً"
+     ],
+     "answer": 0,
+     "explain": "يرسل Mode C الارتفاع بخطوات 100 قدم تقريباً، بينما يستخدم Mode S ترميزاً أدق بخطوات 25 قدماً، ويحمل كذلك عنواناً فريداً للطائرة (24 بت).",
+     "source": "ICAO Annex 10 Vol. IV — Mode S",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ماذا تعنى شيفرة 7700؟",
+     "options": [
+      "حالة طوارئ عامة",
+      "فقد الاتصال اللاسلكى",
+      "اختطاف",
+      "انتهاء الرحلة"
+     ],
+     "answer": 0,
+     "explain": "الشيفرة 7700 تعنى طوارئ عامة، و7600 تعنى فقد الاتصال اللاسلكى، و7500 تعنى اختطافاً، ويُتجنب تغيير الشيفرة إليها إلا فى الحالة المقصودة.",
+     "source": "FAA AIM, ch. 4 §1 — Emergency codes",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ماذا تعنى شيفرة 7600؟",
+     "options": [
+      "فقد الاتصال اللاسلكى",
+      "طوارئ طبية",
+      "اختطاف",
+      "تدريب"
+     ],
+     "answer": 0,
+     "explain": "تُستخدم 7600 عند تعطل الاتصال اللاسلكى ليعرف المراقب حالة الطائرة، وتُتبع بإجراءات الاتصال البديلة المنشورة.",
+     "source": "FAA AIM, ch. 4 §1 — Emergency codes",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما وظيفة زر IDENT فى الترانسبوندر؟",
+     "options": [
+      "إضافة نبضة تعريف تُبرز الهدف على شاشة الراقب للتعرف عليه",
+      "إرسال نداء استغاثة",
+      "تغيير الشيفرة تلقائياً",
+      "إيقاف الرد"
+     ],
+     "answer": 0,
+     "explain": "عند طلب المراقب «Squawk Ident» يضغط الطيار الزر فتُرسل نبضة تعريف تُظهر رمزاً خاصاً بجانب الهدف على الشاشة، ما يؤكد هويته.",
+     "source": "FAA AIM, ch. 4 §1 — Transponder Operation",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما ميزة Mode S على الأنظمة السابقة فى الاستجواب؟",
+     "options": [
+      "استجواب انتقائى بعنوان فريد لكل طائرة بدلاً من استجواب شامل",
+      "إلغاء الحاجة إلى الرادار",
+      "زيادة مدى VHF",
+      "إلغاء الشيفرات"
+     ],
+     "answer": 0,
+     "explain": "يحمل Mode S عنواناً فريداً (24 بت) لكل طائرة، فيستجوب الرادار طائرة بعينها بدلاً من استجواب كل الطائرات، ما يقلل التداخل ويزيد كمية البيانات المتبادلة.",
+     "source": "ICAO Annex 10 Vol. IV — Mode S selective interrogation",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما الفرق بين ADS-B Out وADS-B In؟",
+     "options": [
+      "Out يبث موقع الطائرة وسرعتها، وIn يستقبل بيانات من خدمات أخرى",
+      "Out يستقبل وIn يبث",
+      "كلاهما للاستقبال",
+      "كلاهما للطيران الآلى"
+     ],
+     "answer": 0,
+     "explain": "ADS-B Out يبث تلقائياً موقع الطائرة وسرعتها وارتفاعها من نظام الملاحة، وADS-B In يستقبل بثاً مماثلاً من طائرات أخرى أو خدمات معلومات (TIS-B/FIS-B).",
+     "source": "FAA AIM, ch. 4 §1 — ADS-B",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما الناقلان المستخدمان لبث ADS-B فى الولايات المتحدة؟",
+     "options": [
+      "1090 ميجاهرتز Extended Squitter و978 ميجاهرتز UAT",
+      "121.5 و243 ميجاهرتز",
+      "1030 و1090 ميجاهرتز فقط",
+      "118 و136 ميجاهرتز"
+     ],
+     "answer": 0,
+     "explain": "يبث ADS-B إما على 1090 MHz بصيغة Extended Squitter (المستخدم عالمياً) أو على 978 MHz بنظام UAT فى الولايات المتحدة، ولكل ناقل متطلبات تجهيز مختلفة.",
+     "source": "FAA AIM, ch. 4 §1 — ADS-B",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "من أين يحصل ADS-B على بيانات الموقع؟",
+     "options": [
+      "من نظام الملاحة على الطائرة مثل GNSS",
+      "من رادار المطار",
+      "من برج المراقبة",
+      "من مقياس الارتفاع وحده"
+     ],
+     "answer": 0,
+     "explain": "يعتمد ADS-B على مصدر ملاحة عالى الدقة (عادةً GNSS) لتحديد الموقع والسرعة، ثم يبثها مع هوية الطائرة وارتفاعها بصورة دورية.",
+     "source": "FAA AIM, ch. 4 §1 — ADS-B",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "فى أى وضع يجب أن يكون الترانسبوندر أثناء الطيران؟",
+     "options": [
+      "وضع ALT (أو Altitude) مع الشيفرة المعطاة",
+      "وضع STBY",
+      "وضع OFF",
+      "وضع TEST"
+     ],
+     "answer": 0,
+     "explain": "يُشغَّل الترانسبوندر فى وضع ALT أثناء الطيران لإرسال الارتفاع مع الشيفرة، ويُترك على STBY أو OFF على الأرض حيث تُطلب ذلك إجراءات المطار.",
+     "source": "FAA AIM, ch. 4 §1 — Transponder Operation",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ما المقصود بـ Mode C Veil؟",
+     "options": [
+      "منطقة حول مطار كبير رئيسى تُشترط فيها تجهيز Mode C للطيران داخلها",
+      "حظر الطيران الليلى",
+      "منطقة رادار عسكرى",
+      "منطقة تدريب"
+     ],
+     "answer": 0,
+     "explain": "Mode C Veil منطقة دائرية حول مطارات الدرجة الأولى (30 ميلاً بحرياً عادةً) تُشترط فيها تجهيزات الترانسبوندر بـ Mode C للطيران داخلها حتى فى أجواء غير مراقبة.",
+     "source": "FAA AIM, ch. 4 §1 — Transponder requirements",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "ماذا يحدث إذا تعطل الترانسبوندر أثناء الرحلة؟",
+     "options": [
+      "يُبلَّغ المراقب فوراً ويُتابع وفق تعليماته مع إبلاغ المطارات المتجه إليها",
+      "يُطفأ الجهاز ويُكمل الطيران بصمت",
+      "تُغيَّر الشيفرة إلى 7700",
+      "تُلغى الرحلة"
+     ],
+     "answer": 0,
+     "explain": "يُخطر المراقب ليتخذ إجراءات الفصل المناسبة، ويُبلَّغ المطار المقصود قبل الوصول، وقد تُطلب شيفرة محددة أو إجراءات بديلة حسب نوع المجال الجوى.",
+     "source": "FAA AIM, ch. 4 §1 — Transponder failure",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    },
+    {
+     "q": "لماذا يُعد ADS-B أدق فى تحديد الموقع من الرادار الدورانى التقليدى؟",
+     "options": [
+      "لأنه يعتمد على موقع محسوب على الطائرة ويُبث دورياً بتحديث أعلى",
+      "لأنه يستخدم موجات أطول",
+      "لأنه يعمل بالأقمار فقط",
+      "لأنه يقيس المسافة بالصدى"
+     ],
+     "answer": 0,
+     "explain": "يحسب ADS-B الموقع على الطائرة من GNSS ويبثه بتحديث متكرر، بينما يعتمد الرادار على قياس المسافة والاتجاه من الأرض، فيكون تحديثه أبطأ ويتأثر بالظروف الجوية.",
+     "source": "FAA AIM, ch. 4 §1 — ADS-B",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    }
+   ],
+   "desc": "مبادئ الاستجواب والرد، شيفرات Mode A/C، الشيفرات الخاصة، Mode S، وADS-B Out/In.",
+   "minutes": 20,
+   "pass": 70,
+   "src": {
+    "label": "FAA AIM (Aeronautical Information Manual)",
+    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+   }
+  },
+  {
+   "id": "c7",
+   "title": "أنظمة تجنب التصادم TCAS/ACAS",
+   "questions": [
+    {
+     "q": "ما الفرق بين TCAS I وTCAS II؟",
+     "options": [
+      "TCAS I يعطى تنبيهات مرور فقط، وTCAS II يعطى تنبيهات مرور وأوامر حلول رأسية",
+      "TCAS I أدق من TCAS II",
+      "TCAS II لا يحتاج ترانسبوندر",
+      "كلاهما يعطى أوامر حلول"
+     ],
+     "answer": 0,
+     "explain": "TCAS I يكتفى بتنبيه الطيار لوجود مرور قريب، بينما TCAS II يصدر أوامر حلول (Resolution Advisories) رأسية منسقة مع الطائرة الأخرى عبر Mode S.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS; FAA AIM, ch. 4 §4",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "ما الفرق بين TA وRA؟",
+     "options": [
+      "TA تنبيه بوجود مرور قريب، وRA أمر مناورة رأسية لتفادى التصادم",
+      "TA أمر مناورة وRA تنبيه فقط",
+      "كلاهما تنبيه بلا إجراء",
+      "RA للطائرات على الأرض"
+     ],
+     "answer": 0,
+     "explain": "التنبيه المرورى TA يلفت النظر إلى هدف قريب، وأمر الحل RA يحدد مناورة رأسية مطلوبة، ويُتوقع من الطيار تنفيذ RA فوراً.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "ما الإجراء الصحيح عند صدور RA؟",
+     "options": [
+      "تنفيذه فوراً حتى لو خالف تعليمات ATC ثم إبلاغ المراقب",
+      "تجاهله حتى يأمر المراقب",
+      "تنفيذه فقط بعد موافقة ATC",
+      "إيقاف الترانسبوندر"
+     ],
+     "answer": 0,
+     "explain": "أوامر الحل من TCAS تتجاوز تعليمات ATC لأنها مبنية على قرب فورى، فيُنفَّذ الأمر فوراً ويُبلَّغ المراقب بعد ذلك بما حدث.",
+     "source": "ICAO Annex 10 Vol. IV; FAA AIM, ch. 4 §4",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "كيف يتنسق TCAS بين طائرتين تصدران أمر حل؟",
+     "options": [
+      "عبر رابط بيانات Mode S فتُختار المناورتان متكاملتين (إحداهما تصعد والأخرى تهبط)",
+      "عبر برج المراقبة",
+      "عبر VHF فقط",
+      "بلا تنسيق"
+     ],
+     "answer": 0,
+     "explain": "تبادل الرسائل عبر Mode S يضمن أن تكون الأوامر متكاملة، فإذا صعدت طائرة هبطت الأخرى، ما يضاعف مسافة الفصل بدلاً من إلغائها.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS coordination",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "ما مدى خدمة TCAS التقريبى؟",
+     "options": [
+      "نحو 40 ميلاً بحرياً حسب الظروف",
+      "نحو 200 ميل بحرى",
+      "نحو 1 ميل بحرى",
+      "بلا حد"
+     ],
+     "answer": 0,
+     "explain": "يبلغ مدى TCAS نحو 40 ميلاً بحرياً كحد أقصى نظرياً ويقل عملياً حسب الظروف، وهو مصمم للحماية قرب المطار لا للفصل الاستراتيجى البعيد.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS coverage",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "هل يغنى TCAS عن خدمة الفصل من ATC؟",
+     "options": [
+      "لا، هو طبقة حماية أخيرة ولا يقدم خدمة فصل",
+      "نعم، يغنى تماماً",
+      "نعم، فى المجال غير المراقب فقط",
+      "نعم، للطائرات الكبيرة فقط"
+     ],
+     "answer": 0,
+     "explain": "TCAS جهاز سلامة يعمل عند اقتراب خطر التصادم، لكنه لا يخطط مسارات ولا يضمن الفصل، وتبقى مسؤولية الفصل على ATC وعلى الطيارين فى الأجواء غير المراقبة.",
+     "source": "ICAO Annex 10 Vol. IV; FAA AIM, ch. 4 §4",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "لماذا تُحجب أوامر الحل قرب سطح الأرض؟",
+     "options": [
+      "لمنع مناورة خطرة قريبة من الأرض حيث لا يوجد وقت كافٍ",
+      "لأن الرادار لا يعمل",
+      "لأن الترانسبوندر يتوقف",
+      "لأن الأوامر غير ضرورية"
+     ],
+     "answer": 0,
+     "explain": "قرب المدرج يكون الارتفاع محدوداً ولا تُنفَّذ مناورات رأسية بأمان، فتُحجب أوامر الحل تحت ارتفاع محدد، ويبقى التنبيه المرورى متاحاً حسب التجهيز.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS inhibition",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "ماذا يعنى الأمر «Monitor Vertical Speed»؟",
+     "options": [
+      "أمر وقائى يطلب الحفاظ على معدل صعود أو هبوط منخفض لتفادى التصادم",
+      "أمر بالهبوط الفورى",
+      "أمر بإيقاف المحرك",
+      "أمر بتغيير التردد"
+     ],
+     "answer": 0,
+     "explain": "هو أمر حل وقائى (Preventive RA) يطلب تقييد معدل الصعود أو الهبوط دون مناورة كبيرة، ويُستخدم عندما يكفى تعديل بسيط لضمان الفصل.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS RAs",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "أين تُثبَّت هوائيات TCAS على الطائرة؟",
+     "options": [
+      "هوائى أعلى وآخر أسفل البدن لتغطية الطائرات الأعلى والأدنى",
+      "هوائى واحد على الجناح",
+      "داخل قمرة القيادة",
+      "على الذيل فقط"
+     ],
+     "answer": 0,
+     "explain": "يحتاج TCAS تغطية كروية تقريباً، فيُثبَّت هوائى على أعلى البدن وآخر أسفله لاستقبال ردود الطائرات فى الاتجاهين.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS antennas",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "ما مصدر البيانات التى يبنى عليها TCAS حساب الخطر؟",
+     "options": [
+      "ردود ترانسبوندرات الطائرات الأخرى (Mode C/S)",
+      "رادار المطار",
+      "شبكة الإنترنت",
+      "الأقمار فقط"
+     ],
+     "answer": 0,
+     "explain": "يستجوب TCAS ترانسبوندرات الطائرات المجاورة ويستقبل ردودها التى تحمل الارتفاع والهوية، فيحسب المسافة والاتجاه ومعدل التقارب لتقدير زمن الخطر.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS principles",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "ما معنى نداء «Traffic, Traffic» فى TCAS؟",
+     "options": [
+      "تنبيه مرورى بوجود هدف قريب دون أمر مناورة",
+      "أمر بالصعود",
+      "أمر بالهبوط",
+      "إعلان انتهاء الخطر"
+     ],
+     "answer": 0,
+     "explain": "النداء الصوتى «Traffic, Traffic» يصاحب التنبيه المرورى TA، ويُنبَّه الطيار للبحث بصرياً عن الهدف، ولا يُطلب منه تغيير المسار فى هذه المرحلة.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS aural alerts",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "ما معنى نداء «Clear of Conflict»؟",
+     "options": [
+      "انتهاء الخطر ويُعاد الطيران إلى تعليمات ATC",
+      "استمرار المناورة",
+      "فشل الجهاز",
+      "اقتراب هدف جديد"
+     ],
+     "answer": 0,
+     "explain": "يصدر النداء بعد زوال خطر التصادم، فيعود الطيار إلى التعليمات الأصلية أو الحالية من ATC مع إبلاغه بما تم.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS aural alerts",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "هل يستطيع TCAS رؤية طائرة بدون ترانسبوندر عامل؟",
+     "options": [
+      "لا، لأنه يعتمد على ردود الترانسبوندر",
+      "نعم، بالصدى الأولى",
+      "نعم، عبر ADS-B فقط",
+      "نعم، عبر الرادار الأرضى"
+     ],
+     "answer": 0,
+     "explain": "TCAS نظام رادار ثانوى يعتمد على ردود الترانسبوندر، فالطائرة التى لا ترانسبوندر لها أو المعطلة قد لا تُرى، ولذلك يبقى المراقبة البصرية مطلوبة.",
+     "source": "ICAO Annex 10 Vol. IV — ACAS limitations",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "كيف يُبلَّغ المراقب عن أمر حل تم تنفيذه؟",
+     "options": [
+      "يُبلَّغ بعد الانتهاء أو فوراً حسب الإجراء، ليتخذ ATC إجراءات الفصل المناسبة",
+      "لا يُبلَّغ أبداً",
+      "يُبلَّغ قبل التنفيذ فقط",
+      "يُبلَّغ كتابةً بعد الهبوط"
+     ],
+     "answer": 0,
+     "explain": "إبلاغ ATC يمنع تعارضاً بين مناورة الطائرة وتعليمات المراقب لبقية الحركة، ويُسجَّل الحدث فى تقارير السلامة عند الحاجة.",
+     "source": "ICAO Annex 10 Vol. IV; FAA AIM, ch. 4 §4",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+    },
+    {
+     "q": "ما حدود الاعتماد على معلومات المرور من ADS-B In مقارنةً بـ TCAS؟",
+     "options": [
+      "معلومات ADS-B لا تُغنى عن TCAS فى إصدار أوامر الحل المنسقة",
+      "ADS-B أدق ويغنى تماماً",
+      "TCAS لا يعمل مع ADS-B",
+      "كلاهما يعطى أوامر حل منسقة"
+     ],
+     "answer": 0,
+     "explain": "قد تُظهر ADS-B In مروراً أوسع، لكن وظيفة منع التصادم المنسَّقة تبقى لـ TCAS/ACAS، ويُستخدم كلا المصدرين معاً مع بقاء المراقبة البصرية.",
+     "source": "FAA AIM, ch. 4 §1 — ADS-B In traffic; ICAO Annex 10 Vol. IV",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+    }
+   ],
+   "desc": "TA وRA، التنسيق بين الطائرات، حدود التشغيل، والعلاقة مع ATC وADS-B.",
+   "minutes": 20,
+   "pass": 70,
+   "src": {
+    "label": "FAA AIM (Aeronautical Information Manual)",
+    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+   }
+  },
+  {
+   "id": "c8",
+   "title": "الملاحة بالأقمار GNSS و RNAV",
+   "questions": [
+    {
+     "q": "ما التردد الأساسى لإشارة GPS المدنية (L1)؟",
+     "options": [
+      "1575.42 ميجاهرتز",
+      "1090 ميجاهرتز",
+      "121.5 ميجاهرتز",
+      "108 ميجاهرتز"
+     ],
+     "answer": 0,
+     "explain": "يبث GPS إشارة L1 المدنية على 1575.42 ميجاهرتز، ويستخدم المستقبل توقيت الإشارة من عدة أقمار لحساب الموقع والسرعة والزمن.",
+     "source": "ICAO Annex 10 Vol. I; FAA AIM, ch. 1 §1 — GNSS",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "ما الأجزاء الثلاثة لنظام GPS؟",
+     "options": [
+      "الفضاء والتحكم والمستخدم",
+      "الهوائى والمرسل والمستقبل",
+      "الرادار والترانسبوندر والشاشة",
+      "القمر والمحطة والطائرة"
+     ],
+     "answer": 0,
+     "explain": "يتكون GPS من جزء الفضاء (الأقمار)، وجزء التحكم الأرضى (محطات المتابعة والتحديث)، وجزء المستخدم (المستقبلات على الطائرات والأجهزة).",
+     "source": "FAA AIM, ch. 1 §1 — GNSS components",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "ما وظيفة RAIM فى مستقبل GNSS؟",
+     "options": [
+      "كشف الأقمار المعطوبة أو الإشارات غير السليمة والتحذير منها",
+      "زيادة قوة الإشارة",
+      "تشفير الإشارة",
+      "قياس الارتفاع البارومترى"
+     ],
+     "answer": 0,
+     "explain": "يستخدم RAIM قياسات زائدة من أقمار إضافية لمقارنة الحلول وكشف قمر شاذ، فيُنبِّه الطيار أو يمنع استخدام GNSS للنهج عندما لا تكفى الإشارات.",
+     "source": "FAA AIM, ch. 1 §1 — RAIM",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "كم عدد الأقمار المطلوب عادةً لاكتشاف عطل قمر بواسطة RAIM؟",
+     "options": [
+      "خمسة أقمار للكشف وستة للعزل",
+      "ثلاثة أقمار فقط",
+      "عشرة أقمار",
+      "قمران"
+     ],
+     "answer": 0,
+     "explain": "يحتاج الحل الأساسى أربعة أقمار، ويضاف قمر خامس لتمكين الكشف عن شذوذ، وسادس لعزل القمر المعطوب واستبعاده مع استمرار الحل.",
+     "source": "FAA AIM, ch. 1 §1 — RAIM capability",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "ما وظيفة SBAS مثل WAAS؟",
+     "options": [
+      "إرسال تصحيحات وتحقق من السلامة عبر قمر صناعى لتحسين الدقة والثقة",
+      "توفير اتصال صوتى",
+      "استبدال الرادار",
+      "قياس المسافة الأرضية"
+     ],
+     "answer": 0,
+     "explain": "تجمع محطات أرضية قياسات الأقمار وتحسب تصحيحات وتقديراً للسلامة، ثم تُبث عبر قمر، فيتحسن الموقع وتُتاح نهج LPV بدقة رأسية.",
+     "source": "FAA AIM, ch. 1 §1 — Satellite-Based Augmentation System",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "ما وظيفة GBAS؟",
+     "options": [
+      "تقديم تصحيحات محلية دقيقة ونزاهة لنهج دقيق فى مطار محدد",
+      "بث معلومات الطقس",
+      "توفير اتصال HF",
+      "إدارة الحركة الأرضية"
+     ],
+     "answer": 0,
+     "explain": "GBAS محطة أرضية فى المطار ترسل تصحيحات وإشارات سلامة على نطاق محلى، ما يتيح نهجاً دقيقاً (GLS) بمسارات متعددة دون الحاجة إلى ILS لكل مدرج.",
+     "source": "ICAO Doc 8071; FAA AIM, ch. 1 §1 — GBAS",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "ما الفرق بين RNAV وRNP؟",
+     "options": [
+      "RNP يتطلب مراقبة أداء على متن الطائرة وتنبيه الطيار عند تجاوز الحدود، وRNAV لا يتطلب ذلك",
+      "RNAV أدق دائماً",
+      "RNP لا يحتاج ملاحة",
+      "لا فرق بينهما"
+     ],
+     "answer": 0,
+     "explain": "يشترط RNP قدرة على مراقبة أداء الملاحة والتنبيه عند تجاوز دقة المسار المطلوبة، بينما يعتمد RNAV على تجهيزات ملاحة مناسبة دون اشتراط المراقبة والتنبيه على المتن.",
+     "source": "ICAO Doc 9613 — Performance-based Navigation (PBN) Manual",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html"
+    },
+    {
+     "q": "ما معنى LPV فى نهج الأقمار؟",
+     "options": [
+      "نهج بإرشاد رأسى من SBAS يشبه دقة ILS بحد أدنى للهبوط",
+      "نهج أفقى فقط",
+      "نهج بلا إرشاد",
+      "نهج للطائرات العمودية"
+     ],
+     "answer": 0,
+     "explain": "LPV نهج يستخدم إرشاداً رأسياً محسوباً من SBAS مع سلامة معلنة، فيقترب من دقة ILS CAT I ويُتيح حدوداً أدنى للهبوط أقل من نهج LNAV.",
+     "source": "FAA AIM, ch. 1 §1 — LPV approaches",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "على ماذا يعتمد إرشاد Baro-VNAV الرأسى؟",
+     "options": [
+      "مقياس الارتفاع البارومترى مع تصحيح حرارة",
+      "إشارة SBAS",
+      "رادار المطار",
+      "قمر GNSS فقط"
+     ],
+     "answer": 0,
+     "explain": "يحسب Baro-VNAV مساراً رأسياً من بيانات بارومترية، ويتأثر بدرجة الحرارة، لذلك تُحدَّد قيود حرارة دنيا لاستخدامه فى بعض النهج.",
+     "source": "FAA AIM, ch. 1 §2 — Baro-VNAV",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html"
+    },
+    {
+     "q": "ماذا يحدث عادةً عند التشويش على إشارة GNSS؟",
+     "options": [
+      "فقد الإشارة أو تحذير نزاهة وتعذر استخدام GNSS للملاحة",
+      "زيادة دقة الموقع",
+      "توقف الرادار",
+      "تغيّر التردد"
+     ],
+     "answer": 0,
+     "explain": "التشويش يرفع الضوضاء على الإشارة الضعيفة فتقل الأقمار المستخدمة، فيظهر تحذير RAIM أو فقد كامل، ويجب الانتقال إلى وسائل ملاحة بديلة.",
+     "source": "FAA AIM, ch. 1 §1 — GNSS interference",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "لماذا يكون الارتفاع من GNSS أقل دقة من الارتفاع البارومترى للطيران؟",
+     "options": [
+      "لأن هندسة الأقمار تجعل الحل الرأسى أضعف من الأفقى",
+      "لأن الأقمار لا ترسل ارتفاعاً",
+      "لأن البارومتر أدق تقنياً",
+      "لأن الارتفاع محسوب بالرادار"
+     ],
+     "answer": 0,
+     "explain": "توزيع الأقمار فوق المستخدم يجعل التقدير الرأسى أضعف هندسياً من الأفقى، لذلك تُستخدم الارتفاعات البارومترية فى الفصل الرأسى ويُعاير المقياس على الضغط القياسى.",
+     "source": "FAA AIM, ch. 1 §1 — GNSS accuracy",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "ما المقصود بـ ABAS؟",
+     "options": [
+      "تحسين قائم على تجهيزات الطائرة مثل RAIM",
+      "تحسين من محطة أرضية",
+      "تحسين من قمر صناعى",
+      "نوع من الرادار"
+     ],
+     "answer": 0,
+     "explain": "ABAS هو تحسين أداء GNSS من داخل الطائرة دون بنية خارجية، وأشهر تطبيقاته RAIM الذى يتحقق من سلامة الحل باستخدام قياسات زائدة.",
+     "source": "ICAO Doc 9849 — GNSS Manual",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    },
+    {
+     "q": "أى وسيلة ملاحة تُستخدم كبديل عند تعذر GNSS فى الطيران RNAV؟",
+     "options": [
+      "DME/DME أو VOR/DME حسب ما تسمح به الإجراءات",
+      "الرادار الأرضى",
+      "الترانسبوندر",
+      "HF فقط"
+     ],
+     "answer": 0,
+     "explain": "تسمح إجراءات PBN باستخدام مصادر ملاحة أرضية مثل DME/DME أو VOR/DME لبعض المسارات، بشرط توفر التغطية والتحقق من الأداء المطلوب.",
+     "source": "ICAO Doc 9613 — PBN Manual; FAA AIM, ch. 1 §2",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html"
+    },
+    {
+     "q": "ما معنى دقة المسار RNP 1؟",
+     "options": [
+      "الطائرة تبقى داخل مسافة ميل بحرى واحد من المسار المعرَّف لمدة 95% من الزمن على الأقل",
+      "ميل واحد كحد أقصى مطلق",
+      "عشرة أميال",
+      "مئة قدم"
+     ],
+     "answer": 0,
+     "explain": "أرقام RNP/RNAV تعنى دقة جانبية إجمالية تُحقق فى 95% من زمن الطيران، فيجب أن يظل الانحراف داخل الحد المعلن وإلا نبَّه النظام الطيار.",
+     "source": "ICAO Doc 9613 — PBN Manual",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html"
+    },
+    {
+     "q": "لماذا يُطلب التحقق من توفر RAIM قبل بعض نهج GNSS؟",
+     "options": [
+      "للتأكد من كفاية الأقمار المتوقعة فى وقت النهج وإلا يلزم نهج بديل",
+      "لأن RAIM يحسن الصوت",
+      "لأنه يحدد التردد",
+      "لأنه يقيس الرياح"
+     ],
+     "answer": 0,
+     "explain": "يعتمد النهج على GNSS مع RAIM، فإذا كانت التوقعات لا تكفى فى وقت الوصول يلزم اختيار نهج آخر أو تأخير، وتوفر أدوات توقع RAIM لهذا الغرض.",
+     "source": "FAA AIM, ch. 1 §1 — RAIM prediction",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+    }
+   ],
+   "desc": "GPS وRAIM وSBAS/GBAS، وRNAV وRNP، وأنواع نهج الأقمار.",
+   "minutes": 20,
+   "pass": 70,
+   "src": {
+    "label": "FAA AIM (Aeronautical Information Manual)",
+    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+   }
+  },
+  {
+   "id": "c9",
+   "title": "أساسيات الرادار — الابتدائى والثانوى",
+   "questions": [
+    {
+     "q": "على أى أساس يعمل الرادار الابتدائى (Primary Radar)؟",
+     "options": [
+      "استقبال الطاقة المنعكسة من جسم الطائرة (Skin Echo)",
+      "استقبال رد ترانسبوندر",
+      "استقبال إشارة GNSS",
+      "استقبال بث ADS-B"
+     ],
+     "answer": 0,
+     "explain": "يرسل الرادار الابتدائى نبضات ويستقبل الجزء المنعكس من جسم الطائرة، فلا يحتاج تعاوناً من الطائرة، لكن الإشارة تكون ضعيفة وتتأثر بالمسافة والطقس.",
+     "source": "ICAO Annex 10 Vol. IV — Radar systems",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "على أى أساس يعمل الرادار الثانوى (Secondary Radar)؟",
+     "options": [
+      "إرسال استجواب يستجيب له ترانسبوندر الطائرة برد يحمل الهوية والارتفاع",
+      "انعكاس الطاقة من البدن",
+      "بث GNSS",
+      "قياس الأشعة تحت الحمراء"
+     ],
+     "answer": 0,
+     "explain": "الرادار الثانوى يرسل استجواباً على 1030 ميجاهرتز فيرد الترانسبوندر على 1090 ميجاهرتز ببيانات الهوية والارتفاع، فتكون الإشارة أقوى وأغنى من الصدى الأولى.",
+     "source": "ICAO Annex 10 Vol. IV — Secondary surveillance radar",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "كيف يُحسب مدى الهدف فى الرادار؟",
+     "options": [
+      "من زمن ذهاب النبضة وعودتها مقسوماً على سرعة الضوء",
+      "من قوة الإشارة فقط",
+      "من اتجاه الهوائى فقط",
+      "من ارتفاع الطائرة"
+     ],
+     "answer": 0,
+     "explain": "المدى = (سرعة الضوء × الزمن الكلى) ÷ 2، لأن النبضة تقطع المسافة ذهاباً وعودة، ويُقاس الزمن بدقة عالية جداً لأن الضوء يقطع نحو 300 متر فى الميكروثانية.",
+     "source": "ICAO Annex 10 Vol. IV; Skolnik, Introduction to Radar Systems",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ما العامل الذى يحدد دقة الفصل فى المدى (Range Resolution)؟",
+     "options": [
+      "عرض النبضة (Pulse Width)",
+      "سرعة دوران الهوائى",
+      "قوة الإرسال",
+      "عدد الشاشات"
+     ],
+     "answer": 0,
+     "explain": "الفصل فى المدى ≈ (سرعة الضوء × عرض النبضة) ÷ 2، فكلما قصرت النبضة أمكن تمييز هدفين متقاربين، ويُقابل ذلك تضييق طيف الإرسال وزيادة التعقيد.",
+     "source": "Skolnik, Introduction to Radar Systems — Range resolution",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ما العلاقة بين معدل تكرار النبضات (PRF) وأقصى مدى غير ملتبس؟",
+     "options": [
+      "كلما قل PRF زاد أقصى مدى يمكن قياسه دون التباس",
+      "كلما زاد PRF زاد المدى",
+      "لا علاقة بينهما",
+      "PRF يحدد الارتفاع فقط"
+     ],
+     "answer": 0,
+     "explain": "أقصى مدى غير ملتبس = سرعة الضوء ÷ (2 × PRF)، لأن النبضة التالية تُرسل قبل عودة صدى بعيد فتختلط الأصداء إذا كان PRF عالياً جداً.",
+     "source": "Skolnik, Introduction to Radar Systems — Ambiguity",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ما وظيفة معالجة MTI فى الرادار؟",
+     "options": [
+      "إلغاء الأهداف الثابتة مثل الأرض والمبانى وإبقاء الأهداف المتحركة",
+      "زيادة قدرة الإرسال",
+      "تحسين الصوت",
+      "قياس الارتفاع"
+     ],
+     "answer": 0,
+     "explain": "تقارن MTI الأصداء المتتالية وتستبعد ما لا يتغير موضعه، فتُزال عوائق الأرض والمبانى ويبقى الهدف المتحرك واضحاً على الشاشة.",
+     "source": "Skolnik, Introduction to Radar Systems — Moving target indication",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ما الذى يقيسه الرادار الدوبلرى؟",
+     "options": [
+      "السرعة الشعاعية للهدف من إزاحة تردد الصدى",
+      "الارتفاع البارومترى",
+      "الهوية",
+      "نوع الطائرة"
+     ],
+     "answer": 0,
+     "explain": "إزاحة تردد الصدى تتناسب مع سرعة الهدف فى اتجاه الرادار، فتُستخدم فى رادار الطقس لكشف حركة السحب وفى رادار المطار لكشف الحركة الأرضية.",
+     "source": "Skolnik, Introduction to Radar Systems — Doppler effect",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "كيف تُعرض معلومات الرادار للمراقب عادةً؟",
+     "options": [
+      "على شاشة عرض موضعى (PPI) تُظهر الاتجاه حول المركز والمدى من نصف القطر",
+      "على شاشة أرقام فقط",
+      "بصوت فقط",
+      "على خريطة ورقية"
+     ],
+     "answer": 0,
+     "explain": "شاشة PPI تعرض الأهداف بموضع يمثل الاتجاه من الهوائى والمسافة من المركز، مع رموز للهوية والارتفاع وسرعة التحديث حسب دوران الهوائى.",
+     "source": "FAA AIM, ch. 4 §5 — Radar display",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ما الحد الأدنى للفصل الرادارى المعتاد فى المنطقة الطرفية؟",
+     "options": [
+      "3 أميال بحرية داخل حدود معينة",
+      "10 أميال بحرية",
+      "20 ميلاً بحرياً",
+      "نصف ميل بحرى"
+     ],
+     "answer": 0,
+     "explain": "يُطبَّق فى العادة فصل 3 أميال بحرية بين طائرات IFR داخل حدود خدمة الرادار الطرفى، و5 أميال فى المسارات، مع شروط إضافية للحركة المخففة والانتقال بين القطاعات.",
+     "source": "ICAO Doc 4444 — PANS-ATM, radar separation minima",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ما سبب ظهور أهداف كاذبة على شاشة الرادار فى بعض الأحوال الجوية؟",
+     "options": [
+      "الانتشار الشاذ أو الانحناء غير الطبيعى للموجات (Ducting)",
+      "زيادة عدد الطائرات",
+      "توقف الترانسبوندر",
+      "ارتفاع التردد"
+     ],
+     "answer": 0,
+     "explain": "عند تكوّن طبقات هوائية بخصائص انكسار غير معتادة تنحنى الموجات وتصطدم بأجسام أرضية بعيدة فتظهر كأهداف، ويُعرف ذلك بالانتشار الشاذ ويُعالَج بمعالجة الإشارة والتحقق من الهدف.",
+     "source": "Skolnik, Introduction to Radar Systems — Anomalous propagation",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ما تأثير سرعة دوران هوائى الرادار على الخدمة؟",
+     "options": [
+      "تحدد معدل تحديث موضع الأهداف ودقة تتبعها",
+      "تحدد تردد الإرسال",
+      "تحدد هوية الطائرة",
+      "لا تأثير لها"
+     ],
+     "answer": 0,
+     "explain": "دوران أسرع يعطى تحديثاً أكثر تواتراً لكنه يقلل زمن الإضاءة على الهدف فيضعف الكشف، لذلك تُوازن سرعة الدوران بين التحديث والمدى.",
+     "source": "Skolnik, Introduction to Radar Systems — Scanning",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ما إحدى طرق تعريف الطائرة رادارياً؟",
+     "options": [
+      "مطابقة موضعها المبلَّغ عنه مع هدف على الشاشة",
+      "سؤال الطائرة عن رقم رحلتها فقط",
+      "قياس سرعتها الأرضية",
+      "الاستماع إلى VHF"
+     ],
+     "answer": 0,
+     "explain": "من طرق التعريف مطابقة تقرير الموضع الذى يرسله الطيار مع هدف على الشاشة، أو استخدام شيفرة محددة، أو أمر بالتحول ومشاهدة الهدف يستجيب، مع اشتراط بقاء الهدف داخل التغطية.",
+     "source": "ICAO Doc 4444 — Radar identification; FAA AIM, ch. 4 §5",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "ماذا يحدث عند انتهاء خدمة الرادار لطائرة؟",
+     "options": [
+      "يُبلَّغ الطيار بانتهاء الخدمة ويستأنف الملاحة بنفسه وفق تصريحه",
+      "يُطلب منه الهبوط فوراً",
+      "يُغلق الترانسبوندر إجبارياً",
+      "يُحوَّل إلى تردد الطوارئ"
+     ],
+     "answer": 0,
+     "explain": "يُخطر المراقب الطيار بانتهاء الخدمة الرادارية أو تغيير الشيفرة، فيتحول الطيار إلى إجراءات الملاحة المعتمدة على التجهيزات الذاتية مع الالتزام بالتصريح.",
+     "source": "FAA AIM, ch. 4 §5 — Radar service termination",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+     "q": "لماذا قد يختفى هدف رادارى رغم وجود الطائرة؟",
+     "options": [
+      "لأن التضاريس أو المبانى تحجب خط النظر بين الرادار والطائرة",
+      "لأن الطائرة أسرع من الرادار",
+      "لأن التردد يتغير",
+      "لأن الشيفرة خاطئة"
+     ],
+     "answer": 0,
+     "explain": "الرادار يحتاج خط نظر مباشراً، فقد تحجب التضاريس أو المبانى أو حتى جسم الطائرة نفسها جزءاً من التغطية، فتنشأ مناطق ظل يختفى فيها الهدف مؤقتاً.",
+     "source": "Skolnik, Introduction to Radar Systems — Coverage and shadowing",
+     "sourceUrl": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    }
+   ],
+   "desc": "قياس المدى والاتجاه، دقة الفصل، MTI ودوبلر، ASR/ARSR، وتأثيرات الانتشار.",
+   "minutes": 20,
+   "pass": 70,
+   "src": {
+    "label": "FAA AIM (Aeronautical Information Manual)",
+    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+   }
   }
  ]
 }
