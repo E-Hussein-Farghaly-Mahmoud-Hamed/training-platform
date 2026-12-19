@@ -27,7 +27,7 @@
    "icon": "radio",
    "short": "CNS/ATSEP",
    "desc": "الاتصالات الجوية وإجراءات البرج، أعطال الملاحة (VOR/DME/ILS/NDB)، والمراقبة الرادارية وADS-B.",
-   "file": "data/cns.json",
+   "file": "cns.json",
    "status": "live",
    "models": 4,
    "questions": 80
@@ -39,7 +39,7 @@
    "icon": "sheet",
    "short": "الوظيفة المكتبية",
    "desc": "Excel وWord وOutlook، دقّة إدخال البيانات، إدارة الوقت وتتبّع المهام، والإنجليزية العملية.",
-   "file": "data/office.json",
+   "file": "office.json",
    "status": "live",
    "models": 7,
    "questions": 70
@@ -51,7 +51,7 @@
    "icon": "globe",
    "short": "الإنجليزية",
    "desc": "قواعد عملية، بريد ومحادثة مهنية، ومفردات المقابلات — الشرح بالعربية.",
-   "file": "data/english.json",
+   "file": "english.json",
    "status": "live",
    "models": 6,
    "questions": 75
@@ -63,7 +63,7 @@
    "icon": "chart",
    "short": "البيانات",
    "desc": "PivotTable وSUMIFS وتنظيف البيانات، ومفاهيم تحليل البيانات وPower BI.",
-   "file": "data/data.json",
+   "file": "data.json",
    "status": "live",
    "models": 5,
    "questions": 65
@@ -75,7 +75,7 @@
    "icon": "grid",
    "short": "الاتصالات",
    "desc": "GSM وLTE، التغطية، الألياف الضوئية، وقياسات الشبكة الميدانية.",
-   "file": "data/telecom.json",
+   "file": "telecom.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -87,7 +87,7 @@
    "icon": "bolt",
    "short": "الحماية الكهربائية",
    "desc": "رحلات الحماية، قواطع الجهد المتوسط، اختبارات العزل والتأريض والسلامة.",
-   "file": "data/protection.json",
+   "file": "protection.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -99,7 +99,7 @@
    "icon": "bolt",
    "short": "الإلكترونيات",
    "desc": "المكوّنات، الدوائر، أجهزة القياس، واستكشاف الأعطال خطوة بخطوة.",
-   "file": "data/electronics.json",
+   "file": "electronics.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -111,7 +111,7 @@
    "icon": "shield",
    "short": "الأمن السيبراني",
    "desc": "TCP/IP والتوجيه، أساسيات الأمن، الهجمات الشائعة، والحماية العملية.",
-   "file": "data/cyber.json",
+   "file": "cyber.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -123,7 +123,7 @@
    "icon": "plane",
    "short": "الطيران",
    "desc": "مبادئ الطيران، الأرصاد الجوية، أداء الطائرة، وإجراءات السلامة.",
-   "file": "data/aviation.json",
+   "file": "aviation.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -135,7 +135,7 @@
    "icon": "brief",
    "short": "المقابلات",
    "desc": "أسئلة المقابلة الشائعة، إجابات STAR، والتفاوض على الراتب.",
-   "file": "data/interviews.json",
+   "file": "interviews.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -147,7 +147,7 @@
    "icon": "doc",
    "short": "السيرة الذاتية",
    "desc": "كتابة السيرة الذاتية، رسالة التغطية، وتحسين ملف LinkedIn.",
-   "file": "data/cv.json",
+   "file": "cv.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -159,7 +159,7 @@
    "icon": "laptop",
    "short": "العمل الحر",
    "desc": "اختيار المنصة، التسعير، العقود، وإدارة العملاء والتسليم.",
-   "file": "data/freelance.json",
+   "file": "freelance.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -171,7 +171,7 @@
    "icon": "tasks",
    "short": "إدارة المشروعات",
    "desc": "النطاق والجدول والمخاطر وأصحاب المصلحة، ومصطلحات إدارة المشروعات.",
-   "file": "data/pm.json",
+   "file": "pm.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -183,7 +183,7 @@
    "icon": "money",
    "short": "المحاسبة",
    "desc": "القوائم المالية، القيود، تحليل النسب، وأساسيات التمويل.",
-   "file": "data/accounting.json",
+   "file": "accounting.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -195,7 +195,7 @@
    "icon": "megaphone",
    "short": "التسويق",
    "desc": "SEO، الإعلانات المدفوعة، المحتوى، وإدارة الصفحات والقياس.",
-   "file": "data/marketing.json",
+   "file": "marketing.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -207,7 +207,7 @@
    "icon": "headset",
    "short": "خدمة العملاء",
    "desc": "التعامل مع الشكاوى، لغة الخدمة، واتفاقيات مستوى الخدمة.",
-   "file": "data/customer-service.json",
+   "file": "customer-service.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -219,7 +219,7 @@
    "icon": "sparkles",
    "short": "الذكاء الاصطناعي",
    "desc": "كتابة الأوامر، حدود النماذج، والاستخدام الآمن لأدوات AI فى العمل.",
-   "file": "data/ai.json",
+   "file": "ai.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -231,7 +231,7 @@
    "icon": "target",
    "short": "القدرات",
    "desc": "منطق وكمي واستدلال لفظي لاختبارات التوظيف.",
-   "file": "data/aptitude.json",
+   "file": "aptitude.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -243,7 +243,7 @@
    "icon": "keyboard",
    "short": "الطباعة",
    "desc": "تمارين واختبارات سرعة ودقة الطباعة وإدخال البيانات.",
-   "file": "data/typing.json",
+   "file": "typing.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -255,7 +255,7 @@
    "icon": "letters",
    "short": "القواعد",
    "desc": "قواعد عملية للعربية والإنجليزية بأمثلة وتصحيح الأخطاء الشائعة.",
-   "file": "data/grammar.json",
+   "file": "grammar.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -267,7 +267,7 @@
    "icon": "globe",
    "short": "الثقافة العامة",
    "desc": "جغرافيا وتاريخ وعلوم ومعلومات عامة موثّقة المصدر.",
-   "file": "data/general.json",
+   "file": "general.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -279,7 +279,7 @@
    "icon": "vest",
    "short": "السلامة المهنية",
    "desc": "مخاطر العمل، معدات الوقاية، الإسعافات الأولية، وإجراءات الطوارئ.",
-   "file": "data/safety.json",
+   "file": "safety.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -291,7 +291,7 @@
    "icon": "users",
    "short": "الموارد البشرية",
    "desc": "دورة التوظيف، التقييم، حقوق وواجبات العمل، وإدارة الأداء.",
-   "file": "data/hr.json",
+   "file": "hr.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -303,7 +303,7 @@
    "icon": "truck",
    "short": "اللوجستيات",
    "desc": "المخزون، الشحن، التخليص، وسلاسل الإمداد من المصدر للمستهلك.",
-   "file": "data/logistics.json",
+   "file": "logistics.json",
    "status": "live",
    "models": 3,
    "questions": 45
@@ -315,7 +315,7 @@
    "icon": "letters",
    "short": "الترجمة",
    "desc": "الترجمة المهنية بين العربية والإنجليزية، المصطلح، والتحرير اللغوى.",
-   "file": "data/translation.json",
+   "file": "translation.json",
    "status": "live",
    "models": 3,
    "questions": 45
